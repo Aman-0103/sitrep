@@ -1,7 +1,7 @@
 {
   "name": "Sitrep",
   "date": "2026-12-04",
-  "generated": "2026-12-04T10:35:02+05:30",
+  "generated": "2026-12-04T10:39:37+05:30",
   "india": {
     "top": [
       {
@@ -100,15 +100,6 @@
         "title": "Navy & IOR",
         "stories": [
           {
-            "title": "India planning a new 180 kmph underwater weapon to neutralise submarines, unmanned threats: Here's how hig",
-            "outlet": "The Economic Times",
-            "published": "2026-12-03T16:59+05:30",
-            "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOdkJzNlpvQ2hUcmJucXhyOHZ2QjZ1anFrUmN4U3hrVVBoS2RHUEhHcC1NcDg5eVM4OHVfRzJHakpXTkktaVB0RTZLOXRyTTB5Zlp3ZVVMaEo2anlwZTZkNmM0aDNPUkFUNG82QXljZ2JUUTZpZ2F3T0xIOWhwVTRFZmI0Y2tPQWFhMi1ybVJzbXJSVjU5Y3FFeVBOUzVFUHhVU3UzVVRRakg3UFRmR2JWaFJ2YXpNd0hSeWU3QWJSakZWUlpNb1U1QUxuQTgyX3lKeG9sdWZqUGJBdFlIUkEwNXlzUnYyRm15eTVVT2hJemM2YlZaN2s3MTZUVG1CcHowMkhNSlVGM1JIcHhTVDhRRFFYaHB5VDZxMGotRzdUTGhSUdIBpwJBVV95cUxPa1BTbEpvYUljYWlmczlYNjBWWDhSMWFEY2tQYzdJc2FnZHdjNW9nRDF2UGxHUTBnSXdzekc0YWhxVGhkRTRzdENHbl85NnpqZDZlSjd1X0tJbmt1THNNVndhR2xKaHE1RDRIS090UEtFLU1pVklqM0k5T2M4MWNDcG1RWjVybC1PaHRZX2c5cXpKb2RpbDRLMVhqaG9lTUdoeEpfcnVVQ0VkXzdjRjRVcEdzNWdJblJXcUpoV1lFdW1aWW5BTEh6WVExNURiU0Ffak9GQlB1V1R2cEdmTFliZC1WWGFuNXBaU0ZYcGo5WndYZE5jYmNadEdaaDdtaEhTVXhRZTRkSkIzSVB2OUFJR1N4ZlJGNlVPR0VUVTA3a3hhSUk0bDRj?oc=5",
-            "snippet": "",
-            "india_angle": false,
-            "score": 26.4
-          },
-          {
             "title": "Operational demonstration by Indian Navy held at Ernakulam wharf",
             "outlet": "The Hindu",
             "published": "2026-12-03T23:01+05:30",
@@ -136,13 +127,22 @@
             "score": 26.0
           },
           {
-            "title": "Indian Navy Day 2026 theme: When and where to watch operational demonstrations, helicopter displays in Mum",
-            "outlet": "The Economic Times",
-            "published": "2026-12-03T13:09+05:30",
-            "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPREY0TV9tR0ZaTW1uU2FjXzEzSmNqWmpyRF96cno3TF9QTVF0cUdXOGMzbkpxdmRlZG9sSnFYQ0I0NmxiZ1F0N1VDeUVldDR6Q3ZxUElGUEI5MDlObnB3b1dxczMtMkMtQnFvTFdTM2g5ZzdYTFllOGdZbHhDS2QybHZSZF96MXA3R2ZUTkJnV1FJNFpFS2FuZ1dmaDdqYUs2dG5LUzluNTlhUFYtVUxUQm1iTUYxeFpFekJzRE5qZmYtZHczdEtsNW5lMTEzNFQ5eXp6RmNmNVJ6YV83MXgwQjFxRVFnNDdQb2thTy00WkJnNGUyTFZzTUJnZkVsYzZKMThYdVhrUlFkTFkyWnA3NGVyYnFQS2d4aktnZ1BMZkhzME1oLWNuakt30gGvAkFVX3lxTE1aVER2NjUwVUJFdTk3ekVwbnNpZGxqaFhfZW5zLThjX2xmdVRNN3h0WmI4MTNuLVlHN0Q2RWlWbTViSzV5YzBXdkVKcWg0VFpod2phNzVNYmdWS29CcEY0enRhWWIwdFBEQWc3OFlKN041VGpwTEZ5N1ljTnlVZVowTUdmRlVyNTZZWDAtUFVueVQ4N1JRTTR3U1hRdVJuaXdDREphTnBLYzNaaF9NcTVib2l3SUtPaDl1TXkwcVQ2cGdyOW5DN2ZOVEpsOGhVU2NxWVFPRExXZkNBNnNkUS1SelVpUDFzYWV0V28zQnRDSmVMamhTb1RtV2UzaUdrOHNCZ3dseXlXRUdaWGlHZlhpYXd4UVNZUkNhckNyZHo5R1Bja09zSXRUV2wwRU1Gbw?oc=5",
+            "title": "Indian Navy to Buy Eight Japanese UNICORN Masts, Rules Out Mogami-Class Frigates",
+            "outlet": "Naval News",
+            "published": "2026-12-03T15:18+05:30",
+            "url": "https://www.navalnews.com/news-naval/2026/12/indian-navy-unicorn-masts-rules-out-mogami-frigates/",
+            "snippet": "The Indian Navy plans to purchase an initial batch of eight UNICORN integrated masts from Japan for its future ships. While India will not acquire Mogami-class frigates, both…",
+            "india_angle": false,
+            "score": 22.0
+          },
+          {
+            "title": "Indian Navy’s next-generation offshore patrol vessel ‘Shruti’ launched at GRSE Kolkata",
+            "outlet": "DD News",
+            "published": "2026-12-03T12:19+05:30",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSUtIUHpTNk1XbDdPNk5iajlSd2pzVERpSk43UDJvR3laY0NwZEw5eEswd0xiX3ZtYUp0dWVQUmpqZHdJWGJfUTMxQVRHNnpPX3A0LWRIZElBNmR6LUFFUVNlR1BHNnBnZTJuaURzSW5zeTdzSmJKQUVvSHlfcmxzeFZrM1ZMYXJjaGNhRTMtcllfNXphbTkzTTNpTk5TT2xEREFfbVJ3bTdrRjlsbnc?oc=5",
             "snippet": "",
             "india_angle": false,
-            "score": 24.0
+            "score": 22.0
           }
         ]
       },
@@ -360,22 +360,22 @@
             "score": 36.4
           },
           {
-            "title": "Ukrainian ballerina vows to dance on after Russian drone attack",
-            "outlet": "Reuters",
-            "published": "2026-12-04T04:49+05:30",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPemtBLVk2MDBEaFk4dXFBdzdRN0lyOGtTRG1xVWVQNWhodnRGdExLS1VleDN6NWxCNXJSV0hEdGt5QjRSSTRISHZ5YXBtQmZPb0tNUjk5cEw1eTE0QnRtT0I0QUhwRlVod29EMjdMLVNBOEl0SkJpUHZTZEFlQ3hpU0hQNGsxTU13WHdWdW91NTk0Z0RfbGdzUXl6MVQzSWVX?oc=5",
-            "snippet": "",
+            "title": "Germany to expedite missile deliveries to Ukraine after Russian drones damage embassy",
+            "outlet": "Kyiv Independent",
+            "published": "2026-12-04T03:49+05:30",
+            "url": "https://kyivindependent.com/germany-to-expedite-missile-deliveries-to-ukraine-after-russian-drones-damage-embassy/",
+            "snippet": "\"We will increase our support once again in the coming months and quickly supply IRIS-T guided missiles from our stocks,\" Germany's Defense Minister Boris Pistorius said in a…",
             "india_angle": false,
-            "score": 33.8
+            "score": 33.0
           },
           {
-            "title": "Kyiv opera house staff clear debris after Russian strike that killed longtime musician",
-            "outlet": "AP",
-            "published": "2026-12-03T21:41+05:30",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdmNlWUIwdU5YczhMM1d2ajJ3dWVvZXBNLVZ3a1FHN0pRNmNNczJva0ZHOXU2dV9lS25uUUVLSnBkWThkY3JhTVlwWGNRcHlQcXlRWFRmOWd2QVRuR1A4Y20ybTEtSmdjVW8tVDVkUWdoT09sX0xDakd0eWlFUHNUNFhXRVlNb1lfY3BmVXRuN1RDMjltWWNvdzMxVQ?oc=5",
+            "title": "Mexico in talks with Russia over citizens recruited for Ukraine war, president says",
+            "outlet": "Reuters",
+            "published": "2026-12-03T21:30+05:30",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNc2dBdVZ2MlVUd0xTWkVnY1JCTWNOaklyVVJsTUxtY1pUT3c4VFJkM0IxLVRXUFQtcExDS3NOQWR4a1p4V1BNZGN2bmg5MG45UWFNbThYUGhvak5GX3JSNWp3YWp1bW1GcGNUQlZBX1ZmR3pkczRtTENNUDRDTFNKWG5EMTQzZzR6c3lfT0JJWk5KSHpWdW5NOUlTREpyZHJneWE1V1NBVXhFZ3JOTTVPOGJNTmtnR0p2cE1TQnB2UklNOVlT?oc=5",
             "snippet": "",
             "india_angle": false,
-            "score": 33.6
+            "score": 31.2
           }
         ]
       },
@@ -490,7 +490,7 @@
   "feeds": {
     "PIB": "2026-12-04T09:13+05:30",
     "The Hindu": "2026-12-04T10:30+05:30",
-    "The Indian Express": null,
+    "The Indian Express": "2026-12-04T10:15+05:30",
     "The Economic Times": "2026-12-04T10:06+05:30",
     "ThePrint": "2026-12-03T21:24+05:30",
     "The Tribune": "2026-12-04T10:02+05:30",
@@ -508,7 +508,7 @@
     "Reuters": "2026-12-04T10:13+05:30",
     "AP": "2026-12-04T10:31+05:30",
     "BBC": "2026-12-04T10:08+05:30",
-    "Al Jazeera": "2026-12-04T09:50+05:30",
+    "Al Jazeera": "2026-12-04T10:06+05:30",
     "France 24": "2026-12-04T09:19+05:30",
     "The Diplomat": "2026-12-03T23:39+05:30",
     "Defense News": "2026-12-04T02:35+05:30",
@@ -520,7 +520,7 @@
     "Institute for the Study of War": "2026-12-04T07:58+05:30",
     "Kyiv Independent": "2026-12-04T08:44+05:30",
     "Al-Monitor": "2026-12-04T10:00+05:30",
-    "Yonhap": "2026-12-04T10:00+05:30",
+    "Yonhap": "2026-12-04T10:30+05:30",
     "Lowy Institute": "2026-12-04T07:30+05:30",
     "Google News: Africa and Latin America": "2026-12-04T09:20+05:30"
   }
