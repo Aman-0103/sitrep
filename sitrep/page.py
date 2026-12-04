@@ -31,9 +31,11 @@ def long_date(brief):
 
 
 def backers(story):
-    """ "Reported by: BBC, Reuters +2". Wire copies are already counted once."""
+    """ "Sources: BBC, Reuters +2". Wire copies are already counted once."""
+    if story["label"] == "Fact check":
+        return story["outlet"]
     first, rest = story["reported_by"][:2], len(story["reported_by"]) - 2
-    return f"Reported by: {', '.join(first)}" + (f" +{rest}" if rest > 0 else "")
+    return f"Sources: {', '.join(first)}" + (f" +{rest}" if rest > 0 else "")
 
 
 def warning(brief):

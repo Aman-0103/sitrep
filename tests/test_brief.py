@@ -4,7 +4,7 @@ from datetime import timedelta
 from conftest import NOW, item
 
 from sitrep import brief, page
-from sitrep.feeds import Feed
+from sitrep.feeds import Feed, load_feeds
 
 
 def saved(folder, day, **extra):
@@ -47,6 +47,17 @@ def test_feeds_quiet_for_three_days_are_reported():
     }
     quiet = {entry["name"]: entry["days"] for entry in brief.feed_report(fetched, past, NOW)["quiet"]}
     assert quiet == {"Stale": 3, "Broken": 3, "Never worked": 3}
+
+
+def test_a_feed_can_have_its_own_quiet_days():
+    slow, normal = (Feed(name, "fact_check", "https://example.com/rss", name, days) for name, days in (("Slow", 14), ("Normal", 3)))
+    old = [item("Story", hours_ago=24 * 5)]
+    quiet = brief.feed_report({slow: old, normal: old}, [], NOW)["quiet"]
+    assert [entry["name"] for entry in quiet] == ["Normal"]
+    quiet = brief.feed_report({slow: [item("Story", hours_ago=24 * 15)]}, [], NOW)["quiet"]
+    assert quiet == [{"name": "Slow", "days": 15}]
+    assert {feed.quiet_days for feed in load_feeds() if feed.side == "fact_check"} == {14}
+    assert {feed.quiet_days for feed in load_feeds() if feed.side != "fact_check"} == {3}
 
 
 def test_feed_text_cannot_add_markup_to_the_page(rules):

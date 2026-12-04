@@ -33,6 +33,7 @@ class Feed:
     side: str  # "india", "world" or "fact_check"
     url: str
     outlet: str | None  # None when each story names its own
+    quiet_days: int = 3  # days without news before the brief warns about it
 
 
 @dataclass(frozen=True)
@@ -55,9 +56,9 @@ def load_feeds(path="feeds.yml"):
                 days = FACT_CHECK_DAYS if side == "fact_check" else 1
                 query = urlencode({"q": f"{entry['search']} when:{days}d", **EDITIONS[side]})
                 url = f"https://news.google.com/rss/search?{query}"
-                feeds.append(Feed(entry["name"], side, url, entry.get("outlet")))
+                feeds.append(Feed(entry["name"], side, url, entry.get("outlet"), entry.get("quiet_days", 3)))
             else:
-                feeds.append(Feed(entry["name"], side, entry["url"], entry["name"]))
+                feeds.append(Feed(entry["name"], side, entry["url"], entry["name"], entry.get("quiet_days", 3)))
     return feeds
 
 

@@ -76,7 +76,7 @@ labels:
   debunks: [
     fake, 'false', falsely, misleading, misrepresented, misconstrue, miscaptioned, misidentified, deepfake, debunk,
     debunked, fabricated, manipulated, ai-generated, unrelated, fact check,
-    passed off, not true, no evidence, altered, refute,
+    passed off, not true, no evidence, altered, refute, exaggerate, face swap, ai video, ai image, ai clip,
   ]
 
 # Importance, wherever the story is filed.

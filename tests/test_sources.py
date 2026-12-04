@@ -57,10 +57,14 @@ def test_copies_of_one_wire_story_are_one_source(rules):
     assert story.label == "Reported"
 
 
-def test_weakly_sourced_stories_lose_a_fifth_of_their_score(rules):
-    assert described(rules, ("Reuters", "Russia claims it captured Pokrovsk")).score == 16
-    assert described(rules, ("Reuters", "Russia could move troops")).score == 16
-    assert described(rules, ("Reuters", "Russia moves troops")).score == 20
+def test_weak_sourcing_counts_against_a_story_only_in_the_top_5(rules):
+    def story(name, score, label="Reported"):
+        return Story(item(name), score, "india", "pakistan", label=label)
+
+    stories = [story(f"Solid {n}", 20) for n in range(5)] + [story("Speculation", 24, "Unverified"), story("Minor", 19)]
+    india = brief.arrange(stories, rules)["india"]
+    assert "Speculation" not in [s["title"] for s in india["top"]]  # 24 counts as 19.2 here
+    assert [(s["title"], s["score"]) for s in india["sections"][0]["stories"]] == [("Speculation", 24), ("Minor", 19)]
 
 
 def test_disputed_stories_go_to_fact_checks_only(rules):
@@ -82,3 +86,24 @@ def test_fact_checkers_stay_out_of_the_normal_sections():
         assert rules.judge(item("Pakistan missile attack kills 20 soldiers in Ladakh", outlet, "india")) is None
     assert rules.judge(item("Fact Check: Video does not show missile attack on Indian soldiers", "Reuters")) is None
     assert sum(feed.side == "fact_check" for feed in load_feeds()) == 6
+
+
+def test_only_defence_fact_checks_qualify(rules):
+    def judged(title):
+        return rules.judge_fact_check(item(title, "BOOM", "fact_check"))
+
+    assert judged("Fake video of Pakistan missile attack").label == "Fact check"
+    assert judged("Fact Check: False claim of Pakistan missile strike").item.title.startswith("False claim")
+    assert judged("Video of Pakistan missile attack") is None  # nothing debunked
+    assert judged("Fake letter offers government jobs") is None  # not about defence
+    assert judged("Fake clip of Pakistan cricket captain and missile") is None  # excluded topic
+
+
+def test_fact_checks_fill_spare_slots_after_disputed_stories(rules):
+    linked = item("Fake: linked already", "BOOM", "fact_check")
+    disputed = [Story(item("Disputed"), 50, "india", "pakistan", label="Disputed", fact_check=linked)]
+    checks = [Story(item(f"Debunk {n}", "BOOM"), 20 + n, "india", "pakistan", label="Fact check") for n in range(5)]
+    checks.append(Story(linked, 99, "india", "pakistan", label="Fact check"))
+    india = brief.arrange(disputed, rules, checks)["india"]
+    assert [s["title"] for s in india["sections"][-1]["stories"]] == ["Disputed", "Debunk 4", "Debunk 3", "Debunk 2"]
+    assert india["top"] == []

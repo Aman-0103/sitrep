@@ -6,7 +6,7 @@ from dataclasses import replace
 from sitrep.text import tokens
 
 WEAK = ("Claim", "Unverified")
-PENALTY = 0.8  # weakly sourced stories lose 20% of their score
+PENALTY = 0.8  # weakly sourced stories lose 20% of their score when the Top 5s are chosen
 SAME_CLAIM = 0.55  # strict: a fake picture of a real event must not mark the event as disputed
 FILLER = tokens("video image photo clip footage viral claim shared old social media users posts")
 _DEATH_TOLL = re.compile(r"(?i)\bclaims? (?:[\w-]+ ){0,3}li(?:fe|ves)\b")  # "blast claims three lives"
@@ -22,7 +22,6 @@ def describe(group, checks, rules, weight):
     others.sort(key=lambda reports: -_trust(reports, rules))
     return replace(
         lead,
-        score=round(lead.score * (PENALTY if label in WEAK else 1), 1),
         label=label,
         reported_by=tuple(reports[0].item.outlet for reports in (first, *others)),
         fact_check=check,

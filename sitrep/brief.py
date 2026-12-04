@@ -16,7 +16,6 @@ IST = ZoneInfo("Asia/Kolkata")
 ARCHIVE = Path("archive")
 TOP = 5
 FACT_CHECKS = 4
-QUIET_DAYS = 3
 MEMORY_DAYS = 7
 
 
@@ -41,12 +40,15 @@ def make(now, archive=ARCHIVE):
     dedupe.attach(groups, weak, weight)
     log_near_misses(weak, groups, shown(past), weight, rules)
     stories = [sources.describe(group, checks, rules, weight) for group in dedupe.choose(groups, shown(past), weight)]
+    debunks = dedupe.merge([story for check in checks if (story := rules.judge_fact_check(check))], weight)
+    debunks = [group[0] for group in dedupe.choose(debunks, shown_checks(past), weight)]
+    history = earlier_briefs(now, archive, days=max(feed.quiet_days for feed in fetched) + 2)
     return {
         "name": NAME,
         "date": now.astimezone(IST).date().isoformat(),
         "generated": now.astimezone(IST).isoformat(timespec="seconds"),
-        **arrange(stories, rules),
-        **feed_report(fetched, past, now),
+        **arrange(stories, rules, debunks),
+        **feed_report(fetched, history, now),
     }
 
 
@@ -69,13 +71,16 @@ def window(now, past):
     return min(day_ago, previous) if day_ago - previous < timedelta(hours=6) else day_ago
 
 
-def arrange(stories, rules):
-    """Top 5s first, then the sections. Every story is used once, and disputed ones only as fact checks."""
+def arrange(stories, rules, debunks=()):
+    """Top 5s first, then the sections. Every story is used once, and disputed ones only as fact checks.
+
+    `debunks` are fact-checks that fill what is left of the Fact checks section."""
     left = list(stories)
 
-    def take(half, wanted, limit):
+    def take(half, wanted, limit, top=False):
         def rank(story):
-            return (story.world_score if half == "world" else story.score, story.item.published)
+            score = story.world_score if half == "world" else story.score
+            return (score * sources.PENALTY if top and story.label in sources.WEAK else score, story.item.published)
 
         chosen = sorted(filter(wanted, left), key=rank, reverse=True)[:limit]
         for story in chosen:
@@ -83,9 +88,11 @@ def arrange(stories, rules):
         return [entry(story, half) for story in chosen]
 
     disputed = take("india", lambda s: s.label == "Disputed", len(left))[:FACT_CHECKS]
+    linked = {story["fact_check"]["url"] for story in disputed}
+    spare = [entry(s, "india") for s in sorted(debunks, key=lambda s: -s.score) if s.item.url not in linked]
     top = {
-        "india": take("india", lambda s: s.half == "india" or s.india_headline, TOP),
-        "world": take("world", lambda s: s.half == "world", TOP),
+        "india": take("india", lambda s: s.half == "india" or s.india_headline, TOP, top=True),
+        "world": take("world", lambda s: s.half == "world", TOP, top=True),
     }
     halves = {
         half: {
@@ -101,7 +108,7 @@ def arrange(stories, rules):
         }
         for half in ("india", "world")
     }
-    halves["india"]["sections"].append({"title": "Fact checks", "stories": disputed})
+    halves["india"]["sections"].append({"title": "Fact checks", "stories": (disputed + spare)[:FACT_CHECKS]})
     return halves
 
 
@@ -121,11 +128,11 @@ def entry(story, half):
     }
 
 
-def earlier_briefs(now, archive=ARCHIVE):
-    """Briefs from the last week. Today's is left out, so a second run rebuilds it."""
+def earlier_briefs(now, archive=ARCHIVE, days=MEMORY_DAYS):
+    """Briefs from the last week, or `days`. Today's is left out, so a second run rebuilds it."""
     today = now.astimezone(IST).date()
-    days = (today - timedelta(days=n) for n in range(1, MEMORY_DAYS + 1))
-    return [json.loads(file.read_text("utf-8")) for day in days if (file := archive / f"{day}.json").exists()]
+    dates = (today - timedelta(days=n) for n in range(1, days + 1))
+    return [json.loads(file.read_text("utf-8")) for day in dates if (file := archive / f"{day}.json").exists()]
 
 
 def every_story(brief):
@@ -136,7 +143,14 @@ def every_story(brief):
 
 
 def shown(past):
-    return [(story["url"], story["title"]) for brief in past for story in every_story(brief)]
+    """Stories readers have seen. A fact-check is not a report, so it never blocks the story it is about."""
+    return [(s["url"], s["title"]) for brief in past for s in every_story(brief) if s.get("label") != "Fact check"]
+
+
+def shown_checks(past):
+    stories = [s for brief in past for s in every_story(brief)]
+    checks = [s for s in stories if s.get("label") == "Fact check"] + [s["fact_check"] for s in stories if s.get("fact_check")]
+    return [(check["url"], check["title"]) for check in checks]
 
 
 def feed_report(fetched, past, now):
@@ -149,6 +163,6 @@ def feed_report(fetched, past, now):
         # A feed that has never worked is quiet from the first brief that listed it.
         tracked = [datetime.fromisoformat(b["generated"]) for b in past if feed.name in b["feeds"]]
         since = max(known) if known else min(tracked, default=now)
-        if (days := (now - since).days) >= QUIET_DAYS:
+        if (days := (now - since).days) >= feed.quiet_days:
             quiet.append({"name": feed.name, "days": days})
     return {"quiet": quiet, "feeds": newest}

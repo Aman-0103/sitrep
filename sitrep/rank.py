@@ -1,7 +1,7 @@
 """Score stories and file them, using keywords.yml."""
 
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 
 import yaml
 
@@ -122,7 +122,17 @@ class Rules:
         trust = self.trust_in(item.outlet)
         if not trust or self.exclude.search(item.title):
             return None
+        return self._file(item, trust)
 
+    def judge_fact_check(self, item):
+        """A fact-check about defence or geopolitics, or None. Outlet trust plays no part."""
+        if not self.debunks.search(item.title):
+            return None
+        item = replace(item, title=re.sub(r"(?i)^fact[\s-]*check:\s*", "", item.title))
+        story = None if self.exclude.search(item.title) else self._file(item, trust=1)
+        return replace(story, label="Fact check") if story and story.score >= self.min_score else None
+
+    def _file(self, item, trust):
         in_headline = self.mentions_india(item.title)
         mentions_india = in_headline or self.mentions_india(item.snippet)
         best = {"india": ([], None), "world": ([], None)}

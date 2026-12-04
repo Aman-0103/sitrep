@@ -4,7 +4,7 @@
 # search: a Google News search, for outlets without a usable feed and to fill gaps.
 #         Each story keeps its own outlet's name unless `outlet` is set.
 #
-# A feed with nothing new for 3 days gets a warning line in the brief.
+# A feed with nothing new for 3 days gets a warning line in the brief. `quiet_days` changes that for one feed.
 
 india:
   - name: PIB
@@ -93,16 +93,22 @@ world:
 fact_check:
   - name: BOOM
     search: 'site:boomlive.in'
+    quiet_days: 14
     outlet: BOOM
   - name: Alt News
     url: https://www.altnews.in/feed/
+    quiet_days: 14
   - name: Factly
     url: https://factly.in/feed/
+    quiet_days: 14
   - name: PIB Fact Check   # has no feed, so this finds news reports of its fact-checks
     search: 'PIB (intitle:"fact check" OR intitle:fake OR intitle:debunks)'
+    quiet_days: 14
   - name: AFP Fact Check
     search: 'site:factcheck.afp.com'
+    quiet_days: 14
     outlet: AFP Fact Check
   - name: Reuters Fact Check
     search: 'site:reuters.com/fact-check'
+    quiet_days: 14
     outlet: Reuters Fact Check
