@@ -71,6 +71,8 @@ def parse(feed, content, now):
         google = "news.google.com" in feed.url
         if google and source:
             title = re.sub(rf"\s+-\s+(?:www\.)?{re.escape(source)}$", "", title)
+            if source == "The Economic Times" and len(title) == 106:
+                title = title.rsplit(" ", 1)[0] + "…"  # they cut long headlines off mid-word
         title = calm(re.sub(r"\s+\|\s+[^|]{1,30}$|^\([\w ]{2,20}\)\s+", "", title))
         items.append(
             Item(

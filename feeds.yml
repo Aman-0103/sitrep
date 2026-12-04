@@ -13,7 +13,8 @@ india:
   - name: The Hindu
     url: https://www.thehindu.com/news/national/feeder/default.rss
   - name: The Indian Express
-    url: https://indianexpress.com/section/india/feed/
+    search: 'site:indianexpress.com/article/india (Army OR Navy OR "Air Force" OR defence OR DRDO OR Pakistan OR China OR terror)'
+    outlet: The Indian Express
   - name: The Economic Times
     url: https://economictimes.indiatimes.com/news/defence/rssfeeds/46687796.cms
   - name: ThePrint
