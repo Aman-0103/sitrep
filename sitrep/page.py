@@ -1,0 +1,104 @@
+"""Write the brief as a web page and as Markdown."""
+
+import re
+from datetime import datetime
+from html import escape
+from pathlib import Path
+from string import Template
+
+from sitrep.brief import NAME, TAGLINE
+
+PAGE = Path("docs/index.html")
+TEMPLATE = Template(Path(__file__).with_name("page.html").read_text("utf-8"))
+NOTHING = "Nothing significant to report."
+
+
+def clock(time):
+    return f"{time.hour % 12 or 12}:{time.minute:02} {'am' if time.hour < 12 else 'pm'}"
+
+
+def when(story, brief):
+    """ "5:10 am", or "Thu 10:15 pm" for the day before the brief."""
+    time = datetime.fromisoformat(story["published"])
+    day = "" if time.date().isoformat() == brief["date"] else f"{time:%a} "
+    return day + clock(time)
+
+
+def long_date(brief):
+    time = datetime.fromisoformat(brief["generated"])
+    return f"{time:%A} {time.day} {time:%B %Y}, {clock(time)}"
+
+
+def warning(brief):
+    """One line naming the feeds that have gone quiet, or nothing."""
+    quiet = [f"{feed['name']} for {feed['days']} days" for feed in brief["quiet"]]
+    return f"Feed check: nothing new from {', '.join(quiet)}." if quiet else ""
+
+
+# Web page
+
+
+def html(brief):
+    halves = "\n".join(_half(key, title, brief) for key, title in (("india", "India"), ("world", "World")))
+    note = warning(brief)
+    return TEMPLATE.substitute(
+        name=NAME,
+        tagline=escape(TAGLINE),
+        generated=brief["generated"],
+        date=long_date(brief),
+        warning=f'<p class="warning">{escape(note)}</p>' if note else "",
+        halves=halves,
+    )
+
+
+def _half(key, title, brief):
+    half = brief[key]
+    parts = [f'<section class="{key}">', f"<h2>{title}</h2>", "<h3>Top 5</h3>"]
+    parts += ["<ol>", *(_story(story, brief) for story in half["top"]), "</ol>"]
+    for section in half["sections"]:
+        parts.append(f"<h3>{escape(section['title'])}</h3>")
+        if section["stories"]:
+            parts += ["<ul>", *(_story(story, brief) for story in section["stories"]), "</ul>"]
+        else:
+            parts.append(f'<p class="nothing">{NOTHING}</p>')
+    return "\n".join([*parts, "</section>"])
+
+
+def _story(story, brief):
+    angle = ' <span class="angle">India angle</span>' if story["india_angle"] else ""
+    snippet = f"<p>{escape(story['snippet'])}</p>" if story["snippet"] else ""
+    return (
+        f'<li><a href="{escape(story["url"])}">{escape(story["title"])}</a>'
+        f'<p class="meta">{escape(story["outlet"])} · {when(story, brief)}{angle}</p>{snippet}</li>'
+    )
+
+
+# Markdown, for /archive
+
+
+def markdown(brief):
+    lines = [f"# {NAME}, {long_date(brief)}", f"_{TAGLINE}_"]
+    if note := warning(brief):
+        lines.append(f"> {_plain(note)}")
+    for key, title in (("india", "India"), ("world", "World")):
+        lines += [f"## {title}", "### Top 5", _bullets(brief[key]["top"], brief)]
+        for section in brief[key]["sections"]:
+            lines += [f"### {section['title']}", _bullets(section["stories"], brief)]
+    return "\n\n".join(lines) + "\n"
+
+
+def _bullets(stories, brief):
+    if not stories:
+        return NOTHING
+    lines = []
+    for story in stories:
+        angle = " **India angle**" if story["india_angle"] else ""
+        lines.append(f"- [{_plain(story['title'])}](<{story['url']}>) · {_plain(story['outlet'])}, {when(story, brief)}{angle}")
+        if story["snippet"]:
+            lines.append(f"  {_plain(story['snippet'])}")
+    return "\n".join(lines)
+
+
+def _plain(text):
+    """Feed text must not turn into Markdown."""
+    return re.sub(r"([\\`*_\[\]<>#|~])", r"\\\1", text)

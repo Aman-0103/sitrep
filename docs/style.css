@@ -1,0 +1,112 @@
+/* Made for a phone at six in the morning. Follows the phone's light or dark setting. */
+
+:root {
+  color-scheme: light dark;
+  --paper: #faf8f4;
+  --ink: #15181d;
+  --body: #363b43;
+  --soft: #59606a;
+  --rule: #e2ddd3;
+  --india: #a8430a;
+  --world: #1d5b9b;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #101317;
+    --ink: #eceef1;
+    --body: #c9ced6;
+    --soft: #a4abb5;
+    --rule: #2b3038;
+    --india: #ffa45f;
+    --world: #86bbf3;
+  }
+}
+
+html {
+  font-size: 112.5%;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+/* iPhones: follow the reader's text size setting. (Macs would shrink the text.) */
+@supports (font: -apple-system-body) and (-webkit-touch-callout: none) {
+  html { font: -apple-system-body; }
+}
+
+body {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 0 max(1.1rem, env(safe-area-inset-right)) calc(2rem + env(safe-area-inset-bottom)) max(1.1rem, env(safe-area-inset-left));
+  background: var(--paper);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.4;
+}
+
+h1, h2, h3, p, ol, ul { margin: 0; padding: 0; }
+
+header { padding-top: calc(1.4rem + env(safe-area-inset-top)); }
+h1 { font-size: 2.4rem; font-weight: 800; letter-spacing: -0.03em; line-height: 1.1; }
+.tagline { margin-top: 0.3rem; color: var(--soft); }
+.date { margin-top: 0.8rem; font-weight: 600; }
+.warning { margin-top: 0.8rem; padding-left: 0.7rem; border-left: 3px solid var(--india); color: var(--soft); font-size: 0.9rem; }
+
+.india { --half: var(--india); }
+.world { --half: var(--world); }
+
+h2 {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  margin: 1.8rem -1.1rem 0;
+  padding: 0.5rem 1.1rem;
+  background: var(--paper);
+  border-bottom: 2px solid var(--half);
+  color: var(--half);
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+h3 { margin-top: 1.9rem; padding-bottom: 0.5rem; color: var(--half); font-size: 1.05rem; font-weight: 700; }
+h2 + h3 { margin-top: 1.1rem; }
+
+ol, ul { list-style: none; }
+li { padding: 0.9rem 0; border-top: 1px solid var(--rule); }
+
+ol { counter-reset: story; }
+ol li { position: relative; padding-left: 2.2rem; counter-increment: story; }
+ol li::before {
+  content: counter(story);
+  position: absolute;
+  left: 0;
+  color: var(--half);
+  font-size: 1.6rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+li a { color: inherit; font-size: 1.15rem; font-weight: 650; line-height: 1.32; text-decoration: none; overflow-wrap: anywhere; }
+ol li a { font-size: 1.28rem; }
+li a:visited { color: var(--soft); }
+li a:hover { text-decoration: underline; }
+li a:focus-visible { outline: 3px solid var(--half); outline-offset: 3px; border-radius: 2px; }
+
+li p { margin-top: 0.4rem; color: var(--body); font-size: 1rem; }
+li p:not(.meta) { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; }
+li .meta { color: var(--soft); font-size: 0.92rem; }
+
+.angle {
+  display: inline-block;
+  margin-left: 0.3rem;
+  padding: 0 0.5rem;
+  border: 1px solid var(--india);
+  border-radius: 1rem;
+  color: var(--india);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.nothing { padding: 0.9rem 0; border-top: 1px solid var(--rule); color: var(--soft); }
+footer { margin-top: 2.4rem; padding-top: 1rem; border-top: 1px solid var(--rule); color: var(--soft); font-size: 0.9rem; }

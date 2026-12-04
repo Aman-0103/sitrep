@@ -1,0 +1,89 @@
+# Where Sitrep looks every morning.
+#
+# url:    the outlet's own RSS feed. `name` is the outlet shown in the brief.
+# search: a Google News search, for outlets without a usable feed and to fill gaps.
+#         Each story keeps its own outlet's name unless `outlet` is set.
+#
+# A feed with nothing new for 3 days gets a warning line in the brief.
+
+india:
+  - name: PIB
+    search: 'site:pib.gov.in (Raksha OR DRDO OR "Indian Navy" OR "Indian Army" OR "Air Force" OR "Ministry of Defence")'
+    outlet: PIB
+  - name: The Hindu
+    url: https://www.thehindu.com/news/national/feeder/default.rss
+  - name: The Indian Express
+    url: https://indianexpress.com/section/india/feed/
+  - name: The Economic Times
+    url: https://economictimes.indiatimes.com/news/defence/rssfeeds/46687796.cms
+  - name: ThePrint
+    url: https://theprint.in/category/defence/feed/
+  - name: The Tribune
+    search: 'site:tribuneindia.com (Army OR BSF OR "Line of Control" OR Ladakh OR "Air Force" OR Pakistan)'
+    outlet: The Tribune
+  - name: Bharat Shakti
+    url: https://bharatshakti.in/feed/
+  - name: StratNews Global
+    url: https://stratnewsglobal.com/feed/
+  - name: Defence Capital
+    url: https://defence.capital/feed/
+  - name: MP-IDSA
+    search: 'site:idsa.in'
+    outlet: MP-IDSA
+  - name: ORF
+    search: 'site:orfonline.org'
+    outlet: ORF
+  - name: Dawn
+    url: https://www.dawn.com/feeds/pakistan/
+  - name: 'Google News: China and LAC'
+    search: 'India China (LAC OR "Line of Actual Control" OR Ladakh OR Arunachal OR Doklam OR PLA)'
+  - name: 'Google News: Pakistan and LoC'
+    search: 'India Pakistan (LoC OR ceasefire OR terror OR army OR "Indus Waters" OR "Operation Sindoor")'
+  - name: 'Google News: Navy and IOR'
+    search: '"Indian Navy" OR "Indian Ocean Region" OR "INS Vikrant" OR "Indian Coast Guard"'
+  - name: 'Google News: Procurement and DRDO'
+    search: 'India (DRDO OR "Defence Acquisition Council" OR BrahMos OR Tejas OR "Hindustan Aeronautics" OR "defence ministry")'
+  - name: 'Google News: Internal security'
+    search: 'India (Naxal OR Maoist OR NIA OR UAPA OR "terror module" OR "Intelligence Bureau" OR insurgents)'
+
+world:
+  - name: Reuters
+    search: 'site:reuters.com (military OR missile OR troops OR war OR ceasefire OR sanctions OR nuclear)'
+    outlet: Reuters
+  - name: AP
+    search: 'site:apnews.com (military OR missile OR troops OR war OR ceasefire OR nuclear)'
+    outlet: AP
+  - name: BBC
+    url: https://feeds.bbci.co.uk/news/world/rss.xml
+  - name: Al Jazeera
+    url: https://www.aljazeera.com/xml/rss/all.xml
+  - name: France 24
+    url: https://www.france24.com/en/rss
+  - name: The Diplomat
+    url: https://thediplomat.com/feed/
+  - name: Defense News
+    url: https://www.defensenews.com/arc/outboundfeeds/rss/?outputType=xml
+  - name: Breaking Defense
+    url: https://breakingdefense.com/feed/
+  - name: The War Zone
+    url: https://www.twz.com/feed
+  - name: USNI News
+    url: https://news.usni.org/feed
+  - name: Naval News
+    url: https://www.navalnews.com/feed/
+  - name: Janes
+    search: 'site:janes.com'
+    outlet: Janes
+  - name: Institute for the Study of War
+    search: 'site:understandingwar.org'
+    outlet: Institute for the Study of War
+  - name: Kyiv Independent
+    url: https://kyivindependent.com/news-archive/rss/
+  - name: Al-Monitor
+    url: https://www.al-monitor.com/rss
+  - name: Yonhap
+    url: https://en.yna.co.kr/RSS/news.xml
+  - name: Lowy Institute
+    url: https://www.lowyinstitute.org/the-interpreter/rss.xml
+  - name: 'Google News: Africa and Latin America'
+    search: '(Sudan OR Sahel OR Somalia OR Congo OR Venezuela OR Haiti) (army OR rebels OR coup OR militants OR ceasefire)'

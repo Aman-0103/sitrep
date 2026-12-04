@@ -1,0 +1,132 @@
+# How Sitrep scores stories and decides where they go.
+#
+# Lists are written as  points: [words].  Words in a headline count double.
+# Lower-case words match any case and plurals. Words with capitals match exactly
+# as written, so "US" is not confused with "us".
+
+min_score: 17          # weaker stories are left out
+india_boost: 1.4       # for stories in the World half that mention India
+per_section: {india: 5, world: 4}
+
+# Any of these in a headline drops the story.
+exclude: [
+  cricket, t20, odi, ipl, bcci, wicket, innings, world cup, asia cup, football, hockey, chess,
+  olympics, badminton, kabaddi, bollywood, box office, film, movie, trailer, actor, actress,
+  horoscope, recipe, lottery, admit card, answer key, apply online, vacancy, vacancies,
+  recruitment 2026, recruitment 2027, sarkari, syllabus, cut off, share price, stock price,
+  stocks to, multibagger, target price, brokerage, dividend, sensex, nifty, shares jump,
+  shares surge, shares rise, shares fall, live updates, live blog, as it happened, quiz,
+  gift ideas, photo gallery, in pics, in pictures, 'live:', war live, greets, greetings, best wishes,
+  anniversary, years on,
+]
+
+# What counts as mentioning India.
+india: [
+  india, indian, new delhi, modi, jaishankar, rajnath, ajit doval, drdo, isro, kashmir, ladakh,
+  arunachal, andaman, indo-pak, indo-us,
+]
+
+# How much to trust each outlet. Multiplies the score.
+sources:
+  default: 0.6
+  1.3: [PIB, Reuters, The Hindu, The Indian Express, ThePrint]
+  1.2: [AP, AP News, BBC, The Economic Times, The Tribune, MP-IDSA, Janes, USNI News, Hindustan Times, Institute for the Study of War]
+  1.1: [Bharat Shakti, StratNews Global, Defence Capital, ORF, Al Jazeera, France 24, The Diplomat, Defense News, Breaking Defense, The War Zone, Naval News, Al-Monitor, Lowy Institute, Business Standard, The Times of India, India Today, NDTV, DD News, News On AIR]
+  1.0: [Dawn, Kyiv Independent, Yonhap, Mint, The Week, Deccan Herald, The New Indian Express, The Wire, Firstpost, ANI]
+  0.5: [IDRW, idrw.org, Indian Defence News, indiandefensenews.in, Defence.in, Eurasian Times, EurAsian Times]
+  0: [Kashmir Media Service, Global Times, Xinhua, Sputnik, RT]
+
+# Importance, wherever the story is filed.
+signals:
+  6: [cabinet committee on security, nuclear test, declares war, invasion, military coup, coup attempt]
+  5: [ballistic missile, hypersonic, ceasefire, airstrike, air strike, nuclear, test-fired, test-fires, flight test, flight trial, maiden flight, blockade, peace deal]
+  4: [killed, troops, missile, warship, fighter jet, sanctions, treaty, hostage, martyred, soldiers, terror, terrorist, terrorism, air defence, air defense, airspace, incursion, deterrence, deterrent]
+  3: [war, attack, strike, military, army, navy, air force, defence, defense, weapon, submarine, border, drone, security]
+  2: [minister, summit, talks, agreement, deal, deploy, deployment, exercise, drill, intelligence]
+
+sections:
+  # India half. `india_words` count only when the story comes from an Indian outlet or mentions India.
+  china_lac:
+    title: China & LAC
+    half: india
+    words:
+      7: [LAC, line of actual control, india-china, sino-indian, galwan, depsang, demchok, pangong, doklam, tawang, siliguri corridor]
+      5: [ladakh, arunachal]
+      3: [sikkim, tibet, tibetan, medog]
+    india_words:
+      6: [PLA, chinese army, chinese troops, chinese military]
+      4: [china, chinese, beijing]
+      3: [border]
+  pakistan_loc:
+    title: Pakistan & LoC
+    half: india
+    words:
+      7: [LoC, line of control, ceasefire violation, operation sindoor, PoK, PoJK, indus waters]
+      6: [pakistan, pakistani, pak, asim munir, balochistan, baloch, CPEC, gwadar, TTP]
+      5: [islamabad, rawalpindi, khyber pakhtunkhwa]
+      3: [poonch, rajouri, kupwara, uri, kargil, siachen, kashmir]
+    india_words:
+      4: [infiltration, cross-border]
+  navy_ior:
+    title: Navy & IOR
+    half: india
+    words:
+      7: [indian navy, indian ocean region, IOR, indian coast guard, diego garcia, hambantota]
+      5: [indian ocean, INS, maldives, seychelles, mauritius, andaman, nicobar, chagos]
+      3: [sri lanka, sri lankan, colombo]
+    india_words:
+      5: [navy, naval, warship, frigate, destroyer, corvette, submarine, aircraft carrier, coast guard, maritime]
+  procurement_drdo:
+    title: Procurement & DRDO
+    half: india
+    words:
+      7: [drdo, defence acquisition council, hindustan aeronautics, HAL, bharat electronics, BEL, bharat dynamics, BEML, mazagon dock, garden reach, goa shipyard, tejas, AMCA, brahmos, pinaka, zorawar]
+      5: [make in india, aatmanirbhar, atmanirbhar, agni, akash missile, rafale, su-30mki]
+    india_words:
+      6: [defence procurement, defence deal, arms sale, arms deal, sale to india, sales to india, defence export, defence production, defence industry, defence contract]
+      4: [procurement, contract, order, tender, induct, inducted, induction, acquire, acquisition, indigenous, test-fire, test-fired, missile, radar, howitzer, fighter jet]
+      2: [crore, helicopter, drone, engine, ammunition, tank]
+  internal_security:
+    title: Intelligence & internal security
+    half: india
+    words:
+      7: [NIA, UAPA, intelligence bureau, R&AW, naxal, naxalite, maoist, left-wing extremism, terror module, khalistan, khalistani, ULFA]
+      5: [manipur, CRPF, BSF, hizbul, jaish, lashkar]
+    india_words:
+      5: [terrorist, terror, terrorism, militant, encounter, insurgent, insurgency, espionage, spy, IED, security forces, infiltration]
+      3: [kashmir, raid, arrested, smuggling, cyber attack, cyberattack]
+
+  # World half.
+  indo_pacific:
+    title: Indo-Pacific
+    half: world
+    words:
+      7: [taiwan, taiwanese, south china sea, indo-pacific, aukus, north korea, kim jong un, scarborough]
+      5: [philippines, philippine, japan, japanese, south korea, korean, myanmar, vietnam, bangladesh, australia, australian, china, chinese, beijing, PLA]
+      3: [indonesia, malaysia, thailand, cambodia, asean, pacific, nepal]
+  europe:
+    title: Russia–Ukraine & Europe
+    half: world
+    words:
+      7: [ukraine, ukrainian, kyiv, zelensky, zelenskyy, crimea, kharkiv, odesa, donetsk, kremlin, NATO]
+      5: [russia, russian, putin, moscow, poland, polish, belarus, baltic, EU, european union]
+      3: [europe, european, germany, german, france, french, UK, britain, british, finland, sweden]
+  middle_east:
+    title: Middle East
+    half: world
+    words:
+      7: [israel, israeli, gaza, hamas, hezbollah, houthi, iran, iranian, tehran, strait of hormuz, red sea, west bank]
+      5: [yemen, lebanon, syria, syrian, netanyahu, IDF, saudi, iraq]
+      3: [qatar, UAE, turkey, turkiye, egypt, jordan, kuwait, bahrain, oman]
+  great_powers:
+    title: US & great powers
+    half: world
+    words:
+      7: [pentagon, white house, arms control, new start, security council, us-china, us-russia, nuclear arsenal]
+      5: [hegseth, state department, defense secretary, g7, g20, vance]
+      3: [trump, US, us army, us navy, us air force, us military, space force, united states, washington, congress]
+  rest_of_world:
+    title: Rest of world
+    half: world
+    words:
+      4: [africa, african, sudan, sahel, mali, niger, nigeria, congo, somalia, ethiopia, libya, venezuela, haiti, colombia, afghanistan, taliban]

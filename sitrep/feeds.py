@@ -1,0 +1,107 @@
+"""Fetch the feeds listed in feeds.yml."""
+
+import calendar
+import re
+import time
+from dataclasses import dataclass
+from datetime import datetime, timedelta, timezone
+from urllib.parse import urlencode
+
+import feedparser
+import requests
+import yaml
+
+from sitrep.text import calm, plain, snippet
+
+HEADERS = {
+    "User-Agent": "Mozilla/5.0 (compatible; FeedReader/1.0)",
+    "Accept": "application/rss+xml, application/atom+xml, application/xml;q=0.9, */*;q=0.8",
+}
+EDITIONS = {
+    "india": {"hl": "en-IN", "gl": "IN", "ceid": "IN:en"},
+    "world": {"hl": "en-US", "gl": "US", "ceid": "US:en"},
+}
+
+
+@dataclass(frozen=True)
+class Feed:
+    name: str
+    side: str  # "india" or "world"
+    url: str
+    outlet: str | None  # None when each story names its own
+
+
+@dataclass(frozen=True)
+class Item:
+    title: str
+    url: str
+    outlet: str
+    published: datetime
+    snippet: str
+    side: str
+
+
+def load_feeds(path="feeds.yml"):
+    with open(path, encoding="utf-8") as file:
+        listed = yaml.safe_load(file)
+    feeds = []
+    for side in ("india", "world"):
+        for entry in listed[side]:
+            if "search" in entry:
+                query = urlencode({"q": f"{entry['search']} when:1d", **EDITIONS[side]})
+                url = f"https://news.google.com/rss/search?{query}"
+                feeds.append(Feed(entry["name"], side, url, entry.get("outlet")))
+            else:
+                feeds.append(Feed(entry["name"], side, entry["url"], entry["name"]))
+    return feeds
+
+
+def parse(feed, content, now):
+    """Turn a feed's XML into items."""
+    items = []
+    for entry in feedparser.parse(content).entries:
+        stamp = entry.get("published_parsed") or entry.get("updated_parsed")
+        title, url = plain(entry.get("title")), entry.get("link", "")
+        if not stamp or not title or not url.startswith(("http://", "https://")):
+            continue
+        published = datetime.fromtimestamp(calendar.timegm(stamp), timezone.utc)
+        if published > now + timedelta(hours=12):
+            continue
+        source = plain(entry.get("source", {}).get("title"))
+        google = "news.google.com" in feed.url
+        if google and source:
+            title = re.sub(rf"\s+-\s+(?:www\.)?{re.escape(source)}$", "", title)
+        title = calm(re.sub(r"\s+\|\s+[^|]{1,30}$|^\([\w ]{2,20}\)\s+", "", title))
+        items.append(
+            Item(
+                title=title,
+                url=url,
+                outlet=feed.outlet or source or feed.name,
+                published=min(published, now),
+                # Google News puts a list of links where a summary would be.
+                snippet="" if google else snippet(entry.get("summary"), title),
+                side=feed.side,
+            )
+        )
+    return items
+
+
+def fetch(feed, now):
+    """A feed's items, or None if anything at all went wrong."""
+    try:
+        response = requests.get(feed.url, headers=HEADERS, timeout=20)
+        response.raise_for_status()
+        return parse(feed, response.content, now)
+    except Exception as error:
+        print(f"{feed.name} failed: {error}")
+        return None
+
+
+def fetch_all(feeds, now):
+    """One at a time, because Google News turns away bursts. Failures get two more tries."""
+    fetched = dict.fromkeys(feeds)
+    for wait in (0, 30, 90):
+        if failed := [feed for feed in feeds if fetched[feed] is None]:
+            time.sleep(wait)
+            fetched.update((feed, fetch(feed, now)) for feed in failed)
+    return {feed: items or [] for feed, items in fetched.items()}
