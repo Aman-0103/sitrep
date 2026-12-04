@@ -84,7 +84,7 @@ signals:
   6: [cabinet committee on security, nuclear test, declares war, invasion, military coup, coup attempt]
   5: [ballistic missile, hypersonic, ceasefire, airstrike, air strike, nuclear, test-fired, test-fires, flight test, flight trial, maiden flight, blockade, peace deal]
   4: [killed, troops, missile, warship, fighter jet, sanctions, treaty, hostage, martyred, soldiers, terror, terrorist, terrorism, air defence, air defense, airspace, incursion, deterrence, deterrent]
-  3: [war, attack, strike, military, army, navy, air force, defence, defense, weapon, submarine, border, drone, security]
+  3: [war, attack, strike, military, army, navy, air force, IAF, defence, defense, weapon, submarine, border, drone, security]
   2: [minister, summit, talks, agreement, deal, deploy, deployment, exercise, drill, intelligence]
 
 sections:
@@ -104,7 +104,7 @@ sections:
     title: Pakistan & LoC
     half: india
     words:
-      7: [LoC, line of control, ceasefire violation, operation sindoor, PoK, PoJK, indus waters]
+      7: [LoC, line of control, ceasefire violation, operation sindoor, op sindoor, PoK, PoJK, indus waters]
       6: [pakistan, pakistani, pak, asim munir, balochistan, baloch, CPEC, gwadar, TTP]
       5: [islamabad, rawalpindi, khyber pakhtunkhwa]
       3: [poonch, rajouri, kupwara, uri, kargil, siachen, kashmir]
