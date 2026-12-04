@@ -87,6 +87,11 @@ class Rules:
 
     def judge(self, item):
         """Return a Story, or None if the item should be left out."""
+        story = self.score(item)
+        return story if story and story.score >= self.min_score else None
+
+    def score(self, item):
+        """Score and file an item, however weak. None if its outlet or headline is excluded."""
         trust = self.trust.get(_outlet(item.outlet), self.default_trust)
         if not trust or self.exclude.search(item.title):
             return None
@@ -113,8 +118,6 @@ class Rules:
 
         # One strong topic word is enough: naming five countries is not five times the news.
         score = trust * (topic + sum(_points(self.signals, item)))
-        if score < self.min_score:
-            return None
         angle = half == "world" and mentions_india
         return Story(item, round(score, 1), half, section, in_headline, angle, self.india_boost if angle else 1)
 

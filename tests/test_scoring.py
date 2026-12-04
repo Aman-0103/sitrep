@@ -49,6 +49,17 @@ def test_indian_topics_go_to_the_india_half_whoever_reports_them(rules):
     assert rules.judge(item("Russia sends warship after missile scare")).section == "europe"
 
 
+def test_mainstream_indian_outlets_outrank_unknown_ones():
+    rules = Rules.load()
+
+    def score(outlet):
+        return rules.score(item("Army chief reviews preparedness along LAC in eastern Ladakh", outlet, "india")).score
+
+    # As Google News spells them.
+    for outlet in ("WION", "News18", "Zee News English", "The Statesman", "Deccan Chronicle", "The Financial Express"):
+        assert score(outlet) > score("Some Unknown Blog")
+
+
 def test_the_real_settings_load():
     rules = Rules.load()
     assert {"india", "world"} == {section.half for section in rules.sections}

@@ -33,7 +33,12 @@ sources:
   1.3: [PIB, Reuters, The Hindu, The Indian Express, ThePrint]
   1.2: [AP, AP News, BBC, The Economic Times, The Tribune, MP-IDSA, Janes, USNI News, Hindustan Times, Institute for the Study of War]
   1.1: [Bharat Shakti, StratNews Global, Defence Capital, ORF, Al Jazeera, France 24, The Diplomat, Defense News, Breaking Defense, The War Zone, Naval News, Al-Monitor, Lowy Institute, Business Standard, The Times of India, India Today, NDTV, DD News, News On AIR]
-  1.0: [Dawn, Kyiv Independent, Yonhap, Mint, The Week, Deccan Herald, The New Indian Express, The Wire, Firstpost, ANI]
+  # Names as Google News writes them, so some outlets are listed twice.
+  1.0: [Dawn, Kyiv Independent, Yonhap, Mint, Livemint, The Week, Deccan Herald, The New Indian Express, The Wire, Firstpost, ANI, ANI News,
+    WION, News18, Zee News, Zee News English, The Statesman, Deccan Chronicle, Financial Express, financialexpress.com,
+    Telegraph India, Outlook India, The Pioneer, Free Press Journal, Times Now, Republic World, DD India, CNBC TV18, Moneycontrol.com,
+    United News of India, IANS LIVE, ETV Bharat, India Today NE, Rediff.com, Mid-Day, MillenniumPost, The Hans India, Telangana Today,
+    DT Next, Daily Excelsior, Rising Kashmir, Mathrubhumi English, Kerala Kaumudi]
   0.5: [IDRW, idrw.org, Indian Defence News, indiandefensenews.in, Defence.in, Eurasian Times, EurAsian Times]
   0: [Kashmir Media Service, Global Times, Xinhua, Sputnik, RT]
 

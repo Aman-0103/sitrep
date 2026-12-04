@@ -29,6 +29,7 @@ def make(now, archive=ARCHIVE):
     weight = dedupe.rarity(item.title for item in items)
     groups = dedupe.merge([story for item in items if (story := rules.judge(item))], weight)
     stories = dedupe.choose(groups, shown(past), weight)
+    log_near_misses(items, groups, shown(past), weight, rules)
     return {
         "name": NAME,
         "date": now.astimezone(IST).date().isoformat(),
@@ -36,6 +37,19 @@ def make(now, archive=ARCHIVE):
         **arrange(stories, rules),
         **feed_report(fetched, past, now),
     }
+
+
+def log_near_misses(items, groups, seen, weight, rules):
+    """Print the best stories that scored too low, to help tune keywords.yml."""
+    weak = [story for item in items if (story := rules.score(item)) and story.score < rules.min_score]
+    seen = seen + [(story.item.url, story.item.title) for group in groups for story in group]
+    missed = dedupe.choose(dedupe.merge(weak, weight), seen, weight)
+    print(f"Near misses (min_score is {rules.min_score}):")
+    for section in rules.sections:
+        print(f"  {section.title}")
+        best = sorted((s for s in missed if s.section == section.key), key=lambda s: -s.score)[:3]
+        for story in best:
+            print(f"    {story.score:4}  {story.item.title} ({story.item.outlet})")
 
 
 def window(now, past):

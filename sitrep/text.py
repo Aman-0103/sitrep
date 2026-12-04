@@ -24,7 +24,7 @@ STOPWORDS = frozenset(
 SAME_WORD = {
     "strike": "attack", "strikes": "attack", "struck": "attack", "hit": "attack", "hits": "attack",
     "dead": "killed", "deaths": "killed", "central": "centre",
-    "american": "us", "british": "uk", "center": "centre", "chinese": "china", "defense": "defence",
+    "american": "us", "british": "uk", "center": "centre", "chinese": "china", "defense": "defence", "defenses": "defence",
     "cr": "crore", "french": "france", "indian": "india", "iranian": "iran", "israeli": "israel",
     "japanese": "japan", "pakistani": "pakistan", "pak": "pakistan", "russian": "russia",
     "saudis": "saudi", "syrian": "syria", "turkish": "turkey", "ukrainian": "ukraine",

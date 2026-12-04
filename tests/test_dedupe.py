@@ -2,6 +2,7 @@ from conftest import item
 
 from sitrep import dedupe
 from sitrep.rank import Story
+from sitrep.text import tokens
 
 # Ordinary headlines, so the tests know which words are common and which are rare.
 BACKGROUND = [
@@ -42,6 +43,10 @@ def test_a_third_report_can_link_two_that_look_different():
     link = story("Tanker ablaze near Aden after Houthi missile, crew rescued off Yemen")
     assert len(groups(first, second)) == 2
     assert len(groups(first, second, link)) == 1
+
+
+def test_british_and_american_spellings_of_defence_match():
+    assert tokens("Air defense") == tokens("Air defence") == tokens("Air defenses") == tokens("Air defences")
 
 
 def test_different_sums_of_money_are_different_stories():
