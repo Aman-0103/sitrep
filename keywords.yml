@@ -18,7 +18,7 @@ exclude: [
   shares surge, shares rise, shares fall, live updates, live blog, as it happened, quiz,
   gift ideas, photo gallery, in pics, in pictures, 'live:', war live, greets, greetings, best wishes,
   anniversary, years on, when and where, where to watch, need to know, gk questions, ballerina,
-  ballet, opera house,
+  ballet, opera house, fact check,
 ]
 
 # What counts as mentioning India.
@@ -40,7 +40,44 @@ sources:
     United News of India, IANS LIVE, ETV Bharat, India Today NE, Rediff.com, Mid-Day, MillenniumPost, The Hans India, Telangana Today,
     DT Next, Daily Excelsior, Rising Kashmir, Mathrubhumi English, Kerala Kaumudi]
   0.5: [IDRW, idrw.org, Indian Defence News, indiandefensenews.in, Defence.in, Eurasian Times, EurAsian Times]
-  0: [Kashmir Media Service, Global Times, Xinhua, Sputnik, RT]
+  0: [Kashmir Media Service, Global Times, Xinhua, Sputnik, RT,
+    BOOM, BOOM Fact Check, Alt News, FACTLY, AFP Fact Check, Reuters Fact Check]   # fact-checkers have their own section
+
+# Sourcing labels. Headlines only. Stories are checked in this order:
+# Disputed, Claim, Unverified, Official, Confirmed, Reported.
+labels:
+  # Any of these makes a story Unverified.
+  hedges: [reportedly, sources say, sources said, likely, could, alleged, allegedly, unconfirmed, viral]
+  # A story is a Claim when its headline has one of `claims` and one of `battle`,
+  # and no trusted outlet reports it as fact.
+  claims: [
+    claim, claimed, claiming, says it, say it, say they, according to ISPR, ISPR says, pakistan army says, russia says,
+    ukraine says, kremlin says, israel says, IDF says, iran says, guards say, hamas says, hezbollah says, houthis say, taliban says,
+  ]
+  battle: [
+    kill, killed, dead, death, casualties, wounded, shot down, shoots down, downed, destroy, destroyed,
+    capture, captured, seize, seized, strike, struck, attack, attacked, hit, intercepted, repelled,
+    neutralised, troops, soldiers, militants, terrorists, drone, missile, fighter jet, warship,
+  ]
+  # A story any of these reported is Official.
+  official: [
+    PIB, Press Information Bureau, Ministry of Defence, Ministry of External Affairs, mod.gov.in, mea.gov.in,
+    Indian Army, Indian Navy, Indian Air Force, indianarmy.nic.in, indiannavy.nic.in, indianairforce.nic.in,
+  ]
+  # Outlets that credit the same agency count as one source. "AP" alone is often Andhra Pradesh.
+  wires:
+    PTI: [PTI, Press Trust of India]
+    ANI: [ANI]
+    IANS: [IANS]
+    Reuters: [Reuters]
+    AP: [(AP), AP News, Associated Press]
+    AFP: [AFP, Agence France-Presse]
+  # A fact-checker's headline counts as a fact-check only with one of these.
+  debunks: [
+    fake, 'false', falsely, misleading, misrepresented, misconstrue, miscaptioned, misidentified, deepfake, debunk,
+    debunked, fabricated, manipulated, ai-generated, unrelated, fact check,
+    passed off, not true, no evidence, altered, refute,
+  ]
 
 # Importance, wherever the story is filed.
 signals:

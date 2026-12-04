@@ -6,6 +6,7 @@ from dataclasses import dataclass
 import yaml
 
 from sitrep.feeds import Item
+from sitrep.text import tokens
 
 
 @dataclass(frozen=True)
@@ -17,6 +18,9 @@ class Story:
     india_headline: bool = False
     india_angle: bool = False
     boost: float = 1  # world stories that mention India rise within the World half
+    label: str = "Reported"  # how well it is sourced, see sources.py
+    reported_by: tuple = ()
+    fact_check: Item | None = None
 
     @property
     def world_score(self):
@@ -76,11 +80,34 @@ class Rules:
             for name in names
         }
         self.default_trust = rules["sources"]["default"]
+        labels = rules["labels"]
+        self.hedges, self.claims, self.battle, self.debunks = (
+            _pattern(labels[name]) for name in ("hedges", "claims", "battle", "debunks")
+        )
+        self.debunk_words = frozenset().union(*map(tokens, labels["debunks"]))
+        self.official = {_outlet(name) for name in labels["official"]}
+        self.wires = {name: _pattern(words) for name, words in labels["wires"].items()}
 
     @classmethod
     def load(cls, path="keywords.yml"):
         with open(path, encoding="utf-8") as file:
             return cls(yaml.safe_load(file))
+
+    def trust_in(self, outlet):
+        return self.trust.get(_outlet(outlet), self.default_trust)
+
+    def is_official(self, outlet):
+        return _outlet(outlet) in self.official
+
+    def wire(self, item):
+        """The news agency a report comes from, if it is one or credits one."""
+        if (first := item.outlet.split()[0]) in self.wires:
+            return first
+        text = f"{item.title} {item.snippet}"
+        return next((name for name, pattern in self.wires.items() if pattern.search(text)), None)
+
+    def source(self, item):
+        return self.wire(item) or _outlet(item.outlet)
 
     def mentions_india(self, text):
         return bool(self.india.search(re.sub(r"(?i)\bindian ocean\b|\bwest indian", " ", text)))
@@ -92,7 +119,7 @@ class Rules:
 
     def score(self, item):
         """Score and file an item, however weak. None if its outlet or headline is excluded."""
-        trust = self.trust.get(_outlet(item.outlet), self.default_trust)
+        trust = self.trust_in(item.outlet)
         if not trust or self.exclude.search(item.title):
             return None
 

@@ -88,3 +88,21 @@ world:
     url: https://www.lowyinstitute.org/the-interpreter/rss.xml
   - name: 'Google News: Africa and Latin America'
     search: '(Sudan OR Sahel OR Somalia OR Congo OR Venezuela OR Haiti) (army OR rebels OR coup OR militants OR ceasefire)'
+
+# Used only to mark stories as Disputed and to fill the Fact checks section.
+fact_check:
+  - name: BOOM
+    search: 'site:boomlive.in'
+    outlet: BOOM
+  - name: Alt News
+    url: https://www.altnews.in/feed/
+  - name: Factly
+    url: https://factly.in/feed/
+  - name: PIB Fact Check   # has no feed, so this finds news reports of its fact-checks
+    search: 'PIB (intitle:"fact check" OR intitle:fake OR intitle:debunks)'
+  - name: AFP Fact Check
+    search: 'site:factcheck.afp.com'
+    outlet: AFP Fact Check
+  - name: Reuters Fact Check
+    search: 'site:reuters.com/fact-check'
+    outlet: Reuters Fact Check

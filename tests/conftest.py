@@ -15,6 +15,14 @@ RULES = {
     "india": ["india", "indian"],
     "sources": {"default": 1, 1.5: ["PIB"], 0: ["Rumour Mill"]},
     "signals": {4: ["missile", "killed"], 2: ["talks"]},
+    "labels": {
+        "hedges": ["reportedly", "could"],
+        "claims": ["claim", "says it", "according to ISPR"],
+        "battle": ["shot down", "killed", "captured"],
+        "official": ["PIB"],
+        "wires": {"PTI": ["PTI"], "ANI": ["ANI"], "IANS": ["IANS"], "Reuters": ["Reuters"], "AP": ["(AP)"], "AFP": ["AFP"]},
+        "debunks": ["fake", "false"],
+    },
     "sections": {
         "pakistan": {"title": "Pakistan & LoC", "half": "india", "words": {6: ["pakistan", "LoC"]}},
         "navy": {"title": "Navy & IOR", "half": "india", "words": {7: ["indian navy"]}, "india_words": {5: ["warship"]}},

@@ -42,7 +42,7 @@ def message(brief, page):
     day = datetime.fromisoformat(brief["generated"])
     lines = [f"<b>{NAME}</b> · {day:%a} {day.day} {day:%b}", ""]
     for number, story in enumerate(brief["india"]["top"], 1):
-        lines.append(f'{number}. <a href="{escape(story["url"])}">{escape(story["title"])}</a> ({escape(story["outlet"])})')
+        lines.append(f'{number}. <a href="{escape(story["url"])}">{escape(story["title"])}</a> ({escape(story["outlet"])} · {story["label"]})')
     return "\n".join([*lines, "", f'<a href="{escape(page)}">Read the full brief</a>'])
 
 

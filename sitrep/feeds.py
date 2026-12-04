@@ -21,12 +21,16 @@ EDITIONS = {
     "india": {"hl": "en-IN", "gl": "IN", "ceid": "IN:en"},
     "world": {"hl": "en-US", "gl": "US", "ceid": "US:en"},
 }
+# Google News writes some outlets more than one way.
+SAME_OUTLET = {"pib.gov.in": "PIB", "Livemint": "Mint", "financialexpress.com": "The Financial Express"}
+EDITIONS["fact_check"] = EDITIONS["india"]
+FACT_CHECK_DAYS = 3
 
 
 @dataclass(frozen=True)
 class Feed:
     name: str
-    side: str  # "india" or "world"
+    side: str  # "india", "world" or "fact_check"
     url: str
     outlet: str | None  # None when each story names its own
 
@@ -45,15 +49,22 @@ def load_feeds(path="feeds.yml"):
     with open(path, encoding="utf-8") as file:
         listed = yaml.safe_load(file)
     feeds = []
-    for side in ("india", "world"):
+    for side in ("india", "world", "fact_check"):
         for entry in listed[side]:
             if "search" in entry:
-                query = urlencode({"q": f"{entry['search']} when:1d", **EDITIONS[side]})
+                days = FACT_CHECK_DAYS if side == "fact_check" else 1
+                query = urlencode({"q": f"{entry['search']} when:{days}d", **EDITIONS[side]})
                 url = f"https://news.google.com/rss/search?{query}"
                 feeds.append(Feed(entry["name"], side, url, entry.get("outlet")))
             else:
                 feeds.append(Feed(entry["name"], side, entry["url"], entry["name"]))
     return feeds
+
+
+def _name(source):
+    """Some outlets come through as a web address."""
+    name = re.sub(r"^(?:https?://)?(?:www\.)?|/$", "", source)
+    return SAME_OUTLET.get(name, name)
 
 
 def parse(feed, content, now):
@@ -78,7 +89,7 @@ def parse(feed, content, now):
             Item(
                 title=title,
                 url=url,
-                outlet=feed.outlet or source or feed.name,
+                outlet=feed.outlet or _name(source) or feed.name,
                 published=min(published, now),
                 # Google News puts a list of links where a summary would be.
                 snippet="" if google else snippet(entry.get("summary"), title),

@@ -45,6 +45,16 @@ def merge(stories, weight):
     return groups
 
 
+def attach(groups, weak, weight):
+    """Add reports too weak to be shown on their own, so that every source is counted."""
+    for group in groups:
+        group += [
+            report
+            for report in weak
+            if any(likeness(report.item.title, story.item.title, weight) >= SAME_STORY for story in group)
+        ]
+
+
 def _numbers(title):
     return {word for word in tokens(title) if word.isdigit() and not 1900 <= int(word) < 2100}
 
@@ -63,5 +73,5 @@ def repeats(item, shown, weight):
 
 
 def choose(groups, shown, weight):
-    """One report per story, leaving out stories already shown."""
-    return [group[0] for group in groups if not repeats(group[0].item, shown, weight)]
+    """Leave out stories already shown."""
+    return [group for group in groups if not repeats(group[0].item, shown, weight)]

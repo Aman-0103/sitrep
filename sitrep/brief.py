@@ -6,8 +6,8 @@ from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from sitrep import dedupe
-from sitrep.feeds import fetch_all, load_feeds
+from sitrep import dedupe, sources
+from sitrep.feeds import FACT_CHECK_DAYS, fetch_all, load_feeds
 from sitrep.rank import Rules
 
 NAME = "Sitrep"
@@ -15,6 +15,7 @@ TAGLINE = "India's defence and geopolitics, every morning at six"
 IST = ZoneInfo("Asia/Kolkata")
 ARCHIVE = Path("archive")
 TOP = 5
+FACT_CHECKS = 4
 QUIET_DAYS = 3
 MEMORY_DAYS = 7
 
@@ -23,13 +24,23 @@ def make(now, archive=ARCHIVE):
     rules, past = Rules.load(), earlier_briefs(now, archive)
     fetched = fetch_all(load_feeds(), now)
     since = window(now, past)
-    items = [item for found in fetched.values() for item in found if item.published >= since]
+    items = [
+        item for feed, found in fetched.items() for item in found if feed.side != "fact_check" and item.published >= since
+    ]
+    checks = [
+        item
+        for feed, found in fetched.items()
+        for item in found
+        if feed.side == "fact_check" and item.published >= now - timedelta(days=FACT_CHECK_DAYS)
+    ]
     if not items:
         sys.exit("No feed returned anything, so the last brief stays up.")
     weight = dedupe.rarity(item.title for item in items)
     groups = dedupe.merge([story for item in items if (story := rules.judge(item))], weight)
-    stories = dedupe.choose(groups, shown(past), weight)
-    log_near_misses(items, groups, shown(past), weight, rules)
+    weak = [story for item in items if (story := rules.score(item)) and story.score < rules.min_score]
+    dedupe.attach(groups, weak, weight)
+    log_near_misses(weak, groups, shown(past), weight, rules)
+    stories = [sources.describe(group, checks, rules, weight) for group in dedupe.choose(groups, shown(past), weight)]
     return {
         "name": NAME,
         "date": now.astimezone(IST).date().isoformat(),
@@ -39,11 +50,10 @@ def make(now, archive=ARCHIVE):
     }
 
 
-def log_near_misses(items, groups, seen, weight, rules):
+def log_near_misses(weak, groups, seen, weight, rules):
     """Print the best stories that scored too low, to help tune keywords.yml."""
-    weak = [story for item in items if (story := rules.score(item)) and story.score < rules.min_score]
     seen = seen + [(story.item.url, story.item.title) for group in groups for story in group]
-    missed = dedupe.choose(dedupe.merge(weak, weight), seen, weight)
+    missed = [group[0] for group in dedupe.choose(dedupe.merge(weak, weight), seen, weight)]
     print(f"Near misses (min_score is {rules.min_score}):")
     for section in rules.sections:
         print(f"  {section.title}")
@@ -60,7 +70,7 @@ def window(now, past):
 
 
 def arrange(stories, rules):
-    """Top 5s first, then the sections. Every story is used once."""
+    """Top 5s first, then the sections. Every story is used once, and disputed ones only as fact checks."""
     left = list(stories)
 
     def take(half, wanted, limit):
@@ -72,11 +82,12 @@ def arrange(stories, rules):
             left.remove(story)
         return [entry(story, half) for story in chosen]
 
+    disputed = take("india", lambda s: s.label == "Disputed", len(left))[:FACT_CHECKS]
     top = {
         "india": take("india", lambda s: s.half == "india" or s.india_headline, TOP),
         "world": take("world", lambda s: s.half == "world", TOP),
     }
-    return {
+    halves = {
         half: {
             "top": top[half],
             "sections": [
@@ -90,18 +101,23 @@ def arrange(stories, rules):
         }
         for half in ("india", "world")
     }
+    halves["india"]["sections"].append({"title": "Fact checks", "stories": disputed})
+    return halves
 
 
 def entry(story, half):
-    item = story.item
+    item, check = story.item, story.fact_check
     return {
         "title": item.title,
         "outlet": item.outlet,
+        "label": story.label,
+        "reported_by": list(story.reported_by) or [item.outlet],
         "published": item.published.astimezone(IST).isoformat(timespec="minutes"),
         "url": item.url,
         "snippet": item.snippet,
         "india_angle": story.india_angle and half == "world",
         "score": round(story.world_score if half == "world" else story.score, 1),
+        "fact_check": {"title": check.title, "outlet": check.outlet, "url": check.url} if check else None,
     }
 
 

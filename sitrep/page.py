@@ -7,6 +7,7 @@ from pathlib import Path
 from string import Template
 
 from sitrep.brief import NAME, TAGLINE
+from sitrep.sources import WEAK
 
 PAGE = Path("docs/index.html")
 TEMPLATE = Template(Path(__file__).with_name("page.html").read_text("utf-8"))
@@ -27,6 +28,12 @@ def when(story, brief):
 def long_date(brief):
     time = datetime.fromisoformat(brief["generated"])
     return f"{time:%A} {time.day} {time:%B %Y}, {clock(time)}"
+
+
+def backers(story):
+    """ "Reported by: BBC, Reuters +2". Wire copies are already counted once."""
+    first, rest = story["reported_by"][:2], len(story["reported_by"]) - 2
+    return f"Reported by: {', '.join(first)}" + (f" +{rest}" if rest > 0 else "")
 
 
 def warning(brief):
@@ -67,9 +74,13 @@ def _half(key, title, brief):
 def _story(story, brief):
     angle = ' <span class="angle">India angle</span>' if story["india_angle"] else ""
     snippet = f"<p>{escape(story['snippet'])}</p>" if story["snippet"] else ""
+    weak = " weak" if story["label"] in ("Disputed", *WEAK) else ""
+    label = f'<span class="label{weak}">{escape(story["label"])}</span> '
+    if check := story["fact_check"]:
+        snippet += f'<p class="check">{escape(check["outlet"])}: <a href="{escape(check["url"])}">{escape(check["title"])}</a></p>'
     return (
         f'<li><a href="{escape(story["url"])}">{escape(story["title"])}</a>'
-        f'<p class="meta">{escape(story["outlet"])} · {when(story, brief)}{angle}</p>{snippet}</li>'
+        f'<p class="meta">{label}{escape(backers(story))} · {when(story, brief)}{angle}</p>{snippet}</li>'
     )
 
 
@@ -93,7 +104,9 @@ def _bullets(stories, brief):
     lines = []
     for story in stories:
         angle = " **India angle**" if story["india_angle"] else ""
-        lines.append(f"- [{_plain(story['title'])}](<{story['url']}>) · {_plain(story['outlet'])}, {when(story, brief)}{angle}")
+        lines.append(f"- [{_plain(story['title'])}](<{story['url']}>) · {_plain(backers(story))} · {when(story, brief)} · **{story['label']}**{angle}")
+        if check := story["fact_check"]:
+            lines.append(f"  Fact check: [{_plain(check['title'])}](<{check['url']}>) ({_plain(check['outlet'])})")
         if story["snippet"]:
             lines.append(f"  {_plain(story['snippet'])}")
     return "\n".join(lines)

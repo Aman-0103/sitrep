@@ -97,16 +97,19 @@ li p { margin-top: 0.4rem; color: var(--body); font-size: 1rem; }
 li p:not(.meta) { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; }
 li .meta { color: var(--soft); font-size: 0.92rem; }
 
-.angle {
+.angle, .label {
   display: inline-block;
-  margin-left: 0.3rem;
   padding: 0 0.5rem;
-  border: 1px solid var(--india);
+  border: 1px solid currentColor;
   border-radius: 1rem;
-  color: var(--india);
   font-size: 0.82rem;
   font-weight: 600;
 }
+.angle { margin-left: 0.3rem; color: var(--india); }
+.label { margin-right: 0.2rem; }
+.weak { border-color: var(--soft); background: var(--soft); color: var(--paper); }
+li .check a { font-size: inherit; font-weight: 600; text-decoration: underline; }
 
 .nothing { padding: 0.9rem 0; border-top: 1px solid var(--rule); color: var(--soft); }
+footer p + p { margin-top: 0.4rem; }
 footer { margin-top: 2.4rem; padding-top: 1rem; border-top: 1px solid var(--rule); color: var(--soft); font-size: 0.9rem; }
