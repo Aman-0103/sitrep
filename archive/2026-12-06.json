@@ -1,0 +1,869 @@
+{
+  "name": "Sitrep",
+  "date": "2026-12-06",
+  "generated": "2026-12-06T13:25:50+05:30",
+  "india": {
+    "top": [
+      {
+        "title": "DRDO conducts successful flight-test of quasi-ballistic missile ‘Pralay’",
+        "outlet": "PIB",
+        "label": "Official",
+        "reported_by": [
+          "PIB"
+        ],
+        "published": "2026-12-05T14:07+05:30",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zcE5maXYtX0k0ZDhMUXBoU1R4T3FrUWNGb3B3eUhCcDItSmZHc3pMbXJqTHZ0Q3c3ZnlSc3dCekkzZ19wX0xoeWZObkZvaDRRcE8wTWlGdU96a19ZNG5USndxdElBU0pPSjFrR25QT2hGYWlObjB4X1E5dEU?oc=5",
+        "snippet": "",
+        "india_angle": false,
+        "score": 54.6,
+        "fact_check": null
+      },
+      {
+        "title": "Pakistani official says 5 killed in Balochistan mine camp attack; about two dozen still hostage",
+        "outlet": "The Economic Times",
+        "label": "Confirmed",
+        "reported_by": [
+          "The Economic Times",
+          "AP",
+          "The Tribune",
+          "BBC",
+          "France 24",
+          "Al-Monitor",
+          "Al Jazeera",
+          "Al-Monitor",
+          "StratNews Global",
+          "Outlook India",
+          "Indiablooms",
+          "blue News",
+          "Pakistan Today",
+          "EasternEye",
+          "Asianet Newsable",
+          "DNP India",
+          "The News Pakistan",
+          "The New York Times",
+          "cwibc.co.id"
+        ],
+        "published": "2026-12-05T16:56+05:30",
+        "url": "https://economictimes.indiatimes.com/news/defence/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-about-two-dozen-still-hostage/articleshow/136478606.cms",
+        "snippet": "Gunmen targeted a mining camp in Balochistan, leading to the deaths of four civilians and a security personnel. The attack left two dozen individuals held hostage, including…",
+        "india_angle": false,
+        "score": 44.4,
+        "fact_check": null
+      },
+      {
+        "title": "Iconic 1971 War Painting Showing Pak Troops Surrender Returns To Army Chief's Office",
+        "outlet": "NDTV",
+        "label": "Confirmed",
+        "reported_by": [
+          "NDTV",
+          "The Tribune",
+          "The Business Standard",
+          "India Today",
+          "The Times of India",
+          "Moneycontrol.com",
+          "Swarajya",
+          "Daily Observer",
+          "India News Network",
+          "News9live",
+          "Shop SSBCrack"
+        ],
+        "published": "2026-12-06T09:12+05:30",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSERUdDJ0S21RVFVhZTZjS1BldWV1ZTV4OGJfZmRqWmczOWl5VDkwTTFmUXVRYmZzYWFLckJkSWcyRHNUQktQZ0ViMW5XOWtHdWJhXzRQUHp1NkJvYmdibExsNW93U2VXaEFmLTFCUUJ6V1UzRXZ5a3JrNVQtc0ZWZTlaczhSdWZiejV4TG1pb1ZZRXg5WjUxSmJHa1VSeDZvODQwZjh3R3NOVkpDOVUxdzZ30gG6AUFVX3lxTE53TnJXMWE2SVhXMVF5TzFaaXNqeXhJVUJvNUkxc2VzdHdQTVNoS0FvdVcxcVEzMWJBYUl0by1OUU1rUmVIV29SQlE0VmlMTE5KZTJhNFYxTEtWU0VNT0VOdG00UXg1dTBJVXItdVczRTVFS1hvSVVfcU1JektJenR6bDM3S01iQmJKeWxMUW5ZZjRKa3J1M1JSbURBeUNSdGFjWWZuekduTVQzMkptVmF3NlAwZkhwb190UQ?oc=5",
+        "snippet": "",
+        "india_angle": false,
+        "score": 35.2,
+        "fact_check": null
+      },
+      {
+        "title": "Indian Naval War College delegation visits Russias historic cruiser Aurora, holds defence talks",
+        "outlet": "The Tribune",
+        "label": "Confirmed",
+        "reported_by": [
+          "The Tribune",
+          "ANI News",
+          "IANS LIVE",
+          "ИФЗ РАН"
+        ],
+        "published": "2026-12-05T23:02+05:30",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQd2NWcUFONEhxZk5yZS1SRFhFOHdxemFld0lWaDhYOGN2VWs3blU1Smt2TEJrYXhkVjJVbGM5bVJ6N3g5Qzhicll4X2Y2UHlNY3JaNFBQTjBEMWZnWjBmRnE1X1lLX2lsblM5UXRKRlRUcEx0Q3hCQjlGUWZJRjluMEJwZ1BXc2NwN2tLM3otOGxUN3JZMEJfM05wQV84OHlqOFJpUEtPREVxTmpXczdlTEo2VkR0X1N2cUZwQmlFNmp3UFEzdmJDR0NZZld1WWdF0gHUAUFVX3lxTFA1Z3VyLTNNcVk0MzhITEFtWV9XUDJDT3pzMGgwcFF3dDFUZlZrZ09BQ01KaWNFUm9zcFdDN1E5TmJLTGlOUEJiWE1EdFRfNDdHa09ERTJsM0hCUnQyeVFtRjUyZVlYUTdUQUluNDBJbURZM09pZ3Nxd0FwR1Uwc1Y1NC1DU3lNWE5vWUNyMFUtZDhnbjdJZE92dDBCdndyNW8yWlFieVJCbjVBUlV4c1d0azJvQ2tpTVBqajJBZEUtcHc3U3ZqMU5nTURCQ3NvOWFfb2Vt?oc=5",
+        "snippet": "",
+        "india_angle": false,
+        "score": 31.2,
+        "fact_check": null
+      },
+      {
+        "title": "Defence minister signs Rs 767cr deal with BEML for mine-laying equipment; self-propelled mine burier to b",
+        "outlet": "The Times of India",
+        "label": "Reported",
+        "reported_by": [
+          "The Times of India",
+          "The Defense Post"
+        ],
+        "published": "2026-12-05T22:49+05:30",
+        "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPRXA5R1doMjVsYjVBTk5wWVR4RHFYVXZqMnc3RW95VTlZUEpCd2puZnozREJMWnNsTnFoN3Q3enBkd0M1c200Q1ZuME9kSVhyRnNNdmtQMVZRbHJEUkFlTGZMMjhYR0F4UmtLSmNDanc0X1N2OHVFUktHSWxKNTIxY1dOQ1J2YWdWWFJfT1JrR0ZyUUh0b3V2c0hXb3pxZEFrRlhFUHBRUXZVX3JfTk1NNkJPUkd2SFpPUmszUjFmeHVwVU50cEVzLU1wQTZiWkMyQl91SWZVVzk1YXBDVE41S3I2Y0d2M0tCM004SWxhVmhDMk9tdFNLMGJPb0E1YWtBVTd0SmFIeENFSlJ1cFpxX3c1d1ptZ05ZRWFBRVRrQmdOM0pDbkJGM0JQX0dDOVh5NHFv0gG4AkFVX3lxTE90S1d5WXBqY3pQeVZIbm5sdmh0TFVtUi1Db05TQXhJUzlEM3NVRGVUbVhFTUFBemZfUDYwMUM5aVhGMzFwbEtkOGl2S1I5WTRRa3VzZFRQUnhDQ1NCc0ktYWRTM212YVUwVnVuWUxoT3dyQWhHdk5VS0w2SGVVR2lMenRDLTVqb3VxZDlHaTA3NDV2TnV2dWNlbnBtVkdvWXhmdWU5RV9IM3ozd2FMMm9lblYtbVVkNHVhTmxCSTlwY29iUDFTQ3VQX2h1bF9MMGk0LUZfQ181ZDlkVjczUFdsMVdmb1hTUm5DeVUxMnpxMjRUc09tN2xzYVF2bkVMdzFaSmtFR2pWSXg1LXRlMzZsajR1Y09MMGd3Qk13amlYRmhHWWdMSWVnOFM3SVVkUzdrX1FiaUF6NQ?oc=5",
+        "snippet": "",
+        "india_angle": false,
+        "score": 30.8,
+        "fact_check": null
+      }
+    ],
+    "sections": [
+      {
+        "title": "China & LAC",
+        "stories": [
+          {
+            "title": "The new battlefield has no borders: IAF chief Ashutosh Dixit on wars fought across multiple domains",
+            "outlet": "The Economic Times",
+            "label": "Reported",
+            "reported_by": [
+              "The Economic Times"
+            ],
+            "published": "2026-12-06T13:12+05:30",
+            "url": "https://economictimes.indiatimes.com/news/defence/the-new-battlefield-has-no-borders-iaf-chief-ashutosh-dixit-on-wars-fought-across-multiple-domains/articleshow/136495122.cms",
+            "snippet": "Air Chief Marshal Ashutosh Dixit spoke at IIT-ISM Dhanbad regarding India's vision for development by 2047. He highlighted the significance of Earth Sciences in achieving national…",
+            "india_angle": false,
+            "score": 28.8,
+            "fact_check": null
+          }
+        ]
+      },
+      {
+        "title": "Pakistan & LoC",
+        "stories": [
+          {
+            "title": "Get your own house in order: India rebuts Pak over Balochistan attack that killed 8",
+            "outlet": "India Today",
+            "label": "Confirmed",
+            "reported_by": [
+              "India Today",
+              "The Tribune",
+              "The Economic Times",
+              "BBC",
+              "Deccan Chronicle"
+            ],
+            "published": "2026-12-05T18:36+05:30",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaC15akhuZEo1OV9LazRtdFJKRUlBTGpyR2dZY2VtemxGZDY2T01kQTBwOWN2SDdSbUdFektsZllpN2liYXY2MzJValI0ZU4tLUxKempieEZwVmk1dWVkZlZMTDJ2aTlubDhONTc3WmFfMWEtTzJWajRVM2NYc29wM2Y0ZXd5ZEJhWllGeFh4T09lcnJCalFydjZYWjNqempCYWpJYmFHRXl1UnNfVXlGX0I5VGhWQzBhM0dIddIBwgFBVV95cUxOeUZsMFBxbmhWVVdDQzdKckw5NVVSUXlEWF8wU1FrR0xzVHMxLTYwOUlSSklFWmFnczR5NVBncS1ydlpfX2dyRzZnX0syNzltSkJlMGVxaWxheG5MdHQyeXp4WmpOeGVhdWJLNnVnb2NZRG51Z2lRTlpLQXQtU3dVWFM2N2cwTUpoUG9qQzdCdXU2RWtvX2x0d3ZaOURYeW90SDl2N29lbWhURlpncWhLVzl5NzkwN1lmZklkd2hkUmxuQQ?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 28.6,
+            "fact_check": null
+          },
+          {
+            "title": "Rafale pilot honoured for Operation Sindoor role tops prestigious Australian military course",
+            "outlet": "Hindustan Times",
+            "label": "Reported",
+            "reported_by": [
+              "Hindustan Times"
+            ],
+            "published": "2026-12-06T11:45+05:30",
+            "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSXVnWXFfQklQUHAtNmxGSDJzM0RqUGxhdV9rRDd2TEJhdTVycmpQdlJBNXM4UHlTeTNPeWFrS18xbjRiQW8tQ05jLUhBNGQtTklGMW4yWWtpMk9yd2N2ckY3cTJPdWF4ZG8zYVZzdW9oU3dnVk1JbzVhWWduQ09MN2huWTdxRGx1QWlTeHgwUWxlNUlDM0N0N0FxNXp1MGZ6NjFtemlUemFReHhRNEd4dm5aQW95SVo0ODVXY2U2QXNkazQyMUNPSEo4ZUtfQVZfSS1yYURuRzU5ck1Jb1pWS2JlUG5CX0l5ekdF0gHwAUFVX3lxTE1UNFNQMGo0T1pCZ213Qkh6aVJBclgxRUZOZ0hndHNBX252NUV2SF9tQnEyaGdiUG4zWVBqYUpDbjM2b2NUby1tLUREZ0xzcXAtLXRyNk5hamlJbGF4eDU5MmxRVkxITURUU0FVbTBXSHFGOTlkdUdEZXhHcDdJNUFpSUFSQUJZSWVHSkJmQm1yd1FxWGY0M25Va29qY3NIYmFveWltek5TdXlublNuNHhlbHdPbGQzRnBCZVV3NVZreG9ZMDZ1WnJhTHY4YjYwVDVnUXJxNENPcFhKUWkyMGhlZ2pWTDVxRjJhdDV2X1d4Zw?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 24.0,
+            "fact_check": null
+          },
+          {
+            "title": "India slams Pakistan over ‘Indian proxy’ link to Balochistan attack",
+            "outlet": "The Hindu",
+            "label": "Reported",
+            "reported_by": [
+              "The Hindu"
+            ],
+            "published": "2026-12-05T23:17+05:30",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQXzd3QVREYl9PYTEtazhuelhvS2V6QW5pSVp5Q2QwZnRoczVFWmQxOUdHVEVPYnNzeUp5WkhNa0Z5UXcyWFBOT0VOMVB3SkdVTmRUS1VNUzVzcURQbDZuajdDNVloemFYZE1RZGtTajBhRXhJOThDLXpVaUp6ckZIcGJMRFRaZTlMM3N2ZzNEaGNERnlsMUZCUWNiRUdZdDhDV0lyR1VxZDZ4OV9MV0w1T3c0M1pCV2FZZUtVbjliS1JDTlRvdnZradIBzwFBVV95cUxQd2FpaFllRVNTWElRLVRLOE5yRlVkTWRtVG5RcnZpMXFmcEIwbjQzOWExam5McVBEakVLMTNqWElncGR4RTFRZ3h3UEtCanNqbV9JQzdMSW1sLW9jcC1QVmlKMTFHMHRiMFJ2RmVQWHBxM0E0U3BDQ3V3cXlYZm5oYVVkNmNKX1A3dkdkNy05d3c4eTVPLVVTejdWQmR4eV9RaXUwcHRsM0JXb29VYS1JdEl6ZE5xY0hSY3BheEZGeHdwdUkwVnVHOUpnU0s3REk?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 23.4,
+            "fact_check": null
+          },
+          {
+            "title": "Pakistan's back broken, Bangladesh new epicentre of terrorism: Suvendu Adhikari",
+            "outlet": "India Today",
+            "label": "Reported",
+            "reported_by": [
+              "India Today",
+              "Times Now",
+              "theopenpress.in"
+            ],
+            "published": "2026-12-05T21:52+05:30",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQnZOamhaUEp4U0xKeEtDeHJna2tGa0pLR19ZSGwtWnNIUFAzYk95WFdDR29TaDkxS3haNHFONkx0eGsyeDdUeF92aV9telVVWE1qaEVOZEJsOGp6aUNQdHA2emlIdWZLaGJyN3NTdlo4bkRpdktUZnhCdVVCbVB2eUVURDBiM2lOZm9XX21UdXd6MGdqc3FDZnNoemRfTkZXRmc4Vmw1bXFfUWdSN3dxek9Edzd3cXhTT1FFWHJFY9IBxAFBVV95cUxNTkxZMVBadXAtY1ltODlFODFGbDI4bnpGZUhBMmp0WURqMkEtVG5FeEFsMUhEUDZuY1JMejNocUM4eFlhVkMzZkxoMHd6SzRwbTdlVGQ2YmNvbmdmX3NwcWFiSkpjOVZHbTE2RXJlNnYyYVFtbjJYM1dOS0dzZ1FLUWV2MXl5Y2dwQ24yMzNTeElnbGE2R2c1TGtTSFRWdHhYZ2ZLcU96bWlfVjRsWDlkYjM5dWNvRHh0N3M4aldlQzh5cEYz?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 22.0,
+            "fact_check": null
+          },
+          {
+            "title": "PTI demands probe into Chagai attack",
+            "outlet": "Dawn",
+            "label": "Reported",
+            "reported_by": [
+              "Dawn"
+            ],
+            "published": "2026-12-06T08:18+05:30",
+            "url": "https://www.dawn.com/news/2049357/pti-demands-probe-into-chagai-attack",
+            "snippet": "ISLAMABAD: Pakistan Tehreek-i-Insaf (PTI) on Saturday demanded an urgent, independent and transparent inquiry to determine all motives and security lapses behind the terrorist…",
+            "india_angle": false,
+            "score": 19.0,
+            "fact_check": null
+          }
+        ]
+      },
+      {
+        "title": "Navy & IOR",
+        "stories": [
+          {
+            "title": "China Unveils 12,000-Tonne Type 055 Warship At Zhuhai Airshow With 112 Missile Launch Cells",
+            "outlet": "The Times of India",
+            "label": "Reported",
+            "reported_by": [
+              "The Times of India",
+              "Dynamite News"
+            ],
+            "published": "2026-12-06T09:15+05:30",
+            "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNZC0xUmhxeHVzLVZrb21VOEFhV1dTdkVMclhEUkNmX19USmxRZjlKbmZwWFcwM21GWkJXSEt4dkJQc2JZT0Rrd1g2aUkyUUJoWFVBbzNpd2NSLXI2V2t1ZC1hRUU0TXNjR0diMGFxNnFhU3FhNG5ySVBKeEJ1N3FqZUwxeUkyT2NHZk9ZdkRGaWRZdFY2cEYtVmZLOFd5OXFBUWtRWXJXODg4SGhsMFpMczJEZkM2MHh6OVdfbUh1Q1NoakEySnB2RmNMMWlZem9yYk41bDgycHpMVHF4S1BKX0pEenRDU00yX2tGY0pqRmIxOVVNdFJhQ0k3cWRtcVQ4TU9mWDhjM2HSAY4CQVVfeXFMUGtSeGc4bi1QREFuekRrbGxsUlFTR3J4d1dVal9IcHBfaEVQQ1lYNFFEdEx4VGVKU0laeHlLUUxPTnNfSFVjZE5qMmU5TWNaUUJjLWNEOGNtejYwaWpGSW0zOTJIX0gwcFRQSjNZVkcxOGZwejhiS09CNHd0SDFPNkFOMXhQdF9UdWJTU2huRFZtdVdTbnFXdm03OGFGZW5uWXFxanpLa1pBMnV1NzZCbzRDTmhPR0psRUxDU3JhMC1TSnFYbWdZUDZSMmxMM1JQNk1nRmd5NlN3ODVHWXQ5MFJycXJVbzBNN2RZc18zZ2tNRTA5VzExQ0ZfaGxzYldlVV9HYWhxQmctbTBURkdR?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 28.6,
+            "fact_check": null
+          },
+          {
+            "title": "Japan nuclear submarines",
+            "outlet": "ORF",
+            "label": "Reported",
+            "reported_by": [
+              "ORF"
+            ],
+            "published": "2026-12-06T04:59+05:30",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ySThVVnpEajE4TzFlZlZSRkdRWVg0UkRZU3ROWnFBQ0JkMzJmTnhaNWVVbXhNdVRzdHF2a0ZpWXdBTFlCZFNDQjE2MllGS1ZTVktpS3FEWU54UGVRdG1uT2FFSU12dw?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 28.6,
+            "fact_check": null
+          },
+          {
+            "title": "Indian Navy's next big guns: 14,000-tonne destroyers in the making",
+            "outlet": "Deccan Herald",
+            "label": "Reported",
+            "reported_by": [
+              "Deccan Herald"
+            ],
+            "published": "2026-12-05T20:56+05:30",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN1YwZzkxWmZjeS1iTkZIS2UtbXZqbnprX3RGLVlTUHIza3lCSmhUU3I1bTVuSm5hMktWaDN5Vm1NQTAyLVFCMXFSeWxMMFNVM2hFWVR0ZmhySTRHREtac014N3QwclJMbHRsRkpKMkVUYWVHOFloQXlhM2ZCMTM5RUczRm54MFM3czZjU2w1YlprVTRmOHJSNjhBMDhvaGdCVnl1QkYydHFhMVVQOVhMNjRkcFBnWHFfR1JRai1nMXFGTUJY?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 20.0,
+            "fact_check": null
+          },
+          {
+            "title": "Indian Navy Performs Aerobatic Manoeuvres On Navy Day 2026 In Visakhapatnam",
+            "outlet": "ETV Bharat",
+            "label": "Reported",
+            "reported_by": [
+              "ETV Bharat"
+            ],
+            "published": "2026-12-05T17:54+05:30",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdEV6SzFfSzU3YlphWlIyXzBWLWFXWEpoWFZ1REtZNkpKOVpsanAzYldnRVFDVjRfdVlrZU9oTnJKbUJRYkdsTHl0TlpfYlhBNG43cWh0RTFaaTU0MnNlQk92bWRsSklXLXRNcDVoRlI1b2RTazdHaVpHbXFOTVo0THgtWFJTU1BMdDNSSU5CdTBob1o1alI4aWpnbFdLMUJETzl3YUVHc0otTUg5UlZ4RjlUWER4alkxRVhrR1NFY1UxQ0J50gHKAUFVX3lxTE9EeDVSblRNejhfTndNMTMzTmltaE40N21RSWpDUkVPUlNaWFJwT25HcERMSmt1NldqUWFPampuM1lKcEZfTmJ6SEtmSkFrWXctdFVkSXQ2NWxzZTJzaDd5OGpuR1JnME02czNKLXpaZjlUNWNQRHM1YWp4Z2FCN0lzTDZ2aGpCYlZyN0x6RmU5SEpNSGxSRUJuQm8yMms2WVpMbjRsQy16cGQ1dWxMWFFBQTlFRkEzeDFRNUVFekhJTGFrSXBLZHVfOGc?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 20.0,
+            "fact_check": null
+          },
+          {
+            "title": "Operation Trident Legacy: Indian Navy marks Navy Day with pledge to uphold duty, honour and courage",
+            "outlet": "DD India",
+            "label": "Reported",
+            "reported_by": [
+              "DD India"
+            ],
+            "published": "2026-12-05T15:49+05:30",
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ0Jic0VySEZsQXdwTk15T2RFOERfUjFMYkdQQ3lwbk5BeW9ZMG1CZTZMVmFTOHZDNjFzUGZob050Nkp0MFRGRndnZnh2WVI3dzNsTzQ3TnN3TkJYOE1kWWJkRUFaWXJoUDlKcHhxSjd1YVl0MjI5LVB2bFNpWk8xWmJObEJVS2tITjJzaWdaUWgwVXNDRkROaWFGQjFfR2JZcTVQRjh2SnpkSldRTEJHZGtIMG5zLVZYbnk4a1V1ejZjMEdaQ2xB?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 20.0,
+            "fact_check": null
+          }
+        ]
+      },
+      {
+        "title": "Procurement & DRDO",
+        "stories": [
+          {
+            "title": "Why maiden flight of HAL’s Utility Helicopter, Marine (UH-M) a major milestone for India’s naval operations",
+            "outlet": "The Week",
+            "label": "Reported",
+            "reported_by": [
+              "The Week",
+              "The Times of India",
+              "Adda247"
+            ],
+            "published": "2026-12-05T16:13+05:30",
+            "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVXo3YVo5aU9tazRhYkNta2E1OTVHZW54b1ViUHpFejZiY2FDZURCS1hhRGxjRkdDc1VvRTVyRmduQ1Fla1NibEJEcXFMYlBrU21laU5QUG9TRFRpdUZZaGxZUDBhdFV0MUZMRklocVR4OTYxTVBTRVB1eFY5Z2EtSlpUTzNDWjJ2enJaRnhtV1NhVVFGelZJdkE3OHJfa096UC1CYU5iamNiS1k4bkpJaU1OV2pMdDZlNS1uM1dUOHprZk1aUHZtNjdiZ3lNTzlVTS1BQm53aDdZSURLMkJ2d2xIMXFkT0RKeG1SalJWb9IB7wFBVV95cUxQVXo3YVo5aU9tazRhYkNta2E1OTVHZW54b1ViUHpFejZiY2FDZURCS1hhRGxjRkdDc1VvRTVyRmduQ1Fla1NibEJEcXFMYlBrU21laU5QUG9TRFRpdUZZaGxZUDBhdFV0MUZMRklocVR4OTYxTVBTRVB1eFY5Z2EtSlpUTzNDWjJ2enJaRnhtV1NhVVFGelZJdkE3OHJfa096UC1CYU5iamNiS1k4bkpJaU1OV2pMdDZlNS1uM1dUOHprZk1aUHZtNjdiZ3lNTzlVTS1BQm53aDdZSURLMkJ2d2xIMXFkT0RKeG1SalJWbw?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 24.0,
+            "fact_check": null
+          },
+          {
+            "title": "India, Japan Air Chiefs take Tejas sorties during joint air exercise in Jodhpur",
+            "outlet": "News On AIR",
+            "label": "Reported",
+            "reported_by": [
+              "News On AIR"
+            ],
+            "published": "2026-12-06T02:24+05:30",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMHJnUlhnMTZ4YXI5bW1qZ09YVW5vNHFjYk1YNWE1a1oxdlBaeWxlbVlKMTRJUXQxTENhdk84SkROVTZ5OWNLT3djSE1uYUtMeDh3czVvN2FfNjZidF9NZkkzdU1kTmZ2V1dPODdDNTBwRWU2X1hONUdtd091Ni1sS0h4VmNpcDFORjhqbTljblZLMXY4LXVJSnp0M1NGUS11U0M3MjJibw?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 19.8,
+            "fact_check": null
+          },
+          {
+            "title": "India’s Defence Exports: From Strategic Aspiration to Global Competitiveness",
+            "outlet": "ORF",
+            "label": "Reported",
+            "reported_by": [
+              "ORF"
+            ],
+            "published": "2026-12-05T18:49+05:30",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWWwyWllLeEZpSnpya0ZvY1cydDJCQ1V0M1JXU0NBT2VLZ0IteXhKVUhnLTJZQWNFdDZNOVRjQThCR1lQTVdCc0JUVjdMLXVPMnNvNmhueVFRUG5BWXJuMU9XTXFqcDBtcnZFQ1paMkc3RE9SUm1ZT0I0Y2UzMmNOTjZzblU3S2x5VVdmOEwxbU9OZkhZbVhndzA0WS1OOEFZUTZpNXlGQlZheFE?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 19.8,
+            "fact_check": null
+          },
+          {
+            "title": "The 19-year-old plane spotter whose Dubai Airshow video of the Tejas crash went viral",
+            "outlet": "The Hindu",
+            "label": "Unverified",
+            "reported_by": [
+              "The Hindu"
+            ],
+            "published": "2026-12-05T19:54+05:30",
+            "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOXZMd1I5X2puRG5jcDFRZzY5c0ZYNzdIWXhqN2xuSzFzVFpRWjV6WjUzVHpUYmF1Ti1yNWlBYWRWaXVINTNKU3AtSi1QbjNUV3FSVVI4ME1FNHpzNi0wZGZpbU55TWlpUzdnRkRPeDlROWRhajJjb1NjVlZyYV9lSzVXTWRKWEZxSkZzXzZfdnNXRC03OThzSjF4SjBvN245Zk40bDh5aENBaU1iTFJmVmlDcktYUUNJY0J3ZWM4dm1NQ1Z2MDlucEc4b0pmVDkxZXRtZVM3eDREd2dsVUsyY2xzekhqTnBt0gHoAUFVX3lxTFA5dkx3Ujlfam5EbmNwMVFnNjlzRlg3N0hZeGo3bG5LMXNUWlFaNXpaNTNUelRiYXVOLXI1aUFhZFZpdUg1M0pTcC1KLVBuM1RXcVJVUjgwTUU0enM2LTBkZmltTnlNaWlTN2dGRE94OVE5ZGFqMmNvU2NWVnJhX2VLNVdNZEpYRnFKRnNfNl92c1dELTc5OHNKMXhKMG83bjlmTjRsOHloQ0FpTWJMUmZWaUNyS1hRQ0ljQndlYzh2bU1DVnYwOW5wRzhvSmZUOTFldG1lUzd4NER3Z2xVSzJjbHN6SGpOcG0?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 18.2,
+            "fact_check": null
+          },
+          {
+            "title": "Explained: Why a potential India–Cyprus BrahMos deal has alarmed Turkiye",
+            "outlet": "DD India",
+            "label": "Reported",
+            "reported_by": [
+              "DD India"
+            ],
+            "published": "2026-12-06T10:28+05:30",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeWVRakNKTmxKQm5oY3loeUFocTY3WFJqVDBkMUdXbno1eE50ZW4tYU5IRzF3NWNQbzJpZm0xcnMxSkFBSHk2amNvY1BUeGl0dkFPb25jRDVaQ1h5aXV2d3Z0a2tMc1RCWUVNbHpFQ1ozWDhGbkRMY1BaS3VOZk9jQmNCY2ZMczZMdTZTMVlaaS1QeGc4ZGRVUmVLdVVUYjNILW9NMQ?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 18.0,
+            "fact_check": null
+          }
+        ]
+      },
+      {
+        "title": "Intelligence & internal security",
+        "stories": [
+          {
+            "title": "Dawood aide Salim Fruit charged in NIA terror funding case",
+            "outlet": "Hindustan Times",
+            "label": "Reported",
+            "reported_by": [
+              "Hindustan Times"
+            ],
+            "published": "2026-12-06T07:30+05:30",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZDFVX2hsOHp6dUdRV1JKNERZWmk0OGhlZkRxWlhJbmdGUk5HcGFNMy11SkRRcUo3MnB1MklsOTZiVk9Wc2wweDBSYlVrSkQzQlNBS2pQemtMT2s0aTA4RzhVajBNYW5WeXBDYmZuZWUzX0E0ZnFncE9qN2Y5Nm9SMG1zZU1KakpyVktlQ1VBWFdyaDk0d2hHX3M3Y0xvQjlhZndrWlhkYVA2elBsUUx5anN1elJ1bjBzS0ViTkw4OHR0Wmd1SW5qetIBzgFBVV95cUxPQzBGY3FKdDZ3WF9OdGZJd0NSaXQ5ZUw4T3ExblVMNTYxY01EQVNNQmdpYXp6RzQ4djBsaDkxaENRYmhVTXgxQkRvbnlVOWJiVUFNZDFfZy1ISjlaTzJNMmFub011T2pRTGVKc0RWZ2xkTDVIcUo4MnJGTDA5Wkg3NXUtejBEUU02bHZtMDU2QzBicm1TNHgzUU5VcFBTdnBZUHkxYTJBX3BLM3ZlQ2RZU1BSd0pmNnhxNUhYMTU5bVU4U0Z2S0lIdzgybTQxQQ?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 26.4,
+            "fact_check": null
+          },
+          {
+            "title": "NIA court issues warrants against Pak gangster Shahzad Bhatti, aide in Sirsa police station grenade attack case",
+            "outlet": "The Tribune",
+            "label": "Reported",
+            "reported_by": [
+              "The Tribune"
+            ],
+            "published": "2026-12-05T20:14+05:30",
+            "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZXRCTFlUand0VmRqWm1ObW9TM1VRVktZS3lSWlg5UEh6UmQtODdUSXFEcTNTeUtfRk16QUdHYVVOLVBaTmNPZXVzSkV1UnF0UEtGMWpnQXNFa1hTTlV6d3c0OGVlZ2tmY25aOWROT0lCVzQ4dmpzZS1ram1LcXRjaXRGMDdnWWhlMnBWYnU4dDlDSGhTUnBYcHoweS1lZC0xSllzcmJoQ2NsMUhyMXBPa3NUU1UzZUJkWm1nYTkwZkI0TS1HbzVKbUp4QkNyNXF1NG95eTA0N0ZLaEZEMG9qbGprbTZWZnlH0gHsAUFVX3lxTFAyWi0zbTFJRGNHNGxCXzZ5MW9yMkZEZTAxY3M5T1dMQ19yQTlHQ09tb0JCT3pfdkI0UHJMd1BzZlpkN0JabGl3QkFVbmlJMlloaEUtVlNBUFIxMHVRR3V5N3ZYYkZORDZmUDBmNlRiaF9RZ1FxWHFwWnhkYmVUeEp0UUpFLWpKaUU3bTA4ZjZnaFZnczhBUzRlNTZBVzhKaElHajZBOFozbmZNQ0d3S0FhWjExSlBsZlVTR1RNRWdaWUJqLW9Pd1hVbnpacUJCSk5XU2xVRkZmYlVkbGRpM0YzTm9pRjNTU0RiaTJ0?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 24.0,
+            "fact_check": null
+          },
+          {
+            "title": "Suvendu Adhikari calls Bangladesh emerging terror hub, says India can tackle threat",
+            "outlet": "The Economic Times",
+            "label": "Reported",
+            "reported_by": [
+              "The Economic Times",
+              "theopenpress.in"
+            ],
+            "published": "2026-12-05T17:35+05:30",
+            "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORWF5djZ3dzhzQ1VMVTM3QTQ2Ync0MUJUd1lwMks1XzJNcC1LUlIxbWt0VzRSSC1IZF9ncndsajlhYjB0bmNuTmRPdkRVeXBaanFkaXVLazhBWlNLY3dpTVlUTUhaUVNjTG9HMUVEcjJDbnc5QktYcEI4WDdZN3JDOGFNQkJWdl9tV3d0Q1dLR25iZGNKT3dpTVlDQzJqWXZxaWtScmJLVlEtbGtpQ2dYSzk2SHlZbG1uc2dEelVOaDVBVXVadmxKZEdxQUV4Z3N6em1maUE1Y3pTTTZuYVVVaNIB5gFBVV95cUxNcjM2Wk9mbGZmcjJWaHd2S0pMakNtaDlteTBTMXRwb09kX2drUk95OHZ2SGZXa21EYjFYZENyaUNZT3k4eGYtMWVJZXFLUFoySWRPa1ZOU0hJZGxuQzNqanl6VWwyaFpOcTdUQlBXX1E4Y0hPNDI3a3hlVHkxWFAzZ1R3dE8xYWVwc0lCaGZNeVR0VWV1Rjc1ZG9GU0dtbTF0dXBpY01taHF1U056TzRPcGdNSXdLWUY4VGh4ZDBZTVpjM0puNzhJemJsbjktN182QUZiNnVfRERwQ282bXJ1MzUyU1lKZw?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 21.6,
+            "fact_check": null
+          },
+          {
+            "title": "'Dimaagi Naxals' among security concerns at annual police chiefs' meet in Tirupati",
+            "outlet": "Telegraph India",
+            "label": "Reported",
+            "reported_by": [
+              "Telegraph India"
+            ],
+            "published": "2026-12-06T04:55+05:30",
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSmpvdm1rZ2hrNngwa1NuZktFbnROZE83ZmZOVnQ5Rk5VMUUzSVdBYl9nNEM0d1JRTTNCUlNiN2I1clg4UU1LSGZPR1ZjRFpxemk2ZWkyOUo0Z08tTjJrWld2amMtTU9JOXhCaEdTbmpBdlBiWlhpblhDUU1kR3JGbkh1MlBleFRJdVlWczZBUlNTa2VjRHZGY2ZOcWE4WUJBTTU2SHRWdW9DVmRlbmdGRTVtdE1jaGEwUTB3RUlMMmc4dU5DVi1ma0NjOE9ta2Z1anNRdkN30gHWAUFVX3lxTE9Kam92bWtnaGs2eDBrU25mS0VudE5kTzdmZk5WdDlGTlUxRTNJV0FiX2c0QzR3UlFNM0JSU2I3YjVyWDhRTUtIZk9HVmNEWnF6aTZlaTI5SjRnTy1OMmtaV3ZqYy1NT0k5eEJoR1NuakF2UGJaWGluWENRTWRHckZuSHUyUGV4VEl1WVZzNkFSU1NrZWNEdkZjZk5xYThZQkFNNTZIdFZ1b0NWZGVuZ0ZFNW10TWNoYTBRMHdFSUwyZzh1TkNWLWZrQ2M4T21rZnVqc1F2Q3c?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 20.0,
+            "fact_check": null
+          },
+          {
+            "title": "NIA Jaipur Receives 79 Rare Ayurveda Manuscripts from Kerala’s Ashtavaidyan Pulamanthole Mooss Family",
+            "outlet": "PIB",
+            "label": "Official",
+            "reported_by": [
+              "PIB",
+              "Careers360",
+              "GK Today",
+              "FlipItMoney",
+              "Global Governance News"
+            ],
+            "published": "2026-12-05T14:19+05:30",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1mSWlhN3B4Nm9iU3AwOXgzc3NJWHlWTkppSnpRTXFhQmYxYlZvTlZYaVdQY1lqZWp6NWpGc1Vja0M1VXlDcW50TzFiZldHWTl2SXhycHhtYkQ2dHdWSFBleFpBYWVmeDUwLUxuUEctMFRGc3V2TFZDdm5wU0Itdw?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 18.2,
+            "fact_check": null
+          }
+        ]
+      },
+      {
+        "title": "Fact checks",
+        "stories": []
+      }
+    ]
+  },
+  "world": {
+    "top": [
+      {
+        "title": "Russia pummels Kyiv with ballistic missiles, killing 2, wounding 17",
+        "outlet": "The Economic Times",
+        "label": "Reported",
+        "reported_by": [
+          "The Economic Times"
+        ],
+        "published": "2026-12-05T14:37+05:30",
+        "url": "https://economictimes.indiatimes.com/news/defence/russia-pummels-kyiv-with-ballistic-missiles-killing-2-wounding-17/articleshow/136475684.cms",
+        "snippet": "Russian attacks on Kyiv have intensified recently, leading to two fatalities and multiple injuries among civilians. The assault targeted residential areas, causing significant…",
+        "india_angle": false,
+        "score": 42.0,
+        "fact_check": null
+      },
+      {
+        "title": "Russian attacks kill 8, injure 59 across Ukraine over the past day as ballistic missiles target several oblasts",
+        "outlet": "Kyiv Independent",
+        "label": "Reported",
+        "reported_by": [
+          "Kyiv Independent"
+        ],
+        "published": "2026-12-05T17:34+05:30",
+        "url": "https://kyivindependent.com/russian-attacks-kill-8-injure-59-across-ukraine-over-the-past-day-as-ballistic-missiles-target-several-oblasts/",
+        "snippet": "Ballistic and cruise missiles were launched from Russia's Bryansk, Kursk and Vologda regions. A total of 25 Kh-101 cruise missiles and 92 Shahed drones, including 73 jet-powered…",
+        "india_angle": false,
+        "score": 41.0,
+        "fact_check": null
+      },
+      {
+        "title": "Two Indian Air Force officers win top honours at Australian Defence College",
+        "outlet": "The Tribune",
+        "label": "Reported",
+        "reported_by": [
+          "The Tribune"
+        ],
+        "published": "2026-12-05T17:07+05:30",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZlMyWnhnTEFMMzJxM1BsRzN4QkhrYWxYVWM1NEVrME9PY2JjTDBINFpCSkVuQmhBT3ZxY2JmLUlHMmY2NVVrZkFGQ0xmcGFMUDl3VS1ZeTVnT2N3UTlnTXpIYWNwNHFjMnJpNmFYUHZDSWl6bFZOZmtlMnRsbzNuRGlJb05wRXh4LVppbVA4bkt2ZnVyWmUzMnlCVF95MDZuUS1fbnk4X3FvTjlGWUw0ZG5OMzl6SkXSAbsBQVVfeXFMT2xmbHBTWXJhSE9KVGtXb3oyczBGRGlodlBIUUZhZElmT0sxRWg5YjNyUDdWOHRWWDRlektMeDFFcWp6VDBTXzIzREtScGlGNTFkMTFITDU0MmhvTHBxM3ctWXdZeE1jWGVWTERiWEJwVzNVanFvVTREMW5kU0swWVhKQkNsTEFCS1hKUVgxeGZrNWlVenFLc2FJeEtidktNV001NnNhU1BqVkhyTjF1cnN5RkxMVGZCSlZ3SQ?oc=5",
+        "snippet": "",
+        "india_angle": true,
+        "score": 37.0,
+        "fact_check": null
+      },
+      {
+        "title": "Twelve killed by Russian attacks on Ukraine, key dam targeted",
+        "outlet": "Reuters",
+        "label": "Reported",
+        "reported_by": [
+          "Reuters"
+        ],
+        "published": "2026-12-05T21:54+05:30",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWXdvQWtWVDBYRXlSNzZJclZJYkdKblhfWEtQcW5KNjl0VGdDUUpYb1NjTVZVclR5QUNGM1BHZTFwMzdKUU5rRGlyVjNLSjVZR29LZU1FS2NPcTIxRE81QW9KN0dpYzhhNjFuakFPeWRDdmtYY2xkWEJLVGhTRjMzcUpQVUQxRmROSTdzUTZ4QUlkYXlXMmFJekVMeE1RZWlPM3h6Wg?oc=5",
+        "snippet": "",
+        "india_angle": false,
+        "score": 36.4,
+        "fact_check": null
+      },
+      {
+        "title": "Over 600,000 Russian troops killed in Ukraine since Moscow invaded, UK spy agency chief says",
+        "outlet": "The Economic Times",
+        "label": "Reported",
+        "reported_by": [
+          "The Economic Times"
+        ],
+        "published": "2026-12-05T17:42+05:30",
+        "url": "https://economictimes.indiatimes.com/news/defence/over-600000-russian-troops-killed-in-ukraine-since-moscow-invaded-uk-spy-agency-chief-says/articleshow/136479905.cms",
+        "snippet": "Those are part of over 1.6 million casualties Russia has suffered in Ukraine, with 50,000 dead or wounded in the battlefield every month, including those coerced from Africa, Asia…",
+        "india_angle": false,
+        "score": 36.0,
+        "fact_check": null
+      }
+    ],
+    "sections": [
+      {
+        "title": "Indo-Pacific",
+        "stories": [
+          {
+            "title": "China tests weapon that could take missile defence into space",
+            "outlet": "The Economic Times",
+            "label": "Unverified",
+            "reported_by": [
+              "The Economic Times",
+              "The Tribune"
+            ],
+            "published": "2026-12-06T12:46+05:30",
+            "url": "https://economictimes.indiatimes.com/news/defence/china-opens-new-front-in-space-warfare-with-missile-interception-test/articleshow/136495102.cms",
+            "snippet": "China reportedly utilized a space-based weapon to intercept a missile launched from the ground in October. US military officials expressed concern over this development, which…",
+            "india_angle": false,
+            "score": 39.6,
+            "fact_check": null
+          },
+          {
+            "title": "Surfer killed in shark attack in Australia's New South Wales",
+            "outlet": "Reuters",
+            "label": "Reported",
+            "reported_by": [
+              "Reuters",
+              "BBC"
+            ],
+            "published": "2026-12-06T07:46+05:30",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVGUzX201SEtHcE11NWFKclRWZGthQUpLYjlNN0NNYVl4SkFjQkJMWV9nbXZxdmNpa3V0VVRPRURJWFA5MU5aRzJtMjhUM3BjZ3k3dGxnYmhLLTR5NENZUHVfdnBWVkoxS3M2U3ZWbXRwdmV1cnpWNnBTZUpReklwXzNmWjE1QnlsSTlKLXBMRjEySGk4NjlNa045SW5DWFRNVHlVaEMzWE1FQW83?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 31.2,
+            "fact_check": null
+          },
+          {
+            "title": "New Yorkers march to honour Chinese chef killed in subway attack",
+            "outlet": "Al Jazeera",
+            "label": "Reported",
+            "reported_by": [
+              "Al Jazeera",
+              "AP"
+            ],
+            "published": "2026-12-06T06:34+05:30",
+            "url": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
+            "snippet": "The fatal beating of Jacky Liang Jiecai has prompted calls for justice and accountability in New York.",
+            "india_angle": false,
+            "score": 26.4,
+            "fact_check": null
+          },
+          {
+            "title": "US lawmakers reach bipartisan deal to block Chinese vehicles, technology over security concerns",
+            "outlet": "The Tribune",
+            "label": "Reported",
+            "reported_by": [
+              "The Tribune"
+            ],
+            "published": "2026-12-05T17:27+05:30",
+            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZTRxVHo5dkllNUdzU0FGUnBZTTJMLWxVMlA3WmptdURvSWhfT2lrczNHdEE5WDhFZWVQVHFpeU05Qi1mOHRQaERtTmZUcVdicUcybjRjTnJ4VzFNX203ZEEyX3EwWXp3bGJwQlZ4VTUzYTM0VkJFWlNURUgxODZoVm1tTjFRZDhrRnFUSVk5cEtkQlJxSEFWLTQ1RUktQ3hxR09GOTlQNWNlcUtzUENxNWljcUlNdlZ1SXVSaFB0VUNjUkhFTm9zWlBBemVIMTlxUDl3NlQ1QzjSAdgBQVVfeXFMTWU0cVR6OXZJZTVHc1NBRlJwWU0yTC1sVTJQN1pqbXVEb0loX09pa3MzR3RBOVg4RWVlUFRxaXlNOUItZjh0UGhEbU5mVHFXYnFHMm40Y05yeFcxTV9tN2RBMl9xMFl6d2xicEJWeFU1M2EzNFZCRVpTVEVIMTg2aFZtbU4xUWQ4a0ZxVElZOXBLZEJScUhBVi00NUVJLUN4cUdPRjk5UDVjZXFLc1BDcTVpY3FJTXZWdUl1UmhQdFVDY1JIRU5vc1pQQXplSDE5cVA5dzZUNUM4?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 24.0,
+            "fact_check": null
+          }
+        ]
+      },
+      {
+        "title": "Russia–Ukraine & Europe",
+        "stories": [
+          {
+            "title": "UK defense secretary backs NATO intercepting Russian missiles over Ukraine, media reports",
+            "outlet": "Kyiv Independent",
+            "label": "Reported",
+            "reported_by": [
+              "Kyiv Independent"
+            ],
+            "published": "2026-12-06T02:36+05:30",
+            "url": "https://kyivindependent.com/uk-defense-secretary-backs-nato-intercepting-russian-missiles-over-ukraine-media-reports/",
+            "snippet": "Streeting's comments come following repeated violations of NATO airspace by Russia, and after European and American leaders publicly suggested allowing missile interceptions.",
+            "india_angle": false,
+            "score": 32.0,
+            "fact_check": null
+          },
+          {
+            "title": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says",
+            "outlet": "Reuters",
+            "label": "Reported",
+            "reported_by": [
+              "Reuters"
+            ],
+            "published": "2026-12-06T07:38+05:30",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3hkbkpLRXlkUUxIb09NTnlUQlYzbllNOVVMMmZUaWh6TDBJb3ZKTkZaOTlNb0VpMF9vcjJEMGY1N0tPMlNQYnRBbmFGTUNsd0Naa1ZNZzZLdlU0RHl1bU9LMDlOQy01R2dRU1FYaEU2cERIb1pUYXpHWmR2ZkVuUWNFTWxRZExRLWFLdS1UbW1LNnhMWnJfSEtDQVRTbEVCMFNMS055aXRZVGVYX3NKWHBFN09kLXBBaC1B?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 31.2,
+            "fact_check": null
+          },
+          {
+            "title": "Ukrainian missiles, drones reportedly target Russian chemical plant in Tver Oblast",
+            "outlet": "Kyiv Independent",
+            "label": "Unverified",
+            "reported_by": [
+              "Kyiv Independent"
+            ],
+            "published": "2026-12-06T06:11+05:30",
+            "url": "https://kyivindependent.com/ukrainian-missiles-drones-target-russian-chemical-plant-in-tver-oblast/",
+            "snippet": "The site produces cruise missile fuel, as well as additives for diesel and aviation kerosene, Ukraine's Armed Forces said after a previous Ukrainian attack targeted the site on…",
+            "india_angle": false,
+            "score": 31.0,
+            "fact_check": null
+          },
+          {
+            "title": "CIA chief says Russia won't end Ukraine war this winter, touts Trump’s ‘strategic patience’ on Iran",
+            "outlet": "AP",
+            "label": "Reported",
+            "reported_by": [
+              "AP"
+            ],
+            "published": "2026-12-06T08:06+05:30",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOazNFdFh6ZUFYQzR2X2ZFbDE1V1FrTlpXRjBPQUFzcXo3WUtJVldRSmh0YnB4WTc3SlRBZEdETXRtQ0JraWlwZjFoS1l5NV9RVjFtRWx4dFM0M01oa2ZwOUlDUlZWaW16SzNZR2tTT2pIemd4WnNtQ3pVSGVaMVE2TElHUnJNazZ2WGdxVHF1Z3dUSUs3STBhUWJrZmY4NFRVWEtheThtdk8?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 24.0,
+            "fact_check": null
+          }
+        ]
+      },
+      {
+        "title": "Middle East",
+        "stories": [
+          {
+            "title": "Israel says it targeted Hamas military chief in overnight Gaza strike",
+            "outlet": "BBC",
+            "label": "Claim",
+            "reported_by": [
+              "BBC",
+              "AP",
+              "Al Jazeera"
+            ],
+            "published": "2026-12-06T12:56+05:30",
+            "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+            "snippet": "It is not clear if Nafiz Sabih, the fifth head of Hamas's military wing since the start of the Gaza war, was killed in the strike.",
+            "india_angle": false,
+            "score": 39.6,
+            "fact_check": null
+          },
+          {
+            "title": "Iran claims US F-16 was shot down by another American jet, retracts earlier claim of Iranian strike",
+            "outlet": "The Economic Times",
+            "label": "Confirmed",
+            "reported_by": [
+              "The Economic Times",
+              "Reuters",
+              "BBC",
+              "France 24",
+              "The War Zone",
+              "Al Jazeera",
+              "Al-Monitor"
+            ],
+            "published": "2026-12-05T16:35+05:30",
+            "url": "https://economictimes.indiatimes.com/news/defence/iran-claims-us-f-16-was-shot-down-by-another-american-jet-retracts-earlier-claim-of-iranian-strike/articleshow/136478105.cms",
+            "snippet": "Iran has claimed that a US F-16 fighter jet lost near the Strait of Hormuz was mistakenly shot down by another American aircraft due to an operational error. CENTCOM has confirmed…",
+            "india_angle": false,
+            "score": 28.8,
+            "fact_check": null
+          },
+          {
+            "title": "Grenade injures Lebanese security forces during Hezbollah protests",
+            "outlet": "Al Jazeera",
+            "label": "Confirmed",
+            "reported_by": [
+              "Al Jazeera",
+              "Reuters",
+              "France 24"
+            ],
+            "published": "2026-12-06T07:49+05:30",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss",
+            "snippet": "More than 80 Lebanese soldiers and security personnel have been injured in clashes in pro-Hezbollah protests.",
+            "india_angle": false,
+            "score": 26.4,
+            "fact_check": null
+          },
+          {
+            "title": "'Prepared for either scenario': Iran's FM Araqchi tells US to choose between diplomacy and war",
+            "outlet": "The Economic Times",
+            "label": "Reported",
+            "reported_by": [
+              "The Economic Times"
+            ],
+            "published": "2026-12-05T20:50+05:30",
+            "url": "https://economictimes.indiatimes.com/news/defence/prepared-for-either-scenario-irans-fm-araqchi-tells-us-to-choose-between-diplomacy-and-war/articleshow/136484332.cms",
+            "snippet": "Iran is open to resuming diplomatic negotiations with the US if certain conditions are met. Foreign Minister Abbas Araqchi has outlined seven demands that Tehran expects from…",
+            "india_angle": false,
+            "score": 26.4,
+            "fact_check": null
+          }
+        ]
+      },
+      {
+        "title": "US & great powers",
+        "stories": [
+          {
+            "title": "US Army firing squad executes Fort Hood shooter, Trump hails 'act of justice'",
+            "outlet": "France 24",
+            "label": "Confirmed",
+            "reported_by": [
+              "France 24",
+              "Reuters",
+              "The Tribune",
+              "AP",
+              "BBC",
+              "StratNews Global",
+              "Al Jazeera",
+              "Defense News",
+              "Udayavani",
+              "Garowe Online"
+            ],
+            "published": "2026-12-05T21:34+05:30",
+            "url": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan",
+            "snippet": "A US Army firing squad executed Nidal Hasan, a former Army psychiatrist who killed 13 people in a 2009 terrorist attack at the Fort Hood military base, on Saturday. The execution…",
+            "india_angle": false,
+            "score": 28.6,
+            "fact_check": null
+          },
+          {
+            "title": "US defense chief presses for massive Pentagon spending boost",
+            "outlet": "Al-Monitor",
+            "label": "Reported",
+            "reported_by": [
+              "Al-Monitor"
+            ],
+            "published": "2026-12-06T06:16+05:30",
+            "url": "https://www.al-monitor.com/originals/2026/12/us-defense-chief-presses-massive-pentagon-spending-boost",
+            "snippet": "Dec 5 (Reuters) - US Defense Secretary Pete Hegseth urged Congress on Saturday to fulfill President Donald Trump's $1.5 trillion military budget request as lawmakers weigh a deal…",
+            "india_angle": false,
+            "score": 27.5,
+            "fact_check": null
+          },
+          {
+            "title": "$1.5 trillion US defence budget is 'bare minimum', Hegseth tells Congress",
+            "outlet": "The Economic Times",
+            "label": "Reported",
+            "reported_by": [
+              "The Economic Times"
+            ],
+            "published": "2026-12-06T07:41+05:30",
+            "url": "https://economictimes.indiatimes.com/news/defence/1-5-trillion-us-defence-budget-is-bare-minimum-hegseth-tells-congress/articleshow/136491889.cms",
+            "snippet": "US Defense Secretary Pete Hegseth urged Congress to support President Donald Trump's military budget request of $1.5 trillion. This funding aims to enhance munitions stockpiles…",
+            "india_angle": false,
+            "score": 26.4,
+            "fact_check": null
+          },
+          {
+            "title": "Hegseth calls $1.5T ask an ‘absolute requirement’",
+            "outlet": "Breaking Defense",
+            "label": "Reported",
+            "reported_by": [
+              "Breaking Defense"
+            ],
+            "published": "2026-12-06T03:55+05:30",
+            "url": "https://breakingdefense.com/2026/12/hegseth-calls-1-5t-ask-an-absolute-requirement/",
+            "snippet": "“Production lines will not expand. Submarine hulls will not hit the water, and missiles, whether they’re defensive or offensive, will not reach our warfighters or allies if this…",
+            "india_angle": false,
+            "score": 18.7,
+            "fact_check": null
+          }
+        ]
+      },
+      {
+        "title": "Rest of world",
+        "stories": [
+          {
+            "title": "At least 30 killed in attacks in Nigeria's Plateau state, youth group says",
+            "outlet": "Reuters",
+            "label": "Reported",
+            "reported_by": [
+              "Reuters"
+            ],
+            "published": "2026-12-05T17:28+05:30",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRXQ3a1RnWE1Qck9MaWQ1b2NLYmlZMko5bHJLeWRrS2Q2RTduM2tkb1VudGJBUUxtV2Vnd0U1OFFsYWZaLThEZFV0Z2czcVB4RGgyOU1La1dpSEhZbk5KdGFwSnZESzAtREM3ek1hSTkzeFpCUGFwcDJjMXNpVmVWVUpKNjdpam1Pc25BSzBGeXJDSHlhVFBKNWtQR3F0ZEhMX3FvMl9WUU12MmdsSWxlalZR?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 28.6,
+            "fact_check": null
+          },
+          {
+            "title": "Localized ceasefire in effect for crucial Zaporizhzhia Nuclear Power Plant repairs",
+            "outlet": "Kyiv Independent",
+            "label": "Reported",
+            "reported_by": [
+              "Kyiv Independent"
+            ],
+            "published": "2026-12-06T01:18+05:30",
+            "url": "https://kyivindependent.com/localized-ceasefire-in-effect-for-crucial-zaporizhzhia-nuclear-power-plant-repairs/",
+            "snippet": "The temporary ceasefire comes after strikes on the ZNPP disconnected the facility from its external power line, leaving it to rely on emergency diesel generators to maintain…",
+            "india_angle": false,
+            "score": 23.0,
+            "fact_check": null
+          }
+        ]
+      }
+    ]
+  },
+  "quiet": [],
+  "feeds": {
+    "PIB": "2026-12-06T12:36+05:30",
+    "The Hindu": "2026-12-06T13:10+05:30",
+    "The Indian Express": "2026-12-06T11:28+05:30",
+    "The Economic Times": "2026-12-06T13:12+05:30",
+    "ThePrint": "2026-12-05T13:18+05:30",
+    "The Tribune": "2026-12-06T12:39+05:30",
+    "Bharat Shakti": "2026-12-04T14:28+05:30",
+    "StratNews Global": "2026-12-05T18:30+05:30",
+    "Defence Capital": "2026-12-05T21:52+05:30",
+    "MP-IDSA": "2026-12-06T02:36+05:30",
+    "ORF": "2026-12-06T09:44+05:30",
+    "Dawn": "2026-12-06T12:32+05:30",
+    "Google News: China and LAC": "2026-12-06T13:13+05:30",
+    "Google News: Pakistan and LoC": "2026-12-06T13:08+05:30",
+    "Google News: Navy and IOR": "2026-12-06T10:54+05:30",
+    "Google News: Procurement and DRDO": "2026-12-06T10:49+05:30",
+    "Google News: Internal security": "2026-12-06T13:14+05:30",
+    "Reuters": "2026-12-06T13:07+05:30",
+    "AP": "2026-12-06T13:12+05:30",
+    "BBC": "2026-12-06T12:56+05:30",
+    "Al Jazeera": "2026-12-06T12:45+05:30",
+    "France 24": "2026-12-06T11:53+05:30",
+    "The Diplomat": "2026-12-05T02:38+05:30",
+    "Defense News": "2026-12-06T10:09+05:30",
+    "Breaking Defense": "2026-12-06T10:57+05:30",
+    "The War Zone": "2026-12-06T04:41+05:30",
+    "USNI News": "2026-12-05T03:23+05:30",
+    "Naval News": "2026-12-06T03:06+05:30",
+    "Janes": "2026-12-05T15:41+05:30",
+    "Institute for the Study of War": "2026-12-06T10:28+05:30",
+    "Kyiv Independent": "2026-12-06T13:07+05:30",
+    "Al-Monitor": "2026-12-06T11:16+05:30",
+    "Yonhap": "2026-12-06T12:33+05:30",
+    "Lowy Institute": "2026-12-04T07:30+05:30",
+    "Google News: Africa and Latin America": "2026-12-06T12:52+05:30",
+    "BOOM": "2026-12-05T15:08+05:30",
+    "Alt News": "2026-12-05T14:43+05:30",
+    "Factly": "2026-12-06T07:38+05:30",
+    "PIB Fact Check": "2026-12-05T07:10+05:30",
+    "AFP Fact Check": "2026-12-06T11:38+05:30",
+    "Reuters Fact Check": "2026-12-04T21:12+05:30"
+  }
+}
