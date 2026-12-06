@@ -1,5 +1,5 @@
 import json
-from datetime import timedelta
+from datetime import datetime, timedelta, timezone
 
 from conftest import NOW, item
 
@@ -31,6 +31,27 @@ def test_a_late_start_leaves_no_gap():
     yesterday = {"generated": (NOW - timedelta(hours=24, minutes=25)).isoformat()}
     assert brief.window(NOW, [yesterday]) == NOW - timedelta(hours=24, minutes=25)
     assert brief.window(NOW, []) == NOW - timedelta(hours=24)
+
+
+def test_after_a_missed_day_the_brief_covers_up_to_48_hours():
+    def since(hours_ago):
+        return brief.window(NOW, [{"generated": (NOW - timedelta(hours=hours_ago)).isoformat()}])
+
+    assert since(20) == NOW - timedelta(hours=24)  # never less than a day
+    assert since(31) == NOW - timedelta(hours=31)  # one day missed: back to the last brief
+    assert since(72) == NOW - timedelta(hours=48)  # several missed: two days at most
+    searches = [feed.url for feed in load_feeds(days=2) if "news.google.com" in feed.url]
+    assert all("when%3A2d" in url or "when%3A3d" in url for url in searches)  # fact-checks always look back 3
+
+
+def test_the_backup_schedule_skips_once_todays_brief_is_out(tmp_path):
+    morning = datetime(2026, 12, 4, 7, 30, tzinfo=timezone.utc)  # 13:00 IST
+    assert not brief.built_today(morning, tmp_path)
+    saved(tmp_path, 4, generated="2026-12-04T04:40:00+05:30")  # a run before 05:00 IST does not count
+    assert not brief.built_today(morning, tmp_path)
+    saved(tmp_path, 4, generated="2026-12-04T05:55:10+05:30")
+    assert brief.built_today(morning, tmp_path)
+    assert not brief.built_today(morning + timedelta(days=1), tmp_path)  # a new day
 
 
 def test_feeds_quiet_for_three_days_are_reported():

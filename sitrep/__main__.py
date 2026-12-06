@@ -1,5 +1,6 @@
 """python -m sitrep build   fetch the feeds and write today's brief and page
-python -m sitrep send    send the India top 5 to Telegram"""
+python -m sitrep send    send the India top 5 to Telegram
+python -m sitrep due     say whether a scheduled run still needs to build, for GitHub Actions"""
 
 import json
 import sys
@@ -22,13 +23,21 @@ def build():
         print(note)
 
 
+def due():
+    if brief.built_today(datetime.now(timezone.utc)):
+        print("Today's brief is already out, so this scheduled run stops here.", file=sys.stderr)
+        print("build=false")
+    else:
+        print("build=true")
+
+
 def send():
     latest = max(brief.ARCHIVE.glob("*.json"))
     telegram.send(json.loads(latest.read_text("utf-8")))
 
 
 if __name__ == "__main__":
-    commands = {"build": build, "send": send}
+    commands = {"build": build, "send": send, "due": due}
     if len(sys.argv) != 2 or sys.argv[1] not in commands:
         sys.exit(__doc__)
     commands[sys.argv[1]]()

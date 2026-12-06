@@ -21,8 +21,8 @@ MEMORY_DAYS = 7
 
 def make(now, archive=ARCHIVE):
     rules, past = Rules.load(), earlier_briefs(now, archive)
-    fetched = fetch_all(load_feeds(), now)
     since = window(now, past)
+    fetched = fetch_all(load_feeds(days=1 if now - since <= timedelta(hours=24) else 2), now)
     items = [
         item for feed, found in fetched.items() for item in found if feed.side != "fact_check" and item.published >= since
     ]
@@ -65,10 +65,19 @@ def log_near_misses(weak, groups, seen, weight, rules):
 
 
 def window(now, past):
-    """The last 24 hours, or back to the previous brief when GitHub started that one earlier."""
-    day_ago = now - timedelta(hours=24)
-    previous = max((datetime.fromisoformat(brief["generated"]) for brief in past), default=day_ago)
-    return min(day_ago, previous) if day_ago - previous < timedelta(hours=6) else day_ago
+    """Everything since the previous brief: at least the last 24 hours, and at most 48 after a missed day."""
+    previous = max((datetime.fromisoformat(brief["generated"]) for brief in past), default=now)
+    return max(now - timedelta(hours=48), min(now - timedelta(hours=24), previous))
+
+
+def built_today(now, archive=ARCHIVE):
+    """Has today's brief gone out since 05:00 IST? Then the backup schedule has nothing to do."""
+    today = now.astimezone(IST)
+    file = archive / f"{today.date()}.json"
+    if not file.exists():
+        return False
+    generated = datetime.fromisoformat(json.loads(file.read_text("utf-8"))["generated"])
+    return generated >= today.replace(hour=5, minute=0, second=0, microsecond=0)
 
 
 def arrange(stories, rules, debunks=()):

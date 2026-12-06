@@ -2,3 +2,8 @@ __pycache__/
 .pytest_cache/
 .venv/
 .DS_Store
+
+# Cloudflare Worker: local secrets for `wrangler dev`, and its build files
+worker/.dev.vars
+worker/.wrangler/
+worker/node_modules/

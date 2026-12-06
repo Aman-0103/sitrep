@@ -46,15 +46,16 @@ class Item:
     side: str
 
 
-def load_feeds(path="feeds.yml"):
+def load_feeds(path="feeds.yml", days=1):
+    """The feeds. Google News searches look back `days` days; fact-check searches always 3."""
     with open(path, encoding="utf-8") as file:
         listed = yaml.safe_load(file)
     feeds = []
     for side in ("india", "world", "fact_check"):
         for entry in listed[side]:
             if "search" in entry:
-                days = FACT_CHECK_DAYS if side == "fact_check" else 1
-                query = urlencode({"q": f"{entry['search']} when:{days}d", **EDITIONS[side]})
+                back = FACT_CHECK_DAYS if side == "fact_check" else days
+                query = urlencode({"q": f"{entry['search']} when:{back}d", **EDITIONS[side]})
                 url = f"https://news.google.com/rss/search?{query}"
                 feeds.append(Feed(entry["name"], side, url, entry.get("outlet"), entry.get("quiet_days", 3)))
             else:

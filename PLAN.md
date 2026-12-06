@@ -38,7 +38,7 @@ One page, rebuilt once a day from public RSS feeds. No AI, no paid services, no 
 - **"Already shown":** checked against earlier days in `archive/`, by link and by headline. Running twice on one day rebuilds that day's brief instead of emptying it.
 - **India stories from foreign outlets** go in the India half. "India angle" marks stories in the World half that mention India.
 - **India sections** hold up to 5 stories each. The brief only limited the World regions.
-- **Late starts:** GitHub can start a run late, so the 24 hours stretch back to the previous brief and nothing falls in the gap.
+- **Starting on time:** a Cloudflare Worker starts the run at 05:55 IST, and GitHub's schedule is the backup. Each brief covers everything since the previous one: at least 24 hours, at most 48.
 - **Quiet feeds:** a feed with nothing new for 3 days gets a warning line, whether it is broken or just silent.
 - **Telegram:** needs two secrets, the bot token and the chat ID. Without them the run still publishes the page and skips the message.
 

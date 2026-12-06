@@ -1,0 +1,15 @@
+# Starts Sitrep's Morning brief at 05:55 IST. GitHub's own schedule has been running hours late.
+name = "sitrep-starter"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = false # nothing to visit: it only runs on its schedule
+
+[triggers]
+crons = ["25 0 * * *"] # 00:25 UTC is 05:55 IST
+
+[vars]
+REPO = "Aman-0103/sitrep"
+WORKFLOW = "daily.yml"
+
+# Secrets are added by hand and never written here:
+#   GITHUB_TOKEN, TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID

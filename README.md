@@ -33,7 +33,7 @@ Edits take effect at the next run. To run it now: Actions → Morning brief → 
 
 ## How it works
 
-GitHub starts the run at 06:00 IST, sometimes a few minutes late. [`daily.yml`](.github/workflows/daily.yml) fetches the feeds, saves the brief to [`archive/`](archive) and publishes the page in `docs/`.
+A small Cloudflare Worker starts the run at 05:55 IST ([setup](worker/README.md)). GitHub's own 06:00 schedule is a backup: it often starts hours late, and it does nothing if the day's brief is already out. [`daily.yml`](.github/workflows/daily.yml) fetches the feeds, saves the brief to [`archive/`](archive) and publishes the page in `docs/`. If a day is missed, the next brief covers everything since the previous one, up to 48 hours.
 
 To try it on your own computer:
 

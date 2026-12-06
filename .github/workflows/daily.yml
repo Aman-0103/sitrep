@@ -2,8 +2,8 @@ name: Morning brief
 
 on:
   schedule:
-    - cron: "30 0 * * *" # 06:00 in India
-  workflow_dispatch: # the "Run workflow" button
+    - cron: "30 0 * * *" # 06:00 in India. A backup: GitHub often starts it hours late.
+  workflow_dispatch: # the "Run workflow" button, and the Cloudflare Worker at 05:55 IST
 
 permissions:
   contents: write
@@ -20,8 +20,14 @@ jobs:
         with:
           python-version: "3.13"
       - run: pip install --quiet -r requirements.txt
+      - name: Check whether today's brief is already out
+        id: due
+        if: github.event_name == 'schedule'
+        run: python -m sitrep due >> "$GITHUB_OUTPUT"
       - run: python -m sitrep build
+        if: steps.due.outputs.build != 'false'
       - name: Publish
+        if: steps.due.outputs.build != 'false'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -30,6 +36,7 @@ jobs:
           git pull --quiet --rebase
           git push --quiet
       - name: Send to Telegram
+        if: steps.due.outputs.build != 'false'
         run: python -m sitrep send
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
