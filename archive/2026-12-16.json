@@ -1,35 +1,21 @@
 {
   "name": "Sitrep",
   "date": "2026-12-16",
-  "generated": "2026-12-16T01:13:13+05:30",
+  "generated": "2026-12-16T17:20:31+05:30",
   "india": {
     "top": [
       {
-        "title": "DRDO conducts successful flight-test of New Generation AKASH missile off Odisha coast",
+        "title": "DRDO conducts successful flight-test of quasi-ballistic missile ‘Pralay’",
         "outlet": "PIB",
         "label": "Official",
         "reported_by": [
           "PIB"
         ],
-        "published": "2026-12-14T23:02+05:30",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0tQWRLRnpJWVRlOGpwLW5KNkdua2xWM2xjXzJqUExSaVg3cmJuWHpGdEJXVm5YQkRkYi16N1c2OGlGcXlxZ3R6QjY3bWpfMlllelRNVkhSZWdXdWlITF9DQlBqQmtKWWN6M1JhWHhMMUJkbUtOQTVNQ2pRZklJdw?oc=5",
+        "published": "2026-12-15T22:27+05:30",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGMzhJUjUybk9WXzBHN1Qyd2pfRXNQVE5pSUZfcWhLbmtoQmo4QVdPZC13TmxXN1VHMndoRC1oNlRBRGdXNUM5NmpPTGlrOXBpZUFSOEx0alhZaDBZR2w1RkhfSzlBdjF2TlkyU3I1YzB3RUdKcDdCdlVUX2d6dw?oc=5",
         "snippet": "",
         "india_angle": false,
-        "score": 41.6,
-        "fact_check": null
-      },
-      {
-        "title": "10 civilians martyred, 6 terrorists killed as clearance operation launched in Balochistan's Pasni: ISPR",
-        "outlet": "Dawn",
-        "label": "Reported",
-        "reported_by": [
-          "Dawn"
-        ],
-        "published": "2026-12-16T00:34+05:30",
-        "url": "https://www.dawn.com/news/2051451/10-civilians-martyred-6-terrorists-killed-as-clearance-operation-launched-in-balochistans-pasni-ispr",
-        "snippet": "The military’s media affairs wing said on Tuesday that 10 civilians were martyred while six terrorists were killed as security forces launched a clearance operation in…",
-        "india_angle": false,
-        "score": 40.0,
+        "score": 54.6,
         "fact_check": null
       },
       {
@@ -62,6 +48,26 @@
         "fact_check": null
       },
       {
+        "title": "Pakistan army says 10 civilians, soldier killed in fresh militant attack in Balochistan",
+        "outlet": "Hindustan Times",
+        "label": "Confirmed",
+        "reported_by": [
+          "Hindustan Times",
+          "Reuters",
+          "The Tribune",
+          "AP",
+          "Al Jazeera",
+          "Telegraph India",
+          "DW.com"
+        ],
+        "published": "2026-12-16T12:56+05:30",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNjZyMkhLVk5tRjJHT25Bd3B3V2Z6UmZMWlJiM1VWWHhqOWdpNkpOMnk0WV9mLXhuT1dzejFpS3dhRTlOZ2M1YVBManpOYXo2b2xKTk1nVkhJNEI5YUpCR0lLQmVzN09uOW9acXB6aktEdS1WVVhuYU1fcE1vTzgxSkRlZEN6NHNFdkxKUkRrNUEtZEsyVi1ZcHRwWlE0ZldOT0FEWC1fY19sUWdIOEVRN0ZrUi1rMVVJQjNOUF84QmF5bG96MGV5b2JORHlCS2dfQ1ptd3ZyZng2SGdrZlE1TWlsQlVxUVVmNkpqedIB8gFBVV95cUxOQzFpX0g0YS1pNXFUU0p2Wnl4TmVIVG5DUGFrcE1PWVlRNHROVE4wSEkwUVBacUsxX2N0X2xJN3pSRThXZHI0UnQzSHJHR1BPMnlxQk1XX2JXWjVOSnVxVmRKa3c4d2Z6cm41Y1lWbnVJTHhPT1p0NXFEVldnZVJkRVJLMGtidHpDemgwd0dfSjE5c0lqQ1N6ak9rTGZ3Y3A5dlZvZE0tcWdFYkhuRTlRYTl5S1B1T2Izc1ZjaHRBY1BJVTBzeGhPZnZrdy1HRFhBVTFfMDdFc3BEQ1haenFMdUZtSy1EdUtLeFJEa3VlTEpmZw?oc=5",
+        "snippet": "",
+        "india_angle": false,
+        "score": 38.4,
+        "fact_check": null
+      },
+      {
         "title": "Army deserter ran narco-weapons network, facilitated grenade delivery for Sirsa attack: NIA",
         "outlet": "The Tribune",
         "label": "Reported",
@@ -80,79 +86,142 @@
     "sections": [
       {
         "title": "China & LAC",
-        "stories": []
-      },
-      {
-        "title": "Pakistan & LoC",
         "stories": [
           {
-            "title": "Balochistan Assembly unanimously adopts resolution condemning Reko Diq attack",
-            "outlet": "Dawn",
-            "label": "Reported",
+            "title": "Raksha Mantri reviews infrastructure development along LAC & deployment of advanced military equipment during visit to Trishakti Corps at Sukna",
+            "outlet": "PIB",
+            "label": "Official",
             "reported_by": [
-              "Dawn"
+              "PIB"
             ],
-            "published": "2026-12-15T21:33+05:30",
-            "url": "https://www.dawn.com/news/2051427/balochistan-assembly-unanimously-adopts-resolution-condemning-reko-diq-attack",
-            "snippet": "QUETTA: The Balochistan Assembly on Tuesday unanimously adopted a joint resolution condemning the terrorist attack on the Reko Diq mining project . Earlier this month, eight…",
+            "published": "2026-12-15T22:27+05:30",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5EX1lhX0FmSmZsU2FHVlpJMkxQWTJfYl9UbG0zQ0k1NF9YSmlVZkxTeGNxMzczaXVHVjVTbWRkVGxBYzlxUkNGYXFHLWdpVS1WRUl3UHdGdGE1eVd5QWlKcUF5SVRiOFZqQ3UwblloVG9iMXJ2czFFRFJuWGwwZw?oc=5",
+            "snippet": "",
             "india_angle": false,
-            "score": 22.0,
+            "score": 31.2,
             "fact_check": null
           },
           {
-            "title": "Inaugural army drone competition held, marking step toward tactical proficiency in modern warfare: ISPR",
-            "outlet": "Dawn",
+            "title": "India China nuclear relations",
+            "outlet": "ORF",
             "label": "Reported",
             "reported_by": [
-              "Dawn"
+              "ORF"
             ],
-            "published": "2026-12-15T22:23+05:30",
-            "url": "https://www.dawn.com/news/2051440/inaugural-army-drone-competition-held-marking-step-toward-tactical-proficiency-in-modern-warfare-ispr",
-            "snippet": "The first Pakistan Army drone competition concluded on Tuesday, marking a “significant step” toward tactical proficiency in modern drone warfare, the military’s media wing said.…",
+            "published": "2026-12-15T13:03+05:30",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ba2N3LVpQMVB2WWZ4b0c2SWVKUlpDRm9FQUFqcV9TUF9FemJ3LXZ1NTY5Umc3T1BxcV9TLVBUdC1QV1p4WUxKdGNBcl9jcjBEMlFZVHRvVWFrRFp2NnlUaTNWRzNiQ2dZbGNubA?oc=5",
+            "snippet": "",
             "india_angle": false,
-            "score": 21.0,
+            "score": 26.4,
             "fact_check": null
           },
           {
-            "title": "Man shot dead, brother hurt in Kech drone attack",
-            "outlet": "Dawn",
-            "label": "Reported",
-            "reported_by": [
-              "Dawn"
-            ],
-            "published": "2026-12-15T07:48+05:30",
-            "url": "https://www.dawn.com/news/2051309/man-shot-dead-brother-hurt-in-kech-drone-attack",
-            "snippet": "GWADAR: A man was shot dead and his brother seriously injured in a suspected drone strike near Sakenchen in Dasht tehsil of Kech district on Monday. According to local sources…",
-            "india_angle": false,
-            "score": 21.0,
-            "fact_check": null
-          },
-          {
-            "title": "How do Pakistan players feel if an overseas player is getting that much money: Michael Clarke on Mitch Marshs hefty PSL deal, questions sustainability of leagues big offers",
+            "title": "NCC training at border village school opens Army career path for students",
             "outlet": "The Tribune",
             "label": "Reported",
             "reported_by": [
               "The Tribune"
             ],
-            "published": "2026-12-15T12:42+05:30",
-            "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQTWdjNjVkNjV1SndpUTNUaFBsN0lrS2YzSmlJV2xLN25Yb084TFIyajExTGxCd1RSZGZjM0JxdFBTYTJCQkVKd2wwSWdTWTZUMFlMcHNSQl9majZKYjl6SXRVa052VFpvQjY3X0FSRTNXSjA5dGMzR012bXh4bFJXWXBiTlVnMWZJMDNmUTVEM0hZM05ZT19Lc2NvV2dKc1lGWi1sdzhrNDZYN3lMckhyRmdZZ3ppQUhMS2wxdkZDMV9GYmFqV0pwNlNCSW81WU93dThxUnZMNFRCRmttMlEzNUIyLUQ2WmxYWTVOeDgtc3RzY0lDVlNjbXZXNzE5Vm1DaVlWQUF4UnhNVHNEMUVpOUJXM1lwcWZ1bUtNdlJVbXN1Y2dpaXVDZVd1eDkxdmdNcDFId1ZNNNIBuwJBVV95cUxPRzNhX25CR3NFYVdSZE8wRzlRUE0tcjNIWHl5cTlmdnVaUktMZDc2OVZsa2pkTmFSMjlzOUZlTG91WGgtaGkzS0p4UmNnaUFmTW0tOHE1WG9FT3ZCd3M1N2hHWk8wMmJ5enkxY25ILWVMUjZNNXlBd1ZMemRlbWpRSnRneWsyaWlSRlZqQkJ2WjJkQVZtTHFHRTBUVTN3NHcwUEJNd09TZ3pKZDduT2IyNlg3T2tLUVh5cHpvWmFzZzZERXF3Y1E4Qm5iT3l1aTVEdllnZHYzbldLanNkanhwTDJDbWo5Z09hOFN2RFVTSWZEcWp2NnQ4a094YU84bENhOVRfLVVzU0dpNUgxaG9fNWV3MVFCYkNqcWU4UUZwZm9ISHc5TmRrUHQ0UzBHMEdNS1pRRGtFX29qOUU?oc=5",
+            "published": "2026-12-16T05:39+05:30",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbWhzQXo3OGVIN3Y3WEhYYTZleHRkWF8tTUs5amh2NjlMeG1na3U1ek9hcGRtNm1iRTdGWEIyRmR5QnJNaE1sOEpNcTBuTU83TWo2WnV2NGFPQk9ZWjU4aXV5YXlDTk1FU1N6R0drNUNNLTE0QVBNX1pJVUV3NHZKWWxhdlpqUENaVVlvNC0xOUUwZXczdmVudmxuRFVOMFpacENHYkNaVFFSMElvT25zTG9DeEdYRDh00gG8AUFVX3lxTE93UnpaMTdyYWxWOWg5bnkxa1dFY3E5dXlOSjNldkVFUHZMMnhNLTVQMFByWm56ZWhwSUFYX3JOOXBwZ2x3dzg3a0lfbWdpbXIyTnBFUDE5LTVaZFVKa0h3RGFyVkZVU0JRcExVb1piUW9EU3FNa3FmZEZKMkt5aGFmcEw2RG9hLUxUWWpXeGI2eGFLRVhFX01jNEg0VDBHZ05Kdk5UQlR0V3VqN3hscXp1dDV0UEhzbnBobjJ1?oc=5",
             "snippet": "",
             "india_angle": false,
-            "score": 19.2,
+            "score": 21.6,
             "fact_check": null
           },
           {
-            "title": "Original 1971 Instrument of Surrender by Pakistan displayed at Army House ahead of Vijay Diwas",
-            "outlet": "Telegraph India",
+            "title": "Arunachal local groups seek role in talks on Siang mega dam project",
+            "outlet": "The Hindu",
             "label": "Reported",
             "reported_by": [
-              "Telegraph India"
+              "The Hindu",
+              "The New Indian Express"
             ],
-            "published": "2026-12-15T10:03+05:30",
-            "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdy1NWmpsVFVxTDdBTXRVMHJKd2NGekpGRG1oSWd3WnAta1lFWTN2aGs3YTk2OU1nODJXejlGa2RVTjdTLUFObld6M0lZSDFiWGx1ZUtfQkNocnlORndwOUgtYTA0UXRLVFVkVTFXNVRJMnkxUnFPSjhwbzRhaE1aeWdualRMcmVTeGtSdGF2dk11cXZsM3lkVHdhZF8tWEp0Y0xhZ0ZwblFrY0gzLXdnSDVxc21vUFE5RTAxUDVwd1NGcUFZZldBWUFaLUdmbGcyY0hsOS13NFJoU0HSAeABQVVfeXFMTms4X2tNeFhVSUNucUR3TFBJUDYwRmtuNURudXY1TnkzdkhxZTNZZ0ktYzB3RjhLd1hXRktNaGVHOWxyZFBXaHN0T3hiSFBQSWkyMjZkeWRwd0x3eHdSek1jdVR3eC1qeTNSVTJ3OUhuYUhEcExLaHFjZ0RNbWN4TFdCOE1wYzdmYjFxWEY0Qlo4TWh2ZHF6eTk3cTZtcWR0Z213UDV2SFQ1Wm8xZnBrU2JaVEZhbzZwalRTcExYcGRjZG1IbzRuM1Axc0t6VkJ6RHVXR0ZsWm9WS3M4blY3cVI?oc=5",
+            "published": "2026-12-16T14:40+05:30",
+            "url": "https://www.thehindu.com/news/national/arunachal-pradesh/arunachal-local-groups-seek-role-in-talks-on-siang-mega-dam-project/article71821627.ece",
+            "snippet": "Two inter-ministerial teams from Delhi are scheduled to visit Siang and Upper Siang districts from December 17 to meet stakeholders",
+            "india_angle": false,
+            "score": 18.2,
+            "fact_check": null
+          }
+        ]
+      },
+      {
+        "title": "Pakistan & LoC",
+        "stories": [
+          {
+            "title": "Operation Sindoor, Balakot Airstrikes Mark India’s Shift to Proactive Action Against Terrorism: Rajnath Singh",
+            "outlet": "DD News",
+            "label": "Reported",
+            "reported_by": [
+              "DD News"
+            ],
+            "published": "2026-12-15T23:33+05:30",
+            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbG5JMzc5aHZtc05ZWTdTZk1UTklVWDVST0o4RDJ4OXl1bmo1cFh4NzZjU19OdVFCN1pjdlJuRmk1RWI2bHVuMEgxLWxXVlVjMkRwTXp6eWtmTVJoM2lNc2F0NEFrS2tUeW1wSl90SzlLcVBfZkxwS0REOW5NbzBPM1RFbHNIQi1BN3ctcHRvT1FNVDZtXzdpOUtRYXNwb0ZXQkplczAxcnFPdEFaWVFnWExjbG10R2pKbGpzT2dfdkhiZnlNc1Q1djd4dng?oc=5",
             "snippet": "",
             "india_angle": false,
-            "score": 18.0,
+            "score": 35.2,
+            "fact_check": null
+          },
+          {
+            "title": "BLF claims 46 Pakistani troops killed in second phase of Operation Almas in Pasni",
+            "outlet": "India Today",
+            "label": "Claim",
+            "reported_by": [
+              "India Today"
+            ],
+            "published": "2026-12-16T01:25+05:30",
+            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNm5BUTAtbmoyX2lJUTY5aVdHRTJ2Yk90U0FqVUw4blNzdzE3RWhVMzVPYVVHNllURG1lUFlDNkFmYjRENVJHX29fdVNuRUxZcHUyMk9WNFdmMFpiXy1VdHg2a09yWjN0c2gzUFBRTDlQX1BIeUN4TDc0c0N2TlNMdmpuZFE4dEtxQjYyVDAzdk1SX0xYVlZRQmdvLXR1dGZwMENxUmxvUnhidDBZci1VZXp2T0FBYXBkMFJoa3FhWmdSMDBJNWRfTzI5TUNqVXh6ekJIcjNQd1rSAd4BQVVfeXFMT282UnJ5UW5leHh1a1VGQmY4Q0hvcWxHSVptdmtYVnhfbGVNRGNnU2cwekFjTkcwTU9uVnhJRk9ORFRUTGRYa2VnNFI2MHR6cnl4U0ZlQ3J5RnZNRGlmZlhTVTN5YTRSdF9uTHVWOUNlVG9WUklpV25OTVhwNFo3elFzN0lXYXpmR2pfR0FUNTVTdk9STkprdjRnZWJURWpOODZfVWNpWTJQUWF3eXpibUJnVnBNZUdrOUN4QlJKX0JzVFVRVFcwMTlQc0lEMUFKZGdZQkFEeHBFbTFNRWxB?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 30.8,
+            "fact_check": null
+          },
+          {
+            "title": "'Pakistan Is Planning Another Terror Attack': Major Gaurav Arya says 'Hit First, Hit Hard'",
+            "outlet": "The Times of India",
+            "label": "Reported",
+            "reported_by": [
+              "The Times of India"
+            ],
+            "published": "2026-12-16T15:56+05:30",
+            "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOaWUzU0Q1SkFaaWo0OXl1c25RV0RnaWZkZG5pMUtObW9TckNvOE5vZC1GeGd3M01aNXl2d2h0NEF4XzFDSzRDS0pXY0xVWWdmY19wVmZRY3JnRy1sNXlfU3lvM1l1bkxWbEROTlZNZEVjOVo1enRNcGY1S2ZSanZLZHY0eEMxWjRhNkNucmlMWmtNTnotZndEQUowSmFYU21OSzdMZVA5SnJtYUJZaW9WRWllZV9ING9wWS1zY1VOTzVaZ0V2TEtkN2xya282U1NQMmI2a1FKMEp5bjd2cEFhQWQ5dWpGTS1UcEhCWUdZTndUUkdo0gH6AUFVX3lxTFAxU0E0WmowNU1aNVZZV19xY0wxMDFQWGsyYmw4eG1NMzJ6V3ZUejJYUXRvQnYzcjV5cS0zcml6Z0pYLVlJS0phZFhUVldJVjB4MkNqY21fQS1QYXd4TkRNTm95bHV3NlVTWlRoWnFpODhELThnb3dxQkVCUmJpRFIxNENKdXJkb1dOYzJaZmE1RHA1ZVNkOTE0bDFBby1ZSElmQk01bmQ4N3B2TlZHeVZDU1FyUWFqemx6NlBlMGhDWHBhREF1QUFqeERsUWliSV92dlh0ZmZQUEYwY0hKaDM5TWhiVFNjaFFHdUpuMy0yV2YydkRXa2N1WlE?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 28.6,
+            "fact_check": null
+          },
+          {
+            "title": "Battle of Nagi: The forgotten India-Pakistan military clash that broke out just 10 days after 1971 war",
+            "outlet": "The Times of India",
+            "label": "Reported",
+            "reported_by": [
+              "The Times of India"
+            ],
+            "published": "2026-12-16T10:18+05:30",
+            "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNWlMzd1Z5cGgxM2oxcVBqeGtjSkZhdmtkV1JKU0dxaWFpN3pWbEhhdTB6TWtSaEY5cVNfS1ZicmJaQzZ0c3lsd2phQ2piN2t3Y2duSTZSYjlFZnVBNGU2V2VHODFQQW1pWUN2aGRqZXZ3LThCUTZyZzRTeDVURF93dVgyS0VJYXdud1luUHNuTmJjNUNWWkZ5WEJjYkVWUVV4MFR4bXdpNG9iY0lVdWpWLXJJME5lZjM0VUNPcHRHVWNGRkVYRWVDNXhLSFR2ejF6TmtDYm1ySGx1Vl96c2owRVliSE50VTJqQ0FMbVVSMDNtS0hUeDVNTjRMbjY4bm5lNm9LdjBod9IBjAJBVV95cUxQR3VBc2tSWmVTUWlRSmlzemhiOFY5a1IwOVBvU0dSYzZyank2ci1qWUlSTnN3R2lmM0F5bkd6eXB6VThETnNoRUZtLVpZM254T2J1cXRIc01ydk9oVDFBWGo3bFlfR2IxNGY0RW82TmNoNjdfX2lDS2R6SG9XX0lMVnVVNzhYR3M0SzdmN3IwSkhaRXUzclZiNjlGNC1qVzJoWlVQWTdKTXpHLXpESVFUUWtYWU9tc2ZXbGh2M3BubmtrSHFsYVg5QWJZcGwzVjVIUUV4QkFRbkdWbTl1RUlRZ0txdnExc1NyOXhDbFNrRmkwU09RRXBGMHBid01hanpkZW80cEI4YWlFQzFV?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 26.4,
+            "fact_check": null
+          },
+          {
+            "title": "13 Days Of 1971 India-Pakistan War Changed The Map Of The World: Indian Army On Vijay Diwas",
+            "outlet": "ETV Bharat",
+            "label": "Confirmed",
+            "reported_by": [
+              "ETV Bharat",
+              "The Tribune",
+              "Outlook India",
+              "NKTV",
+              "Good Morning Kashmir",
+              "شبكة تواصل الإخبارية"
+            ],
+            "published": "2026-12-16T10:56+05:30",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYjNieFVKc3dUS3VQR1pQQWxKdjdraWZqRFBJeUl0YU9DQWdTS1cxeUFGbTFac20xcXNVVlJrZHFKSl9yQkpNYUFacjQ1VjQyYWVndDB0VHR5OE44NFJRMW5RbTYyRm5zN3JmWEw1UFZWZGNxemxWNXBUbGVmc0FleHVvOW1pZnRIeUowcFJ1RGVWSU1DQndrNlBYYnJzU05ZX0Yxc2Fra21hNVBIOHlmQzk4TkpFS0piSUVCU1Rn0gHDAUFVX3lxTE9xRE1oTE5tcWkyQ0licXUtWmhCM01qNDNLZW1QRWk1ZlQ1NjFTSUxDby1PMnY5ZDFwTlpMU19MSWdteTZIZ0Q1eGFGeEh4d19hM3NBX3dXSVJXUGRhRC1OSWRUOTZhMmhyb3FxQWZ1aW40SjRhSTRia0p1S1Z3MVlDNXdsQ3FoM0dQd0dJYzlpb3d1RGxfMm55WW5xWFBDYnEySmRsaE9EbFc4WHI3UmJqdXVtUGQ1bFNjdnl1SkFlSDR4QQ?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 24.0,
             "fact_check": null
           }
         ]
@@ -160,6 +229,20 @@
       {
         "title": "Navy & IOR",
         "stories": [
+          {
+            "title": "GRSE Delivers 120th Warship, ASW-SWC ‘Ashank’ to Indian Navy",
+            "outlet": "PIB",
+            "label": "Official",
+            "reported_by": [
+              "PIB"
+            ],
+            "published": "2026-12-16T00:14+05:30",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNZ2RCRlRFT0ZSbkNNSEVWbWt6S210LVV3SktCMHFCeUdJMkEwVjRqVGFDems0SGhQUndZQWZRZXRkQWpBdkU1SWoxNHYtVHVYRG16RjAtU016LXFyN2FfM3MxNUlCdkJvQzM0?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 36.4,
+            "fact_check": null
+          },
           {
             "title": "Indigenous AIP system for Indian Navy’s diesel-electric submarines achieves key milestone with inauguration of Setting to Work Phase-2 Activity",
             "outlet": "PIB",
@@ -172,6 +255,20 @@
             "snippet": "",
             "india_angle": false,
             "score": 33.8,
+            "fact_check": null
+          },
+          {
+            "title": "Indian Navy and Royal Navy of Oman Conduct 15th Edition of Bilateral Maritime Exercise Naseem Al Bahr (sea Breeze)",
+            "outlet": "PIB",
+            "label": "Official",
+            "reported_by": [
+              "PIB"
+            ],
+            "published": "2026-12-15T16:10+05:30",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByZXlRdGNGdGQxWWNPdHpvdW5pRjM5QmJiMURvWTRZWGN3cjZ4dXVINlRXMFBEVHE5UllyMFdqTVh1WGNnX3VnbnR2T2FfWDFuV2ZqYXpuY3daZ0tTUTlpUl82WGdYc1JfNlIxalYwNWlhcWNTMzVFWmxmdlk4QQ?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 31.2,
             "fact_check": null
           },
           {
@@ -190,46 +287,18 @@
             "fact_check": null
           },
           {
-            "title": "Indian Navy Marks 50 Years of Long-Range Maritime Reconnaissance",
+            "title": "Delivery of Dsc A22 (yard 327) of Diving Support Craft (dsc) Project to the Indian Navy",
             "outlet": "PIB",
             "label": "Official",
             "reported_by": [
-              "PIB"
+              "PIB",
+              "Overt Defense -"
             ],
-            "published": "2026-12-14T21:44+05:30",
-            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5halh6eWY1blB4dDNDY3Y3OUdHY3hvMU9hTmFudnQ0bGc3aHM0TUxYZGlYM0syS1F3WXVHdEpJWmFkVkxuLV9BNUZUZEc5TnBJWVJVLWw5Y3RKOGxpeDdlNnZmOGJfV3lBaG90WE9neElNMlhDNVk5aVNIUzhSQQ?oc=5",
+            "published": "2026-12-16T15:27+05:30",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lQWRmaHdJdjVkSUZiX1E4SHJjODl1QTdZNk92UkcxTW5VRXcxczU3eWxDMXdyM3BpellJVUtJWW5FTlNNN29xQ0dnZzB5bGg5THpsV1ZxV2tzTTVqS3FGU2N5ZjU4WXhWMWt3?oc=5",
             "snippet": "",
             "india_angle": false,
             "score": 26.0,
-            "fact_check": null
-          },
-          {
-            "title": "Lakshadweep's conch shells inspire India's newest warship: INS Amini gets its identity from a tiny island",
-            "outlet": "The Economic Times",
-            "label": "Reported",
-            "reported_by": [
-              "The Economic Times",
-              "India Sentinels"
-            ],
-            "published": "2026-12-15T13:35+05:30",
-            "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQalNTWktsZThaQVZCbGZzMGtPOU9vNDJJTXZ5akN4azVSUllNV1FTWUdDZ1NrS2ZuMFVqQ3F2cTlodkZfamgxZVlQdHVfSVhPT2kyeUthczBfaVlaRHRPOUtZcGF0djAxaXVjNjR1OHNUNERyZjJNVkxPZGhiXzNZVnhrX212eHdmem5LcDFsam11RFJMOVZSSXpSQl9NNl9xTzQzTVdMOXlQX0YxNldUSjhuLWE4WWpvdUFqRDZjRE9OTEdUeF94Q19MZXlPZm1Cdy12MmdYSVV6R2h4dEl3ME1WQWxMWXZOWWVkZUFuY1VMeVBhMFJvZlFDRF9Rd0I1azhJaEpCVmpDT3F3SFVLMXp1enVQVFpXeDcyN3FQc0I2dEpIalJ5TUQ5c3F0SGlQdVdWUUxOSlU0dXV20gHCAkFVX3lxTFBnXzQzb0hHbldaNHMyaTVQUlBtVG1BRmhrTlQwVUlna084MGNfRHRLNHlhOV9rOGhUMlAtLUhXMElFcmxlWk9HOVVMSlNVYnBPa1FyOXAwZWMzSnZ3R0dmUm8xREdSR2xPZmVJaE1wN2gxUlZXSW9UMTNVcmJLU0ZQYkx2MlRwalZVUGxtak9Jb1N3dlIzYjJwNld5aWU1THRVeDJyZUw1bFRHeDBtazN5d0h0azRqbmxad1Y5di03cFVOZHAxUjRmcE9vMERlLVpNaUx5d0JFaXVYTzdIMXc4X2lmYl9xaUtrVWtpaU5VS1dBSExqWEMtakd2LW5mOU8zal9RbFQwbXVSTWotRjhvRVFtekxSVy1OUUxYSUtzbFlmdzM2Wm5FcmxVSDMxM3lhbGQ3RVhmZ2NXbDFQdTFEMEE?oc=5",
-            "snippet": "",
-            "india_angle": false,
-            "score": 21.6,
-            "fact_check": null
-          },
-          {
-            "title": "Indian Naval Ship Sahyadri Arrives at Vladivostok, Russia, for Bilateral Exercise Indra-2026",
-            "outlet": "PIB",
-            "label": "Official",
-            "reported_by": [
-              "PIB"
-            ],
-            "published": "2026-12-14T23:02+05:30",
-            "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxPb1dBNGZ4UDhEVHNJLUFrWG42OW9zeEhVajdRVUo5aTZHbnZId19FS3BRZHJEamtwcER3OEM2UmZrZlU0SzN1cjU1V2dzWmdmNkN5T0FSM2hZVTQxT0hFbFVGMy1KQUxSRnZSS040U0lhdzQ0eG9DYmZ5aldCVVRKOW1ERDRVZ0tTaVVtemhZQVVna1dsWWZsTVcwN3JneXpEZ3FzWURMRVVwdGtldmFlMkFtM1p2QXVFTlBpNndTbXdkTjFUc1g4eVkybHV6VU9PZF91eDN1djF2NGh5UXZEOUFqaTY5U0dmVEZvZXFjcHhoZ2dxbjByN3JKdWZHWHBnaUYyREFCWVhxSVZlNmQ3c1lrOW5wbUNzeThwUUI5eENEb3ZqM0tnbXhkSjQzRFlwWG94SGNpeERkdGhxbEZ4a1FlNl80YXhrZGdaUWF0NkhVSmJwbnhhOXpJdElPYVozTlZDM0NYZGpRSm1wdDlHU2lBOFpXQXZHb2ozVA?oc=5",
-            "snippet": "",
-            "india_angle": false,
-            "score": 18.2,
             "fact_check": null
           }
         ]
@@ -244,8 +313,7 @@
             "reported_by": [
               "Moneycontrol.com",
               "News18",
-              "Oneindia",
-              "Inshorts"
+              "Oneindia"
             ],
             "published": "2026-12-15T18:11+05:30",
             "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUUVzdnZyb2JHcjM0X0J0REgwdUE2VEk5cDBvYlM1NmVtdEhZQ2RnaG9aZHB4VV8yX0dEeW12RDBpcjJQeUJzaWRtQnctRTBFb1BOQWtaRWhxWVVFazVfbi1JR1RFSGxBdGRIVVE2Q1h4SnpWaUhDUVktYVdTR0lmbU5vWUN5aHlMcURZTFFSSGVNeTVMQmdzejZBbExoRklSZnAyWDg2ZDhNVGlXQ19iakdIbWd2SlpDc292T0NkcUtqVk96Z3FTUDZ3NlQ4YnhMMzBFR1UzZl90dEFkY1RtZ1lyZ3JhSmPSAecBQVVfeXFMT1FFc3Z2cm9iR3IzNF9CdERIMHVBNlRJOXAwb2JTNTZlbXRIWUNkZ2hvWmRweFVfMl9HRHltdkQwaXIyUHlCc2lkbUJ3LUUwRW9QTkFrWkVocVlVRWs1X24tSUdURUhsQXRkSFVRNkNYeEp6VmlIQ1FZLWFXU0dJZm1Ob1lDeWh5THFEWUxRUkhlTXk1TEJnc3o2QWxMaEZJUmZwMlg4NmQ4TVRpV0NfYmpHSG1ndkpaQ3Nvdk9DZHFLalZPemdxU1A2dzZUOGJ4TDMwRUdVM2ZfdHRBZGNUbWdZcmdyYUpj?oc=5",
@@ -260,7 +328,8 @@
             "label": "Reported",
             "reported_by": [
               "The Tribune",
-              "Howl.Link"
+              "Howl.Link",
+              "Defence.in"
             ],
             "published": "2026-12-15T09:01+05:30",
             "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeUREMmxxWjJXWnZQWnhjQ1NLTEpQbFZpTnc3MkRPQXBfUFFGdnBiWm5Ka1g4OXlidEk1R1Y1SkJzMmtfb2V5QXNLTEJPdUgwN3RhY0h2ZHhIb0xlZHFDUEhhM0s3dFgzd0k0bE51TEJraVRxcEJGYlJBa2lGUjZBc09Nd2RvVWdnMFo2T3RaV3FlYmwwNHptZm04LUltYTFlTGtQc1ZLX3B6c05R0gGwAUFVX3lxTE1ZTGMwaDF5QkdremJtTkxQcVFOaldCelhCdml5dUtRd0FtdXQtVWVmVzZ1LTN3NC1qMzF5MWUyZFNvTVBSZUpYRE9BZHRLTzBsLXFSM1RjQzlRVFd0Y2g3ajUxMTBVS1BnTUdKN0VRVk8zS1pGdlU3Z0dzVUpYdVZUbzl5R1BfLXJJZ2ZLa2lOdXY0Zm03cy1ZOTNBUjRnVklvTmlhZGhTOGZ4dXQ4LWJo?oc=5",
@@ -331,6 +400,20 @@
             "fact_check": null
           },
           {
+            "title": "Security forces kill 11 terrorists in North Waziristan, 'dislodge prevailing threat': ISPR",
+            "outlet": "Dawn",
+            "label": "Reported",
+            "reported_by": [
+              "Dawn"
+            ],
+            "published": "2026-12-16T15:41+05:30",
+            "url": "https://www.dawn.com/news/2051634/security-forces-kill-11-terrorists-in-north-waziristan-dislodge-prevailing-threat-ispr",
+            "snippet": "Security forces killed 11 terrorists in an intelligence-based operation (IBO) in Khyber Pakhtunkhwa’s North Waziristan district, the military’s media wing said on Wednesday.…",
+            "india_angle": false,
+            "score": 33.0,
+            "fact_check": null
+          },
+          {
             "title": "After cross-border tunnel detection, security forces conduct anti-Fidayeen drill in Samba",
             "outlet": "The Tribune",
             "label": "Reported",
@@ -342,6 +425,23 @@
             "snippet": "",
             "india_angle": false,
             "score": 31.2,
+            "fact_check": null
+          },
+          {
+            "title": "2 Assam Rifles Soldiers, 3 Kuki Insurgents Named In NIA Chargesheet Over Manipur Chief Minister Advance Convoy Ambush",
+            "outlet": "NDTV",
+            "label": "Confirmed",
+            "reported_by": [
+              "NDTV",
+              "The Times of India",
+              "Outlook India",
+              "Hindu Voice"
+            ],
+            "published": "2026-12-16T13:58+05:30",
+            "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUmVQaUk4SjdFVVgzNVdSQTNnRktOMUVEMFJnU0NWdGQ1VU01NnRYU09lajhFY3M2VXFDa1EzUTFsUm1XUWw0NzVPay1BRFR4ejZsckZfUTFVbGxtcUllZVFxaXdubjNSa1k1eFFuM0NYQTUxZGFETXZzZWg1d285S0g1TS1zb3JMN0g5RkVkSW1fUzMzb0UyV2MyZmJUSlBQMWhJdkJ1WGJBd25IRjJZczV0TWZTcldBWHNtZ2tCS2tpVVhxNXM5OTJZU1o4Ylc5ajl5elFSTlNTN1o0bldLSmhWc0JfQmwyN01BNnp30gH2AUFVX3lxTE1qdjExVXBUNW5hSjRiYldKektqOS16YnRtb3dlWnl5ZmVQVk9uWHhab20ydnM2YTZvdVpxcWQzb3MyNjh0a3pKTnlXVVdvU3NKUjBoa1RHdHJQS3dHbkJidVlRYXZwYnpHRDZKUW8tVVV2cERjamVDbUVPajcyT3JYTWVSVUVJMlIxQ2Q5R0o5MjVPOTB1YzNQYmRtZEc2N1UwdGc5WHg0bnNOMWNkQk1BOU9Sd2hjNGVOOWtTc20wN0dUUEtYdGNpLWFZZWhGX1puS0xnaG9CYmtGRm1VY1daMlhZQzRiNXlSYTZIVkNSbzVRMnRWQQ?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 28.6,
             "fact_check": null
           },
           {
@@ -357,63 +457,61 @@
             "india_angle": false,
             "score": 26.4,
             "fact_check": null
-          },
-          {
-            "title": "Encounter with elephants killed 89 people in Assam in 2026",
-            "outlet": "The Hindu",
-            "label": "Reported",
-            "reported_by": [
-              "The Hindu"
-            ],
-            "published": "2026-12-15T23:44+05:30",
-            "url": "https://www.thehindu.com/news/national/assam/encounter-with-elephants-killed-89-people-in-assam-in-2026/article71819502.ece",
-            "snippet": "Forest Minister Jayanta Mallabaruah says 1,809 houses were damaged in human-elephant conflicts",
-            "india_angle": false,
-            "score": 26.0,
-            "fact_check": null
-          },
-          {
-            "title": "Months before Manipur polls, NIA files first chargesheets in CM’s convoy attack, IRB camp arms loot cases",
-            "outlet": "The Tribune",
-            "label": "Confirmed",
-            "reported_by": [
-              "The Tribune",
-              "ThePrint",
-              "The Economic Times",
-              "The New Indian Express",
-              "India Today NE",
-              "ETV Bharat",
-              "Ukhrul Times",
-              "Asianet Newsable",
-              "Northeast News"
-            ],
-            "published": "2026-12-15T20:25+05:30",
-            "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWkxHVTR3dU84M1FLUExBRmdGM3hRV05ldm9ELXRFUFRLSHRGREpaUEY3ejZHQ1BYUTVkelJrSzdFUlFtOE1zYTA4dWZmay1jNFdYaS14Z1RYTWlrSkFDaFBNNmI3anlGUzVjM0MtRU1kSV9jMUhDUmZHX3RTSlg5dnlVd0dWWHZJdXl5dm5XeDd3bHdDWDJRTndwRkNHQUloTlRGWmZLa1otc2pxMFJLT0xQSzQ1NjdYYUQwX1B4dGE0Q3laa2hiLVBQMU85aGtUSkRVdVh1Z0xSVzTSAd8BQVVfeXFMT1Z5MGQ1ZzFGaUlfZFoxQ0c2TmFJb21kZ21TWFVZekg0V191QlBKSDhmdnRzMC1DRXlqSE9qeUlCbEowS1JuZ0p4dTFoN1ROQzlFc0NOc0NkX0dKTk1NSFRYUHhMbkdDcTk1UElra3kzcTBjUUxBaDJHR2tHSmI0RTI0eEpPWmJuZUY5Q29ONTJYNURjamdSdC1zcjVzYTIzTDY0SDljVGlsZVA4aE91MVJ0bUo0YUlVOXZLbTFLQzRWbDc0R2JrRkJoalkzZXcyQ0tWbnhYTVMyWlU1ZDNzcw?oc=5",
-            "snippet": "",
-            "india_angle": false,
-            "score": 24.0,
-            "fact_check": null
           }
         ]
       },
       {
         "title": "Fact checks",
-        "stories": []
+        "stories": [
+          {
+            "title": "Video of Pakistan army chief arguing with driver in Russia is AI-manipulated",
+            "outlet": "AFP Fact Check",
+            "label": "Fact check",
+            "reported_by": [
+              "AFP Fact Check"
+            ],
+            "published": "2026-12-15T23:55+05:30",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tVHl4OXpraWt5R1pNcXNsTHVYVEFLVElYalQtSjFzMkdyb084Y0pFV2FGLUFURmw3WU1KQnRXSVkwWTFUTnVQbjlBT3FUUGZnQURiNEpOcEs?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 18,
+            "fact_check": null
+          },
+          {
+            "title": "Manipulated footage falsely linked to deadly Pakistan-Afghanistan strikes",
+            "outlet": "AFP Fact Check",
+            "label": "Fact check",
+            "reported_by": [
+              "AFP Fact Check"
+            ],
+            "published": "2026-12-16T14:43+05:30",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40eHVkZi1hUzUtYndqcGdiS0twbTJ5b2FPOEtQV2FpZWplN2FIRWZILXhBMm45NXNwLU9lZW9OTXNiUkNwbzI2Ymg0U1hnUFpYN0JnZGlMSWY?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 18,
+            "fact_check": null
+          }
+        ]
       }
     ]
   },
   "world": {
     "top": [
       {
-        "title": "Russian ballistic missiles slam Kyiv in massive attack as prisoner exchange underway",
+        "title": "Russian ballistic missile attack kills 7, injures another 20, including 4 children in Kyiv as prisoner exchange underway",
         "outlet": "Kyiv Independent",
-        "label": "Reported",
+        "label": "Confirmed",
         "reported_by": [
-          "Kyiv Independent"
+          "Kyiv Independent",
+          "Reuters",
+          "BBC",
+          "AP",
+          "France 24",
+          "StratNews Global"
         ],
         "published": "2026-12-16T01:02+05:30",
         "url": "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/",
-        "snippet": "Russian ballistic missiles slammed Kyiv late on Dec. 15 as a prisoner exchange between Ukraine and Russia was underway at the border with Belarus.",
+        "snippet": "President Volodymyr Zelensky condemned Russia's attack as U.S. envoys Steve Witkoff and Jared Kushner head to Ukraine's border with Belarus for Kyiv and Moscow's prisoner exchange.",
         "india_angle": false,
         "score": 41.0,
         "fact_check": null
@@ -433,12 +531,25 @@
         "fact_check": null
       },
       {
+        "title": "Russian attacks kill 15, injure 58 across Ukraine over past day as entire family killed in Kirovohrad Oblast strike",
+        "outlet": "Kyiv Independent",
+        "label": "Reported",
+        "reported_by": [
+          "Kyiv Independent"
+        ],
+        "published": "2026-12-16T16:59+05:30",
+        "url": "https://kyivindependent.com/russian-attacks-kill-15-injure-58-across-ukraine-over-past-day-as-entire-family-killed-in-kirovohrad-oblast-strike/",
+        "snippet": "Russian forces launched 140 drones, including 75 jet-powered ones, at Ukraine overnight on Dec. 16, the Air Force said. Russian forces also fired Iskander-M/S-400 ballistic…",
+        "india_angle": false,
+        "score": 40.0,
+        "fact_check": null
+      },
+      {
         "title": "Iran issues orders aimed at breaking the US naval blockade, top security official says",
         "outlet": "The Economic Times",
         "label": "Reported",
         "reported_by": [
-          "The Economic Times",
-          "Al-Monitor"
+          "The Economic Times"
         ],
         "published": "2026-12-15T08:54+05:30",
         "url": "https://economictimes.indiatimes.com/news/defence/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says/articleshow/136745400.cms",
@@ -459,20 +570,6 @@
         "snippet": "China may increasingly value its counterspace arsenal as a deterrent and develop an approach resembling its nuclear policy of no first use.",
         "india_angle": false,
         "score": 38.5,
-        "fact_check": null
-      },
-      {
-        "title": "Trump says Turkey made a deal to get rid of Russian S-400 missile defenses",
-        "outlet": "Reuters",
-        "label": "Reported",
-        "reported_by": [
-          "Reuters"
-        ],
-        "published": "2026-12-15T10:04+05:30",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQk90b1hkNFowQkdCTHZrMmx0aEc0SWNMNGFoekhnYk1ZSTBWMjlDWlNEMDZXYngxREhIZTl4QURtRnEtYVBWTDQ0aE1RMzF5TkxiMkVLWUxNZHJ1a3RKdDNqcFVSVmsyZGFSSS1GUWxpbGhiUmR4X2dRMnZZYmk0UlcwNTk2RU90SjRhbVkwTWxMWS1uR2plbkh1MWUxd1hOaU1Db01ELWFpUmQ0b3l0MDctcHM?oc=5",
-        "snippet": "",
-        "india_angle": false,
-        "score": 36.4,
         "fact_check": null
       }
     ],
@@ -495,46 +592,45 @@
             "fact_check": null
           },
           {
-            "title": "North Korea to revise nuclear posture over threats from South Korea and Japan",
-            "outlet": "France 24",
-            "label": "Reported",
-            "reported_by": [
-              "France 24",
-              "Reuters"
-            ],
-            "published": "2026-12-15T06:00+05:30",
-            "url": "https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan",
-            "snippet": "North Korea said on Tuesday it would overhaul its nuclear defence strategy in response to growing military cooperation between the US, South Korea and Japan, announcing plans to…",
-            "india_angle": false,
-            "score": 33.0,
-            "fact_check": null
-          },
-          {
-            "title": "Joint Statement : Fourth India-Japan 2+2 Foreign and Defence Ministerial Meeting",
-            "outlet": "PIB",
-            "label": "Official",
-            "reported_by": [
-              "PIB"
-            ],
-            "published": "2026-12-14T21:44+05:30",
-            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBSaW9kZGdDUWRKY0pMd2JESXdmSDhGU0NCQ1p5c1FqSFljWk1VYXRCcUZKT3gzd1FSZ2tjZHZDRzlVS0JKczZGTGxsVzRObjg5Ukc3WDB5c0djUWJZNXBsZ1l2OXI1aWlIWVFUWERJWXdFcndteEJoMTJZQ2w1QQ?oc=5",
-            "snippet": "",
-            "india_angle": true,
-            "score": 29.1,
-            "fact_check": null
-          },
-          {
-            "title": "N. Korea cites S. Korea-U.S. nuclear deterrence talks as 'impetus' for nuclear buildup",
+            "title": "Gov't holds ceremony to enshrine 213 sets of remains of soldiers killed in Korean War",
             "outlet": "Yonhap",
             "label": "Reported",
             "reported_by": [
               "Yonhap"
             ],
-            "published": "2026-12-15T08:31+05:30",
-            "url": "https://en.yna.co.kr/view/AEN20261215000752315",
-            "snippet": "SEOUL, Dec. 15 (Yonhap) -- North Korea said Tuesday a recent nuclear deterrence ...",
+            "published": "2026-12-16T07:56+05:30",
+            "url": "https://en.yna.co.kr/view/AEN20261216005400315",
+            "snippet": "SEOUL, Dec. 16 (Yonhap) -- The government held a ceremony Wednesday to enshrine ...",
             "india_angle": false,
-            "score": 29.0,
+            "score": 32.0,
+            "fact_check": null
+          },
+          {
+            "title": "North Korea to revise nuclear buildup plans, names Japan as target",
+            "outlet": "Reuters",
+            "label": "Reported",
+            "reported_by": [
+              "Reuters"
+            ],
+            "published": "2026-12-15T03:46+05:30",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd2U4aGhUSVlhMGt0YV9uVmhCRGp0TTRqaEhsZThqUEJYUXloSnhMZGREU0ZOTlkybmVkOG1WV2VTVnBfWkI4VUt5d0d3bFJkd1dwWVF2NTJlejNROUM0YnI3QTdNWTBUQzZzcndjcllVOUtpOWNiNnF0NDVfQWFtbjRuUDAwU3BpbFdMTS0wRkN0cFZqRTV1T1VFcC1ScnBJV01RYnlBWHZYNTVhTi1RaFZoNEJtUExKbTk5WjZNUQ?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 31.2,
+            "fact_check": null
+          },
+          {
+            "title": "South Korea Approves Additional Haeryong Land Attack Missiles for FFX Frigates",
+            "outlet": "Naval News",
+            "label": "Reported",
+            "reported_by": [
+              "Naval News"
+            ],
+            "published": "2026-12-16T03:26+05:30",
+            "url": "https://www.navalnews.com/naval-news/2026/12/south-korea-approves-additional-haeryong-land-attack-missiles-for-ffx-frigates/",
+            "snippet": "South Korea's DAPA approved additional mass production of Haeryong tactical land-attack missiles for ROK Navy FFX Batch-I through Batch-IV frigates.",
+            "india_angle": false,
+            "score": 29.7,
             "fact_check": null
           }
         ]
@@ -543,61 +639,61 @@
         "title": "Russia–Ukraine & Europe",
         "stories": [
           {
-            "title": "Residents of city in Russian-controlled Ukraine describe life under drone attack",
+            "title": "Trump claims Putin wants peace deal to end Russia's war, Zelensky does not as G20 summit concludes",
+            "outlet": "Kyiv Independent",
+            "label": "Confirmed",
+            "reported_by": [
+              "Kyiv Independent",
+              "AP",
+              "BBC"
+            ],
+            "published": "2026-12-16T05:56+05:30",
+            "url": "https://kyivindependent.com/trump-claims-putin-wants-a-peace-deal-zelensky-doesnt-as-g20-summit-concludes/",
+            "snippet": "\"I believe that Putin wants to make a deal. I don't believe that Zelensky wants to make a deal,\" U.S. President Donald Trump said.",
+            "india_angle": false,
+            "score": 38.0,
+            "fact_check": null
+          },
+          {
+            "title": "Estonian defense plan delays ballistic missile push, outlines CV90 future",
+            "outlet": "Breaking Defense",
+            "label": "Reported",
+            "reported_by": [
+              "Breaking Defense"
+            ],
+            "published": "2026-12-16T03:00+05:30",
+            "url": "https://breakingdefense.com/2026/12/estonian-defense-plan-delays-ballistic-missile-push-outlines-cv90-future/",
+            "snippet": "Estonia Defense Minister Martin Herem warned today that “Russia’s objectives have not changed, and the threat they pose to Estonia’s security is existential.”",
+            "india_angle": false,
+            "score": 37.4,
+            "fact_check": null
+          },
+          {
+            "title": "Russian missile attack kills seven in Kyiv, Zelenskiy says Moscow hurting peace efforts",
             "outlet": "Reuters",
             "label": "Reported",
             "reported_by": [
               "Reuters"
             ],
-            "published": "2026-12-14T22:45+05:30",
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZVh1ci0yRHozVlBhYmU2N0NMdnFQZTdERzdfQi15ZEVMVDQ0U1NlazRSQUZYUk9oZXphSkxlNjVFOEtYR0JPRXJPemItdWlfSFJhbUs3a0RZaUN0ZkpxNXFKQVJTQjJnZTBJSXNKWndLUjlkOTZUZWtnZWJhOU96RXAzV1lHWHdfZjBUTjRjTnNGcEd3Q2o4bkJuak5oTlhBRVdvNFBmQlVmVm80VGVsNGlUelZjc1E?oc=5",
+            "published": "2026-12-16T12:23+05:30",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNFpPd1o3TjJKSVlhZm9Ycl92VHdfYXZYcGlwcW5hcDg0T3VUbVE4NHZ6VXRRNjRsUmd0WTN3ODVkNzhmVjdzMV9FbFl0dWdFNEN4NlRnRWVNWjA5SC1uRG5mb29ZYkVZUkY0TkllQ0x5YlRJbVVaMTg4Q3VmMlhPRXFlel96WXEyWHZ1T3JLcUJ0amFCc04ydHF1MU9maGxVZWhrNVBtSl9EUQ?oc=5",
             "snippet": "",
             "india_angle": false,
-            "score": 33.8,
+            "score": 36.4,
             "fact_check": null
           },
           {
-            "title": "A new air-defense plan for Ukraine takes shape in Paris as Kyiv looks beyond Patriot interceptors",
-            "outlet": "AP",
+            "title": "Trump says Turkey made a deal to get rid of Russian S-400 missile defenses",
+            "outlet": "Reuters",
             "label": "Reported",
             "reported_by": [
-              "AP"
-            ],
-            "published": "2026-12-15T20:09+05:30",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZHBTaXh4V3NoNHFjUDZfeVprZmphRXc3Y21hM25jX3VybGVhR1F0THU5V2QwakVVNGF5UzRvNDdlMHp3TjlYeW00UFNJY0tJUWRmY2R6dm9BUkIzZDROM3Bad0F0YUNIU04wMmk5ajhBakhYd1RQUHo1QVR2MzBRWWl6SllfNzM2eGw4NWRKc0dLOHZzNEprb0dBWXRWc0VucmhGVmZWNWxuNEk?oc=5",
-            "snippet": "",
-            "india_angle": false,
-            "score": 33.6,
-            "fact_check": null
-          },
-          {
-            "title": "European leaders confront Putin over Ukraine war at G20 summit",
-            "outlet": "France 24",
-            "label": "Reported",
-            "reported_by": [
-              "France 24",
-              "AP"
-            ],
-            "published": "2026-12-15T06:25+05:30",
-            "url": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit",
-            "snippet": "European leaders confronted Russian President Vladimir Putin on Monday at the G20 summit in Miami, urging him to end the war in Ukraine after he defended Moscow’s invasion during…",
-            "india_angle": false,
-            "score": 33.0,
-            "fact_check": null
-          },
-          {
-            "title": "India, EU to sign ‘mother of all deals’ free trade agreement tomorrow",
-            "outlet": "The Indian Express",
-            "label": "Reported",
-            "reported_by": [
-              "The Indian Express",
               "Reuters"
             ],
-            "published": "2026-12-15T11:22+05:30",
-            "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdHFXUGRuZG1abkJDb0dmRmZiV3l4bUpmZHk5ODVDWERnSm1lOGpxRl8ySjlLWm5YUm56QlkwaXlNdEpoVzRlX25Zc3dwU3FUZC1kbDQ4UmhHc253d1R2ZWYxbUQ4cmQ0UWNBVjlVTUVKb3J6OUEwMHFWMXNuRU5LX0pjVkN4TzJxeTM4ZWJkRXY2Ni1vdktId0VJQ1pjdVdnRFJ4dXpNbm95Y25OcDkxVmVhZTRYS0pUZThRZTdQbi1SOUhWTVcwTkFGWHFQNmwyRTlENGpsZzV1d9IB4AFBVV95cUxNLVhJQmJvd1lwaUE0V3ZBQ0NOWTEyZURTbE9ra3pUbUhzTjU0Ni1qci1qRnRFTWJJNzlJMGFIV1JpTnF0bE5qZ3lqelpKM2tpQjVxS3F3ZDNSb1dSMC12bDhZdGVZUnlsZjRyMWNsTW9zWUVCem9IN0VIeklhS1AtVnUzYUo5emRZS0hvcmNMRmVZZXBpLUpSRm81RW5CYXp3bXRMcnRGU3pSYnJJNDJzX01SRlNSRlRqQ0o2OFlNVG5JMW5tS09KLXA3UEd4RWZvRFJVNjJ2NU1RTWNVamNxTA?oc=5",
+            "published": "2026-12-15T02:36+05:30",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQk90b1hkNFowQkdCTHZrMmx0aEc0SWNMNGFoekhnYk1ZSTBWMjlDWlNEMDZXYngxREhIZTl4QURtRnEtYVBWTDQ0aE1RMzF5TkxiMkVLWUxNZHJ1a3RKdDNqcFVSVmsyZGFSSS1GUWxpbGhiUmR4X2dRMnZZYmk0UlcwNTk2RU90SjRhbVkwTWxMWS1uR2plbkh1MWUxd1hOaU1Db01ELWFpUmQ0b3l0MDctcHM?oc=5",
             "snippet": "",
-            "india_angle": true,
-            "score": 32.8,
+            "india_angle": false,
+            "score": 36.4,
             "fact_check": null
           }
         ]
@@ -620,6 +716,20 @@
             "fact_check": null
           },
           {
+            "title": "Medium Uncrewed Surface Vessels Could Replace Crewed Ships For Iran Blockade, Acting Navy Secretary Claims",
+            "outlet": "The War Zone",
+            "label": "Unverified",
+            "reported_by": [
+              "The War Zone"
+            ],
+            "published": "2026-12-16T04:23+05:30",
+            "url": "https://www.twz.com/sea/medium-uncrewed-surface-vessels-could-replace-crewed-ships-for-iran-blockade-acting-navy-secretary-claims",
+            "snippet": "Fielding significant numbers of fully operational MUSVs in the near-term seems unrealistic, pointing to a blockade that could last many more months, if not years.",
+            "india_angle": false,
+            "score": 33.0,
+            "fact_check": null
+          },
+          {
             "title": "Iran says it's behind a drone attack on air base in Kuwait used by US forces, and other Mideast news",
             "outlet": "AP",
             "label": "Claim",
@@ -634,28 +744,14 @@
             "fact_check": null
           },
           {
-            "title": "Trump says Eisenkot ‘equal with Netanyahu’ on Iran’s nuclear threat",
-            "outlet": "Al-Monitor",
-            "label": "Reported",
-            "reported_by": [
-              "Al-Monitor"
-            ],
-            "published": "2026-12-15T22:00+05:30",
-            "url": "https://www.al-monitor.com/originals/2026/12/trump-says-eisenkot-equal-netanyahu-irans-nuclear-threat",
-            "snippet": "Trump said Iran will be on the agenda when he holds his first meeting with Israel's new prime minister at Mar-a-Lago.",
-            "india_angle": false,
-            "score": 28.6,
-            "fact_check": null
-          },
-          {
-            "title": "Israeli military says it struck Hezbollah infrastructure in eastern Lebanon",
+            "title": "Japan's November oil import price in yen hits record as Iran war drags on",
             "outlet": "Reuters",
-            "label": "Claim",
+            "label": "Reported",
             "reported_by": [
               "Reuters"
             ],
-            "published": "2026-12-15T04:47+05:30",
-            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcFkxNjAzdEV4NW1JZVNBdHNrTGVUcWxzMEpYVkJnSGFCb1ZxdWRNaUpCTHp3YTQwWTBYU3pYd3NZVW1ydnFnZ0xJQ1VubHFYTUEwV1hDSm9SeGQ1Z2Nzay1PZWJjT1JuTzJQTFRnSWJZM2Z6dy1JaDBiZk5ESm9QOUpWelgxMnFBSlJDblo2SHo4Sm5RWGROcFMyZ1RVQ3Z4U2UtLXp5S0VuYndTOW1fVVlKcU5mNFctMWViQ1Y4WV8ybWhk?oc=5",
+            "published": "2026-12-16T10:00+05:30",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMDMtczZTVlgxSmVUWXdHejJjdEFuNnBaNDZjeXM4OUc0NmtHX1lhWDRaOUVSNXNQNFRLNkY0Y25tS2lrQlB2VTlUZklvTTdTMDZmS05NNGpXTng3SFlKODhkcExBRzdORGdDWlpXTDgwc3pyRmF1ZXFONXlrbHU5SWJlYXk2TG04MXR0eVlzc1lmbW5QZk56a0EyY2ZoNHotNlN2SVBKNVI4MWVaQXBJWU55ODlndw?oc=5",
             "snippet": "",
             "india_angle": false,
             "score": 26.0,
@@ -666,6 +762,34 @@
       {
         "title": "US & great powers",
         "stories": [
+          {
+            "title": "Ensuring energy security for a country as vast as India is important for all humanity: PM Modi at G20 leaders’ summit",
+            "outlet": "The Indian Express",
+            "label": "Reported",
+            "reported_by": [
+              "The Indian Express"
+            ],
+            "published": "2026-12-16T06:13+05:30",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTUZ0SlB5d29sck9IZUpidjhtb3R1QWpsa1lPdUN2dGdLb1J0azVUNm44c2EyR1RCWk44dGs1OGtHajFLN2dhcXRQaDR4OUR4dXlHN1FJMXVSUWJHVk9ubmJjU1IxWVpLWUxJcWtWZXFaMk4zSFhZOXBPNE1pVV92LVA2Qk9JcEEtUkI0VDBRbFAybUVrVk11VHUyNjN5SFBucld2WEVkYXgwUdIBsAFBVV95cUxPZVh0NWp2N29nS2dNU1htaFRsR3JVYUNnTVNrU05QaG0wZFdES1paUmpSVDIyZllHSGloc3RpRFBNMnBXMDJ4SEppTHhzUXFNZlFQbk9vWWFMTlF2ZjFBazljYTRTdEE1T09ySnk4Z3ZWU3dlOWJOSnNGMS1rLXNaR2w3d0tNZzNDb2ZzSUhVVmJ4Z3Z3VHBvT1ZPSzNsZWx5TUJpQW0tN0lsRWpjblRaQw?oc=5",
+            "snippet": "",
+            "india_angle": true,
+            "score": 36.4,
+            "fact_check": null
+          },
+          {
+            "title": "Mexico and the US fail to strike a trade deal as G20 summit kicks off, Mexican president says",
+            "outlet": "AP",
+            "label": "Reported",
+            "reported_by": [
+              "AP"
+            ],
+            "published": "2026-12-15T00:00+05:30",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVlh5XzNsRlJYTGktWDJLOEFDemlSZnNQZFhpaFBVMDl1bnZxbGUwbTVrMG0xZFlvMWZWSkF4akpTbnJWQzlxMFJKTVIxWXphclE1UWt6ZnVEVXVXOHBER1A1VmlQY0l2dTB6WDI5YXdhZWxOWEdLMjZPU3QxSFQyYlhPVEFQbldfR3U0dEZR?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 28.8,
+            "fact_check": null
+          },
           {
             "title": "At Miami G20, Modi and Burnham agree to push India-UK trade deal forward",
             "outlet": "The Indian Express",
@@ -683,11 +807,9 @@
           {
             "title": "India, US reach ‘substantial conclusion’ in talks for interim trade deal",
             "outlet": "The Indian Express",
-            "label": "Confirmed",
+            "label": "Reported",
             "reported_by": [
               "The Indian Express",
-              "The Hindu",
-              "The Tribune",
               "StratNews Global"
             ],
             "published": "2026-12-15T03:17+05:30",
@@ -695,34 +817,6 @@
             "snippet": "",
             "india_angle": true,
             "score": 25.5,
-            "fact_check": null
-          },
-          {
-            "title": "Carney rules out a bad trade deal with Trump and warns of an AI crisis at G20 summit",
-            "outlet": "AP",
-            "label": "Reported",
-            "reported_by": [
-              "AP"
-            ],
-            "published": "2026-12-16T00:02+05:30",
-            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMnkteDUzaFBMN3F4MTV1cnMyM19NTDJ0OFJVU09uZ0x5N0tFaUZnQ2RNTGZ4RFpGMFV0eHRHaUdPamJTcGRZMDJEMVhJck5JVzd4eDRKRTBWNVVzVDFSaE9lanBVYl9PV0k5eXd4cnJvNXQycm5NZjdRMDBSZWpWbnNQWndSdnJKZ3ppZnRBQzk?oc=5",
-            "snippet": "",
-            "india_angle": false,
-            "score": 21.6,
-            "fact_check": null
-          },
-          {
-            "title": "US seeks to deport Iraqi man accused of leading attacks on US forces during war there",
-            "outlet": "AP",
-            "label": "Reported",
-            "reported_by": [
-              "AP"
-            ],
-            "published": "2026-12-15T04:11+05:30",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd2gteGlnNm1DV3RPVGFGN3NZYVFKWG5ybzhJWHJwU29JbVZ0Q1AtM3d5c25vY0ZWU0NJUjdFQkVwcmpYZ2tTZTRoWEpIb215VmNPSEdsMGhTb3J3R3RpZHNCelRQcV9qMUJMVU5QMGpHWGRLc1dPMjlKVzZoT0puanBFeEJNdzNlOE9EMndoYkZPRl9JMUtIT2QwTV9vbTlJ?oc=5",
-            "snippet": "",
-            "india_angle": false,
-            "score": 21.6,
             "fact_check": null
           }
         ]
@@ -745,6 +839,22 @@
             "fact_check": null
           },
           {
+            "title": "Three Salvadoran soldiers killed in Haiti gang raid",
+            "outlet": "Reuters",
+            "label": "Reported",
+            "reported_by": [
+              "Reuters",
+              "France 24",
+              "Social News XYZ"
+            ],
+            "published": "2026-12-16T04:21+05:30",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSTNiRFRqUDBtR2VmRFI0REhmSVJfX2FBRTVtbGFSLUpULWcxVGc1N0xYSDREYTlmajFkNURxYXpFS0otSUl6TzA5RXY5VUZ5TUI2MFMydzEydDBQcEozMXVDc0MydXRFa3A0QjIwMVotQzRKWmZWdzhWRGRuMldRYW1KRmJQWWtRMWpsSnpsbVRKVXF6YjQ4b0Qyb1lwSzc3?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 31.2,
+            "fact_check": null
+          },
+          {
             "title": "Sudan: At Least 160 RSF Fighters Killed In Drone Strikes On Darfur Training Camp, Officials Say",
             "outlet": "Outlook India",
             "label": "Confirmed",
@@ -752,9 +862,11 @@
               "Outlook India",
               "AP",
               "Times Now",
+              "NewsCord",
               "Bhaskar English",
               "Modern Ghana",
               "The Avenue Mail",
+              "Antigua News",
               "Uzalendo News",
               "Oneindia"
             ],
@@ -766,32 +878,17 @@
             "fact_check": null
           },
           {
-            "title": "UK sanctions South Sudan individuals suspected of driving atrocities and instability",
+            "title": "Romania scrambles fighter jets after two aerial targets breach national airspace",
             "outlet": "Reuters",
             "label": "Reported",
             "reported_by": [
               "Reuters"
             ],
-            "published": "2026-12-15T15:54+05:30",
-            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOck5mZjcwZ19xMHRZbk00Y0RkNlBWNzhWZm5PQktMTjktdjBsMTBOU2FjZkxRRG1hSlE2amh2X2VYWXZTeWpjejd2TmJKZDFIOWRTMWR6Y1BpQm5qVWR1aFFFLXF5YjRtRmJQQ2w0eTZoMkpjT1k5aldrUnR6Tl82a2pQeVQ0OWo2RkhDWnBnMHRYaV9ZRlo1am1hdzl0d2p1ZzE5TW9USWw4UmhZMG5ocTdPYUtWOHpPY08xZjFHWQ?oc=5",
+            "published": "2026-12-16T04:29+05:30",
+            "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOV1RqSFdaeFFoREdoMDVSd2xaMlZyY3R6cm0tUU1UenVmRlc3dnd0Z0dfQ1RJblpKeHZENDdLSFZCcndadS1fRFJvRXJVeTVDOGlITDR1MjBJWEhsVzdJMnVGMHV5bTNpRWE2V0t2S0QxR1liSUFuSExMeV9ydGRYdHBpaDNnc0QwVmZpRmEtRGc5cDNWZXNSMjBLdWFLMEpwR0pnWlJQQjhlNEVETURITnk2aU9kejBSQk5BMTV0c2tqRlVRS29DUWxFWlBRZVZ6RW5SbGIzU0ZNRms?oc=5",
             "snippet": "",
             "india_angle": false,
             "score": 20.8,
-            "fact_check": null
-          },
-          {
-            "title": "UN decries Haiti raids that killed nearly 300 people",
-            "outlet": "BBC",
-            "label": "Reported",
-            "reported_by": [
-              "BBC",
-              "Al Jazeera"
-            ],
-            "published": "2026-12-15T23:02+05:30",
-            "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
-            "snippet": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
-            "india_angle": false,
-            "score": 19.2,
             "fact_check": null
           }
         ]
@@ -800,46 +897,46 @@
   },
   "quiet": [],
   "feeds": {
-    "PIB": "2026-12-15T23:09+05:30",
-    "The Hindu": "2026-12-16T01:06+05:30",
-    "The Indian Express": "2026-12-15T23:04+05:30",
-    "The Economic Times": "2026-12-15T19:15+05:30",
+    "PIB": "2026-12-16T17:02+05:30",
+    "The Hindu": "2026-12-16T17:11+05:30",
+    "The Indian Express": "2026-12-16T16:48+05:30",
+    "The Economic Times": "2026-12-16T16:00+05:30",
     "ThePrint": "2026-12-14T10:36+05:30",
-    "The Tribune": "2026-12-16T01:07+05:30",
-    "Bharat Shakti": "2026-12-15T14:41+05:30",
-    "StratNews Global": "2026-12-15T22:00+05:30",
+    "The Tribune": "2026-12-16T16:26+05:30",
+    "Bharat Shakti": "2026-12-16T16:39+05:30",
+    "StratNews Global": "2026-12-16T17:12+05:30",
     "Defence Capital": "2026-12-13T18:41+05:30",
     "MP-IDSA": "2026-12-14T21:58+05:30",
-    "ORF": "2026-12-15T21:19+05:30",
-    "Dawn": "2026-12-16T00:34+05:30",
-    "Google News: China and LAC": "2026-12-16T01:03+05:30",
-    "Google News: Pakistan and LoC": "2026-12-15T22:39+05:30",
-    "Google News: Navy and IOR": "2026-12-16T01:01+05:30",
-    "Google News: Procurement and DRDO": "2026-12-16T00:50+05:30",
-    "Google News: Internal security": "2026-12-15T23:22+05:30",
-    "Reuters": "2026-12-16T01:02+05:30",
-    "AP": "2026-12-16T00:50+05:30",
-    "BBC": "2026-12-16T01:02+05:30",
-    "Al Jazeera": "2026-12-16T00:40+05:30",
-    "France 24": "2026-12-15T23:00+05:30",
-    "The Diplomat": "2026-12-15T21:56+05:30",
-    "Defense News": "2026-12-15T23:33+05:30",
-    "Breaking Defense": "2026-12-16T00:14+05:30",
-    "The War Zone": "2026-12-16T00:26+05:30",
-    "USNI News": "2026-12-15T22:50+05:30",
-    "Naval News": "2026-12-15T22:55+05:30",
-    "Janes": "2026-12-15T20:36+05:30",
-    "Institute for the Study of War": "2026-12-15T07:35+05:30",
-    "Kyiv Independent": "2026-12-16T01:02+05:30",
-    "Al-Monitor": "2026-12-16T00:00+05:30",
-    "Yonhap": "2026-12-16T01:00+05:30",
-    "Lowy Institute": "2026-12-15T21:30+05:30",
-    "Google News: Africa and Latin America": "2026-12-16T00:38+05:30",
+    "ORF": "2026-12-16T16:20+05:30",
+    "Dawn": "2026-12-16T16:03+05:30",
+    "Google News: China and LAC": "2026-12-16T17:09+05:30",
+    "Google News: Pakistan and LoC": "2026-12-16T16:26+05:30",
+    "Google News: Navy and IOR": "2026-12-16T16:12+05:30",
+    "Google News: Procurement and DRDO": "2026-12-16T16:00+05:30",
+    "Google News: Internal security": "2026-12-16T16:00+05:30",
+    "Reuters": "2026-12-16T17:01+05:30",
+    "AP": "2026-12-16T16:30+05:30",
+    "BBC": "2026-12-16T15:32+05:30",
+    "Al Jazeera": "2026-12-16T16:25+05:30",
+    "France 24": "2026-12-16T16:21+05:30",
+    "The Diplomat": "2026-12-16T07:51+05:30",
+    "Defense News": "2026-12-16T16:07+05:30",
+    "Breaking Defense": "2026-12-16T03:50+05:30",
+    "The War Zone": "2026-12-16T04:23+05:30",
+    "USNI News": "2026-12-16T02:55+05:30",
+    "Naval News": "2026-12-16T15:08+05:30",
+    "Janes": "2026-12-16T16:55+05:30",
+    "Institute for the Study of War": "2026-12-16T06:10+05:30",
+    "Kyiv Independent": "2026-12-16T16:59+05:30",
+    "Al-Monitor": "2026-12-16T17:00+05:30",
+    "Yonhap": "2026-12-16T16:44+05:30",
+    "Lowy Institute": "2026-12-16T12:11+05:30",
+    "Google News: Africa and Latin America": "2026-12-16T16:37+05:30",
     "BOOM": "2026-12-15T18:22+05:30",
-    "Alt News": "2026-12-15T19:51+05:30",
-    "Factly": "2026-12-15T18:01+05:30",
+    "Alt News": "2026-12-16T10:17+05:30",
+    "Factly": "2026-12-16T16:13+05:30",
     "PIB Fact Check": "2026-12-13T21:43+05:30",
-    "AFP Fact Check": "2026-12-15T23:16+05:30",
+    "AFP Fact Check": "2026-12-16T16:05+05:30",
     "Reuters Fact Check": "2026-12-15T15:50+05:30"
   }
 }
