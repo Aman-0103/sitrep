@@ -1,0 +1,827 @@
+{
+  "name": "Sitrep",
+  "date": "2026-12-18",
+  "generated": "2026-12-18T11:12:07+05:30",
+  "india": {
+    "top": [
+      {
+        "title": "IAF chief calls Peninsula security an ‘integrated air-maritime problem’, seeks close Navy coordination",
+        "outlet": "ThePrint",
+        "label": "Reported",
+        "reported_by": [
+          "ThePrint",
+          "India Sentinels"
+        ],
+        "published": "2026-12-18T09:05+05:30",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNczRITHlVamZBVFpObUNneGJXVkRsMVp2R2VQbFdxMTBfN1hKM25RNi15ZkJrS1E4UjlXTkVTc29CTE9JT0Z1cHBDWW5uTDRzRUZpb3V1WkpvaW0tSF9LLXVtWkNtVmE2U1o4UkRNbTFEOHZobUlrZzY4d25oTGE3dHNBWmhpOUwwNkdWMkhMWFBjVzVLN2kxUlFNOEZoUEZMa1I1WGFuSnc1Tk9oVHF2WDBiTTQxUWFSZFRaMDdLMlFCT19OWHVKVHVYU082VktUZnfSAdcBQVVfeXFMTmNDSVJ0M1kwa0pSZnFYMG1qQkk2QkJJaTRoNDliVTV0bXYwc09PeFFON3ZsalZBS2ttR1FlaFlpUFlaRXMwTVVCNDFoY0ltOXRqRnU1Mk9tMWUtSWJYTG9ONXFoMTVDMjNrclowdzlpTlMyYkpjaENJeVNGaU9MWDhkWWY2UktpdUZxNW9RNlRRNnl2ejdjd0hFRkd4V3lRYVJaY3NFczM3dWtzQUowbzF2bkV0U3Uwd1VVcXF4NldaRVU1Y2pIT2pnX3d1QWZHdjgwMHQ5WEU?oc=5",
+        "snippet": "",
+        "india_angle": false,
+        "score": 36.4,
+        "fact_check": null
+      },
+      {
+        "title": "Pushing for Black Sea ceasefire, PM Narendra Modi holds talks with President Volodymyr Zelenskyy",
+        "outlet": "The Indian Express",
+        "label": "Confirmed",
+        "reported_by": [
+          "The Indian Express",
+          "Reuters",
+          "The Tribune"
+        ],
+        "published": "2026-12-17T16:55+05:30",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUjJOWE8yMy0xNHFxVHhXRWZkc2ZuaXZOU1lBZzJNXzNLYnRSMU9ObHA4T0lWVGlkVWJVb3hyVDVuOHl2Q2NjamtOM1ZfTEtrWGUzMWNVdTM5QjdqaURXLVRpTWZWZExpRnNiRlI1ME4zZXcwOFhrT0NxQ0FWZElBMHMxTkFLenVMcURhZThZQ3lfZzZyeHh6dTR2TzRZTG9RY05JWmhOZWxJYWFPdFZRMDdiS1g3UHRLb1RUZWhSUE1iUFQ3czZWOTJVck1HajF6a1ZSRVd4STBhUFFsU01Z0gHmAUFVX3lxTE05YjBlcFl1ZWFpTVgwcmJyb1dRZlQ2NjVtUjVmRXRtT1lvX3JFbTl4NWZhZlEyRVQxdzVzRUdqNGZsSkhEcUVLU2tUWUExODRDc0dLNzFJOHBwU3NCdm9ITEdrWDE0UG9feWNPSy1UQS1JSGxQVl80SEU4OFNoVElBSDU2LU5acUNTdk1udUZrUHNPOGxXZ0xpNlZGUVdxNmp0bFlCajhwQjhtdVZQLVk5aUpibTQtd1F4QU52SUNYQUpvNGpKbTloS0p1aEdrYjR4YXIxaVVTSER2Q1ZJbWh1czBoSEFR?oc=5",
+        "snippet": "",
+        "india_angle": false,
+        "score": 36.4,
+        "fact_check": null
+      },
+      {
+        "title": "EU welcomes India’s Black Sea ceasefire push, urges New Delhi to press Russia to end Ukraine war",
+        "outlet": "Hindustan Times",
+        "label": "Reported",
+        "reported_by": [
+          "Hindustan Times",
+          "Reuters"
+        ],
+        "published": "2026-12-18T08:23+05:30",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeWo2SVNaQjNuOVktUlo0WUVGSGhrZWY2Vy1WdHlpNjI2bzNWWUU2ZkFlQjVySHg4SmNqQUg4T0lZMWtURmRxbTJmYU8zVHRtcHAtRlk3SWFBV2NOZ0JJUW9wMkktYVh0RkNZZGlXN2RERjU2Ym1BVkdBWHZrd01DazZmZTAtcXF2NHRJX0xIMTIyM2N1dnZ3djgtQ0lNSE9lMXEwYmNZZ2tqWll6ald0d3lHNGg4WF9aSXRxNzZ3N0ZzNzJEZ3FXTlkzLUJCYW5rX3ZVNHoyWHF5WDFfUXVwQW93a1ZhV1ZHYnJXVjNTMNIB9AFBVV95cUxNQmFCMm5Yc1N1d1FTQ3NoZlZfQlo1YnBOS1ZMQWNBZld2WjZSNE16MEROYV9KZFduNl9hdVN5WS1IVzRQdlJrWlZHVF96cFdLSUlWY2dDMVBRSDFrUk1BZ1JXTFRRbkFpbVNxYS1vdFJVMkVfdUZudVhmcC0zYmhWY2JiRDNUaVhsTHVocGxKUXJ4bE0wbldiT0QzNjgwQnNNdWpHLTZqZFFWU3FXZE53blFwZjhUaUN3WEJDY19td05laHhlMVJ6b3VIZTd0UXdFOW56R09ZVjBjNmpvTjIzZG5jcDVjNVZxNS05T1dwZktoNjRX?oc=5",
+        "snippet": "",
+        "india_angle": false,
+        "score": 36.0,
+        "fact_check": null
+      },
+      {
+        "title": "Indian Navy’s Flagship Event Swavlamban 2026 to Focus on Emerging Technologies and Indigenous Defence Capabilities",
+        "outlet": "PIB",
+        "label": "Official",
+        "reported_by": [
+          "PIB"
+        ],
+        "published": "2026-12-17T18:22+05:30",
+        "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxNbGN4bzMybTNsR3kySDR1WmVwa0NZMDRyMkNLY21OYm4teWs2MXdHNTN4SjJoX2V5Tlp1dUhTNHpBcDlWWmxuRTlXYTBSN1pSaDBTWlFNazc5M3JwU0IwMnZuMllhUEMwQmVFYnFxMTVkem5IUEQtT2w3eVpSaGRGa3Z5Mm5oaUotYkUyOHJTWklfOWdYSkp1SnlobDFSdTV1a21YYjh6bl9OaW5aZzlKc2IwYkZxaTVjOVVmRWM4UnlnQWxja0UyVjJFSVNENmNqYkZydjBoRFhPQkRvd3VlMk0wWjAyRjlwR1ZEUmJPd1NfWVdLaDc0dkhLVDNYR0NqV0Zhc0stWHFsRE1nYV93VVpjTmhPQms2M25oZ0xDNUsxMkdkQVlMZHVTd3JBWTF2bVJ3b2JhSlVVNi05UEZFalh5YjRCcG45cGNFcWtMb0JhRUR0RnlwZXExRHVOUEpBTjlEbFQxYk9qM215U2JuV1VEdEItRm1IUnZSVw?oc=5",
+        "snippet": "",
+        "india_angle": false,
+        "score": 33.8,
+        "fact_check": null
+      },
+      {
+        "title": "INS Amini set to join Indian Navy fleet, bolstering anti-submarine capabilities",
+        "outlet": "The Tribune",
+        "label": "Reported",
+        "reported_by": [
+          "The Tribune"
+        ],
+        "published": "2026-12-17T19:39+05:30",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWkYxVnVRWTJvbC1EekN4U0VOc0hZeHVJczhMQ1VJOHFFYTFrMlRUT09OVWFBM3dGX25GZlFUZnFtRmVONld3blZjVlhyQWkyOWttTWxPVWp1TGhsaDNLbV9IR3lTcmhRVDhIeHNZcjNzT0hyeXNNUFAwRkFjMFlOTHpOa1dHQ3Nwa3hMby1YV05saVkzQV83OGx5NDg2QVNvb0ZnSlVILWhJOGUwMnFpbEJuanBCZ0lmUkRr0gG_AUFVX3lxTE11MXh5bHgzOExpQnEzaC04cWs4UC04ZWdpNGQzaVI0ZzdmcDVlLUQ0eHlYVFhFSS11eHEtb2JZYnN6cVRyTGt4Rl82WG5GYW9aNFdTTF9VOGo1dU1yX1pnT0NQTGFUZTV3TnBOQ2NsZ0VDeVpoTmUwaHUta0E0eHdQR3BETnVEODF2dmdHOENwTUd6dm9Pamp2c3VsZnVyVmFvUnlkSnFfZmRYRWdVZmxFeGZzVXhTSXREUlFCY1Iw?oc=5",
+        "snippet": "",
+        "india_angle": false,
+        "score": 31.2,
+        "fact_check": null
+      }
+    ],
+    "sections": [
+      {
+        "title": "China & LAC",
+        "stories": [
+          {
+            "title": "Raksha Mantri celebrates Deepawali with troops in forward areas of Sikkim",
+            "outlet": "PIB",
+            "label": "Official",
+            "reported_by": [
+              "PIB"
+            ],
+            "published": "2026-12-17T15:25+05:30",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5UdHVtUlZyczJNUlk5X1piS2V3ajRiNkpqcThmYlZEZkx0cEZmdV9VelhHaHpYYzJ2RzRNenZMclgxREo5TTZuRV9aTEpta21YajY4TFFQZ2wzNmVuSzV0a2dOUTFDbDYwN1B1ZTd5WHhBbk5OWE45V3lMY21WZw?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 18.2,
+            "fact_check": null
+          }
+        ]
+      },
+      {
+        "title": "Pakistan & LoC",
+        "stories": [
+          {
+            "title": "Reko Diq to Pasni, restive Balochistan saw 47% more terror in 1st 10 months of 2026 than all of 2025",
+            "outlet": "ThePrint",
+            "label": "Reported",
+            "reported_by": [
+              "ThePrint"
+            ],
+            "published": "2026-12-17T17:27+05:30",
+            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSUNiMXFrVEpXY3dncVE2Mm41aVdoYkpkb2VwSWM1c3VTaUhGUEJnTG1mc0EyMHg3ZzBHYk9oLU5pWFByLVdIc09ENHlOVW5xeU5DaTR2MVRBaGszd2pIcVpHdFM5d2FwQ19DUk93eTktOVhHd19oMjBhd1MzemZ2NEhuNXJ0V21kLXlKSkh1a2RvQVRqblFpdUR1cWhaRlpGN3NnS2c0ZElSZ21lODQ2SFRYOUVhX2VSWEZvNDJuR1ZidnFqYzFOTVJ4enBfYjRpc2xB0gHYAUFVX3lxTE1nd3FiTHdySnlmaFJ5YWNSb0NPZ0RSMEVpckF0cU9HX3NiSjl1ZGZuSy04U1FzTE5ITHlLS0MyczJfTFBQaGRIRi1tNHpYUXd6MG43RTFJZ21Sd3JSUXJKZ3B5eGdYOFZwUGpKQjBhQzI1QURvTTNTQmlhMFVvUTVnbE51bnA0dzNZVVlyS0dHNC02Wm9PN24tNld3VTJRM2llSWZRR2F0SldkRzhwc0M2OUg5VjNkZUNOeHhmQUpfVjM3WTRkQlhPdUVZRFl0YVM5WTBTSWxpZw?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 26.0,
+            "fact_check": null
+          },
+          {
+            "title": "Pakistan extends airspace ban on Indian aircraft till January 24, 2027",
+            "outlet": "The Hindu",
+            "label": "Reported",
+            "reported_by": [
+              "The Hindu",
+              "The Times of India",
+              "Geo News",
+              "News9live",
+              "Oneindia"
+            ],
+            "published": "2026-12-17T17:09+05:30",
+            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYzNQWWxSNDZQeVBLalhlUEg1SFE5Yi1fY2RXenBvdUt4Rzd3VnByS3dLMlZYcGYxSDM2MXFRcDBXOHMxQ09KWGdxaW82NVFfUURSWWV6aGFOdlQyVlhPUDRFRC1uV3p6VVFpZHNOTThuM1pLQ2JqeDhaUkpuX2hFZGN5TWlXcVpvUGxQVGViX0RWRXZMU2VHQnI4eG10dDI0eV8zS1RDZnZXbDdRSThrOThsWnMzRjl0TWZGX2hqcUZpdlQ5VkNvT1VWMEk5Z9IB1AFBVV95cUxOeEpGNkdHZ2hwT2N1aHI1UFhHSkRXZDU1YUFhcVlYR2FpNUhoS3JHbWJEUXZTMVY2bDNjUDJqZlNqSFU4VmtIYm05VEhkT2JPLXFQM0ZsTWZ5ajdUa0U0aWJ3MWdId3VUUzNEemwyRXlpUkNqdzZWQy1DNE1GOE1Lb05pVVJsU08xRnJGNVFUeXpNMVJ2T0dQaE8yUnlrN0xWbTZJYTB1VTczSURaTWRUZmFwN0NzZWlIN0I4bFhtNjFIS1hHVUlkZTdkTjlWZ0VrMTd3aw?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 26.0,
+            "fact_check": null
+          },
+          {
+            "title": "Pakistan intruder gunned down near border",
+            "outlet": "The Tribune",
+            "label": "Reported",
+            "reported_by": [
+              "The Tribune"
+            ],
+            "published": "2026-12-18T07:54+05:30",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaEZrLTB3MWtrVXlxZEttZ3JqTnN4ZEN4X3VlRGtVUmxOWTJOb3g0ZEJVU2tfcmJYdlJRT3ZDdy0xOXA4U2NZYmRVck5lWkdXeldEUGJzb1NIcl9tTkctVlJmZlNnclhQVlFvb1p0bkEwb0pLb21MWVVmbnUwSEsxMGUxaVFMUXFha0HSAY4BQVVfeXFMTVRSTXQxVUc2NkNmU1VXRmNDQk8yRTR3bWx0RGZwSWhHX0NXSnFWeVZ0MkxfRktvOEZtbHNtYnQ2eXF4c1Zra2xVRkpJT2JYY2NUZnQzYWdFLXFiR2g0SXJjWDF1S3ptN2JyUmlPSzk5cjI1SlJHR1BVSFVFbk1rM05Qa1d1RVN5Q0pKb3RBdw?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 21.6,
+            "fact_check": null
+          },
+          {
+            "title": "BSF foils infiltration bid along India-Pak border in Punjab, neutralizes armed intruder",
+            "outlet": "The Economic Times",
+            "label": "Confirmed",
+            "reported_by": [
+              "The Economic Times",
+              "The Hindu",
+              "The Tribune",
+              "Malaysia Sun"
+            ],
+            "published": "2026-12-17T14:50+05:30",
+            "url": "https://economictimes.indiatimes.com/news/defence/bsf-foils-infiltration-bid-along-india-pak-border-in-punjab-neutralizes-armed-intruder/articleshow/136815831.cms",
+            "snippet": "The BSF foiled an infiltration attempt in Ferozepur, Punjab, during a patrol on December 17. An intruder fired when challenged, and BSF personnel retaliated, neutralising him…",
+            "india_angle": false,
+            "score": 21.6,
+            "fact_check": null
+          },
+          {
+            "title": "Tears flowing, Pak's Bhutto rushed out of UN after Soviet veto, India's military offensive",
+            "outlet": "India Today",
+            "label": "Reported",
+            "reported_by": [
+              "India Today"
+            ],
+            "published": "2026-12-18T06:30+05:30",
+            "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQVVNSeDRhZzZEUFU4RV9MZFhGUlRmSWZ5M05MVlZuUUd6YlhQajNTV0RfT2FoRmhpTmhQdFF1N0hOWnpsOW0xUTA5WWJnX3Q4S25EY2NPVDF3OHJ0WDh3Uk5CVmpkbi05NERDSWpoQnlWZ1FvVXVGelVfaWFRN2g1SjZOUWdyMDgzQ3pSTWg0dk9LM08yRmtWSmxPNXhxZDdGV1hWc2o2aThFQzVmX1Fabng5ZmZQbVg0MlhTY2g1RTVkazRMYzJDTUNUamNnVU9WWUtMR3daQzc3dnZpVUYyWmVYbmhHT0pHdmpvSWZoWmNHSWtCOWhIRE5LZ2JaQdIBgwJBVV95cUxQYUM3RnliajZqajkwWWdjYVE3MWE5ZW1QLTA3RFMySy1EV1dZYXlqSWZKS1dPWUFyMmJ1N1pWTnlwSEZOc1M5NHRoQUdyQkpwaERKQnplN0l0VG1oVjUzdXhBcS1LZm5idkRqdGFMYUZNR1N0X2tJU1J2VTRKWkxVUEJZN21fZUNEQlhvTkw5ampZZkNHQ3NIY2xuUjZVVWVPVm16d3EyZVdkaEx2ZDhiSDJJel9ZSjRveXNjSkJzNGlXYXQwOUM3WUZQaThESDJEOXRoRVkxNFp6QTd2ZUZBMVJiX202U1hmcktYZmp3Ny10YzF5MEl1Q2NTNW9CdEFSbjNz?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 19.8,
+            "fact_check": null
+          }
+        ]
+      },
+      {
+        "title": "Navy & IOR",
+        "stories": [
+          {
+            "title": "Indian Defence Forces Contingent Departs for India–sri Lanka Joint Military Exercise ‘mitra Shakti 2026’",
+            "outlet": "PIB",
+            "label": "Official",
+            "reported_by": [
+              "PIB"
+            ],
+            "published": "2026-12-17T16:22+05:30",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWGp4ckVTQWtMb0ZvY2ZGZHVWNzZuU3FZTjRxcC1SVFctYktCV2ZWdW9zeTh2NFlpQzJvbkNPa2Uyc1Rwb3FuU3FzbjF5UVRsazNWMXpvVUFXc1htckNUbHk0dUVTZ0RTU0l2RVlTczBtVDBzV1BXTk9TQ0JMZFNjUmxMbFo5M2RL?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 28.6,
+            "fact_check": null
+          },
+          {
+            "title": "Aatmanirbhar Bharat: MoD inks Rs 53,866.50 crore contracts with GRSE & GSL for 8 Next Generation Corvettes for Indian Navy",
+            "outlet": "PIB",
+            "label": "Official",
+            "reported_by": [
+              "PIB"
+            ],
+            "published": "2026-12-17T22:05+05:30",
+            "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxOUllVdTc1TUZtX3ZNZ01kWWpadG5kVXY4bmszdENYQVNVWDRMWnpIN1VzMUFxdXlpWTBHb3BXMS1TaVdXTkNaUWtKOThzOTJXQTI0b3F6MS14VFptSGJrbXZDYjZQa1FUYVU3VnFlemN5LXgxRUhFRE9uQnE5SHFFRWo4VDJHV0xDZGFXOXZHOE1TQ0dqNkNDVGdUM0xiTDFOM1B2NDBmZDRkSkpabDBNLVQxY0twU1NGZlYwaUx2TGFWX05CSF9pcGRvSW1nRUFTYVlnSThUNnVabUYwWVF5OEo5SHlnZVlXYVFVUl9KN2JvdzJoVkh3T21wTk8weGM1SEE5S3QtMEJrYUc5R21UVFk0RkFGOWNjNmZZdVUxbGxENUh5cmNCd1ZPU25aaXJhNnBfZEFGTTc5WjVyS1JHYXR0YzEtamYwc3JweW9hY3hsZll3al9IZl81ZkdGMElZVmwtWnJvd2taWE5iQmhGNjB1QjR2aTd6cU1nVw?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 26.0,
+            "fact_check": null
+          },
+          {
+            "title": "Indian Navy to Commission Asw Shallow Water Craft Amini and Diving Support Craft Dsc A22 at Visakhapatnam",
+            "outlet": "PIB",
+            "label": "Official",
+            "reported_by": [
+              "PIB",
+              "News On AIR",
+              "The New Indian Express",
+              "Deccan Chronicle",
+              "Swarajya",
+              "smallcapspotlight.in",
+              "GK Today",
+              "Social News XYZ",
+              "Dailyhunt",
+              "Prokerala"
+            ],
+            "published": "2026-12-17T17:51+05:30",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BT280Mng3ZWFmTlBRNFdjUTJxbGFyVlFUb2x2YldjRzFHNTRoMEpvS2tERWdnc3FnMkN1SkxjZHpMSVYtNXVGZU51dWdJQ0pOZlZ4YUE2SXpmZnZzWDVDNVFzaS1ILWxw?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 26.0,
+            "fact_check": null
+          },
+          {
+            "title": "Indian Navy Completes Maiden Command of Combined Task Force 154",
+            "outlet": "PIB",
+            "label": "Official",
+            "reported_by": [
+              "PIB"
+            ],
+            "published": "2026-12-17T17:02+05:30",
+            "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxNdFpfbFR3b0x1NnloY1A2MWMwZlI0bVNpcXlyNEN0MzZ1MTZtNkxhaWNPTDlmcERoTUd2NzZvMkM2X0x5M3Vqbk5aV2VsaE8tSWVGMjJINlBfb3NVTlNLM3N1cEFkQmhRakdwaUJxSWtRVGFJd1k4WVF4MTlhMm5XOTBYMzNXaDVBZlE2TE5ZUWROaTNWaGJhek40eXI5Y1VlVzRoczJTS3hWcmFzOTBRWHdrci03VzBodnJlR250R1JYa2xoMlpvUkZDYUNZUm9oU3N6RHR6S1ZmZ0VWQWJrdW9pZlpHUktpR2NLaGJMM2RDTUpnclBXYUtXb3loTDN1d3NKWU1ITjJya1Jqdm1lWVJkRDhMUU5PV1ZqOVZrUVotdEZGLXFydXEzTnhvZlQ0WFB6WlNXOTdieDIybDNpUzh3My1VYzdWUWgxZzd2d05fTk85Zi1iTkVtdlZpQ25FcTFyeGtndm14NEd5Zi1jWDRaM0dlUml5MW54Sw?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 26.0,
+            "fact_check": null
+          },
+          {
+            "title": "IAF pushes to expand strategic reach in Indian Ocean",
+            "outlet": "The Tribune",
+            "label": "Reported",
+            "reported_by": [
+              "The Tribune"
+            ],
+            "published": "2026-12-17T21:29+05:30",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLVByOS1OVDhaM2JsVDRMa0NKQlFQUzhIYWhGQW15c0Q5ZENzWlhZRXNPWVg3SGZSNFVwMnNaek00VGIyNE1Dcy0xRWZBQ0lIZzcyY2Q3S3ZQN0ttUmp2UTNFZ3M5LWxuQUZMMUJ6QXB3Um4zdFRxUVAtS184ZjZZNFlfLWVCT2RDMlFCbDhKZDcwTkgwYk5MeTBHSdIBnwFBVV95cUxPVUxNdlYwa0VYWGdrV2J3R3R5eWZoRzRKTjZhWHYyZVhDNlhsTTB0QjZxUW5ZbmZuczJBZHVUM0V6VmdDWlFMNGVQQUc3cnA4RV9lSzkxUmx0cnhPZmg5cDJnS2tpWmlqTHZBMG5YVDI5S1Q5WVFURmFFeWlvUEllZU1odDd6VTg2R25vOW1FdVQzakJFVXpGUmFocEVwRHM?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 19.2,
+            "fact_check": null
+          }
+        ]
+      },
+      {
+        "title": "Procurement & DRDO",
+        "stories": [
+          {
+            "title": "Armed forces get greater financial powers to speed up defence procurement",
+            "outlet": "The Economic Times",
+            "label": "Reported",
+            "reported_by": [
+              "The Economic Times"
+            ],
+            "published": "2026-12-17T23:27+05:30",
+            "url": "https://economictimes.indiatimes.com/news/defence/armed-forces-get-greater-financial-powers-to-speed-up-defence-procurement/articleshow/136830328.cms",
+            "snippet": "India's defence ministry raised military leaders’ limits to accelerate purchases of ammunition, fuel and stores. The chief of defence staff can approve procurements worth ₹1,000…",
+            "india_angle": false,
+            "score": 25.2,
+            "fact_check": null
+          },
+          {
+            "title": "Department of Defence Production Successfully Completes Special Campaign 6.0",
+            "outlet": "PIB",
+            "label": "Official",
+            "reported_by": [
+              "PIB"
+            ],
+            "published": "2026-12-18T07:17+05:30",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sVmNXYkk2TFhCRG1yU2xLRVhEdXFjZ2liR0JJcGVZNGxTWTgzMW5kTDFaT09SUUcxeGI3MVZORUktMkZOM0V2anZraG1fcjFwRUhiRFkyLVRLMHkzWVljSU95WFd3THR5OERTcHFmdTZCZnF1MUhmdXlHQ19KUQ?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 23.4,
+            "fact_check": null
+          },
+          {
+            "title": "IIT Kanpur’s new military drone hub wants to reduce India’s import dependence",
+            "outlet": "The Indian Express",
+            "label": "Reported",
+            "reported_by": [
+              "The Indian Express"
+            ],
+            "published": "2026-12-17T15:14+05:30",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSDhOYzZ4Y3l3QmhWWFg4YlVZSmFUODhqaDhjSUhoejByZHA3TXR4WXJmRWIxanJPR25GTmFaRjA5dUVFNWFCZDlwQjVpTGRDUzZYcFNCODhTMWVhMzNCc1hvaTAxQUxTeTNpMm13d2lEMjVfcWs5Q202eXFyUlI3WnFTdDhldVo3NGRtcC15dUFVZkhoTElEeFRhWlhpOUhWaDY0dmdyc3VyN0pzcjVxRVQ5clY0Qm1BdGxrR3k1NEFNZEo1VEJlb1RNYmJhRnhHUll5UtIB2wFBVV95cUxPSzdPdkpRZnFHOEJwVHNVZlZIbk1UYmNTaEhSbVA5NWsycDJLSFFWRGktdnNkemJtdmhzZzZzUEt0Z2pZRmN2UTFaWTRncGFFS0I5ZWFxNVdrT2dlWWZ0Z2tkWk1TNExudVlrdVJ6YUdPU3dXbzhiOG8zeS1BYVhNVFVBTzV4NVNieGo4akxQMWJXY2FZdmdheFFKUV9IcGE5aHVrMm9wcDU4dUhfUl9hLVVBcnlNTUhQMFJQVUFuZl92SUVBa2lKV0taaTdLcG5rUHdFaHZhQTJyVjA?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 20.8,
+            "fact_check": null
+          },
+          {
+            "title": "India, Japan Air Chiefs take Tejas sorties during joint air exercise in Jodhpur",
+            "outlet": "News On AIR",
+            "label": "Reported",
+            "reported_by": [
+              "News On AIR"
+            ],
+            "published": "2026-12-17T20:41+05:30",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMHJnUlhnMTZ4YXI5bW1qZ09YVW5vNHFjYk1YNWE1a1oxdlBaeWxlbVlKMTRJUXQxTENhdk84SkROVTZ5OWNLT3djSE1uYUtMeDh3czVvN2FfNjZidF9NZkkzdU1kTmZ2V1dPODdDNTBwRWU2X1hONUdtd091Ni1sS0h4VmNpcDFORjhqbTljblZLMXY4LXVJSnp0M1NGUS11U0M3MjJibw?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 19.8,
+            "fact_check": null
+          },
+          {
+            "title": "Mini-jet-like Army drone lands on house roof in Gwalior, Army team rushes to recover it",
+            "outlet": "The Economic Times",
+            "label": "Reported",
+            "reported_by": [
+              "The Economic Times"
+            ],
+            "published": "2026-12-17T20:05+05:30",
+            "url": "https://economictimes.indiatimes.com/news/defence/mini-jet-like-army-drone-lands-on-house-roof-in-gwalior-army-team-rushes-to-recover-it/articleshow/136825433.cms",
+            "snippet": "A drone resembling a miniature jet aircraft landed on the rooftop of a house in Gwalior's Hurawali area, prompting a response from local police and an Army team. After reportedly…",
+            "india_angle": false,
+            "score": 19.2,
+            "fact_check": null
+          }
+        ]
+      },
+      {
+        "title": "Intelligence & internal security",
+        "stories": [
+          {
+            "title": "NIA Steps Up Global Hunt For Fugitives As Terror, Drug Networks Acquire Cross-border Links",
+            "outlet": "ETV Bharat",
+            "label": "Reported",
+            "reported_by": [
+              "ETV Bharat"
+            ],
+            "published": "2026-12-17T15:27+05:30",
+            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOVJwMk9LaG9SMFlPVzQyQi1fN0hmbi1ZZFJlLV9OajVWYTRtS0RmcGNyZkNCZU12RlFTSkVpUFNfVldES2ZSSUZGak5OU0QyR3ItWDNjNHFVTTRydUZuWG5yM3dsNW1EYVI2SWN0QlNXZlQ1Q0pkWXJjaS0tRVVva2F1YjdXbFY1T0xrZFdBRjVzNkUxWkF0LWNVTDhUYU9JZnlnQk1pbkFhc0NiR0dnREoyclJHWHFYb2hOVGpGUV93TFBpa2tIdDEyc2ZrVVZnNy1DZWNJVdIB3AFBVV95cUxNenRuNHpNSllDVG5uTjU3WFEwVkdvM1BObHRzVm1VTlo5S0d0Y3BBUkUxUWNYa0VIRTQzcl9hcElWV1gwendZeEN4c2FnRWtvXzkzXzRXSThxdjVBZ0VUcEQyeDNBck1iZl9VNWVMSFRKSldENGo1VzFCeURnMTZkaHpTbGI4c0xDZEJRMEY1a1pzbHBqS2xUVy12QWtNaVZfNkZicmJ3SFNLcnBxTGI2WXdLaGphVVhwaXF4bXB4d1hSR0dLZmwycUU5bTVfYVZiLWpET25OS3hfVmJT?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 28.0,
+            "fact_check": null
+          },
+          {
+            "title": "3 Maoist operatives get life term in UP terror case",
+            "outlet": "Hindustan Times",
+            "label": "Reported",
+            "reported_by": [
+              "Hindustan Times"
+            ],
+            "published": "2026-12-18T07:47+05:30",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQd29CcFcwbUMyQ2VCU0llV2cxNzFVLXRiTDJNYlhfUE5VMzNEYWp6RkxvbjV2czBKX0lsVXZyamE2Z25zREZEX2dSdml3UVMxcXJKVXFkMlVnWV9OUXpsUkxSNWlJX3BhdmhxYUVMYmhmdTJndDR5bHMtNGNDSGF2ejlGYUFlb3hBOUROaWJqTTRzUTZFX3lMYjZyX3ZDZHNZanZsX1J3RUc3cGFzRFVwaVU1dFhDNjMweGxndUhLOEtpcVFqaVHSAcYBQVVfeXFMUHdvQnBXMG1DMkNlQlNJZVdnMTcxVS10YkwyTWJYX1BOVTMzRGFqekZMb241dnMwSl9JbFV2cmphNmduc0RGRF9nUnZpd1FTMXFySlVxZDJVZ1lfTlF6bFJMUjVpSV9wYXZocWFFTGJoZnUyZ3Q0eWxzLTRjQ0hhdno5RmFBZW94QTlETmliak00c1E2RV95TGI2cl92Q2RzWWp2bF9Sd0VHN3Bhc0RVcGlVNXRYQzYzMHhsZ3VISzhLaXFRamlR?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 26.4,
+            "fact_check": null
+          },
+          {
+            "title": "NIA calls Arambai Tenggol ‘terror group’; Meitei group rejects charge",
+            "outlet": "Hindustan Times",
+            "label": "Reported",
+            "reported_by": [
+              "Hindustan Times"
+            ],
+            "published": "2026-12-17T19:26+05:30",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQemEwQjZ2N2lPTm9RWlp4bzZRTzgzZXJIUHRKZHFLSEZMMzFucFRIUmlKdG81TzdncmdCcVF2YXRWbU5veXI3ODdYel9jNTd0akh0aUc3dHdhMFY0X3Fhb0gyVDdtajZDb3llOENVTE92dl9rU3VuTkcteWpsNHlCYnc2bzh5OWhsbmVlM00yR2ctSTAwWmUwYjRWd09VSnR5OVJ2TTBVb3lVUXVfT3NJOEU1bWJETnR3T2xQOUZISFJ1VktyYWZ5Y9IBzgFBVV95cUxQLTgxYUg3Q3dkUjRFV1U1T3cyQWhvRGtrd0sxLWtGb0MyejJScTk5ZzFrbzdOampMVFdsZWVNdG5GeWsyMlhYN01yTFFYMTk1MnpDeFdLc0Q0bE5QUGlnVDg4OTJ4akgyNjFJc2w3Y2J4VGpJRUlFWGxiOWhqMDlRXzhGbVJtNVZZOGMwejgzZlB6MzFQbW9PTGZfZE9vNG1HWlZrSHRuRjdOdWZGRTlKSWVlLWNKLVZjR3hpd3lHX0tJS2l6X0tXM1BINC1Tdw?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 26.4,
+            "fact_check": null
+          },
+          {
+            "title": "Rules for support to terror victims notified, IHC told",
+            "outlet": "Dawn",
+            "label": "Reported",
+            "reported_by": [
+              "Dawn"
+            ],
+            "published": "2026-12-18T08:17+05:30",
+            "url": "https://www.dawn.com/news/2052046/rules-for-support-to-terror-victims-notified-ihc-told",
+            "snippet": "ISLAMABAD: The federal government has notified a policy framework for providing a support package to people martyred or injured in terrorism-related incidents, the Ministry of…",
+            "india_angle": false,
+            "score": 26.0,
+            "fact_check": null
+          },
+          {
+            "title": "Punjab cops arrest 6 more in alleged ISI-linked narco-terror module",
+            "outlet": "The Pioneer",
+            "label": "Unverified",
+            "reported_by": [
+              "The Pioneer",
+              "India Today",
+              "NewsBytes"
+            ],
+            "published": "2026-12-18T10:19+05:30",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMkIybG03aGZ3RnJ0dEFCOUFYQnBON2I1X1ZnUUZKQ0FDT2d5d2hhRGhMVHpYR2xQaFVhNWRJN3NudFlhRnEyZXZkNGQ4QXdLZjRNaVE4aTRvUW9pdTlVaEtiTm1XYzNvQ1FXaGNqWlB5MTNVTjQ0QTAyVFFSZTl5V1A2QU5jQWRYVXI1b2FRcUFlMEdnUHI3cWlpRElhcknSAawBQVVfeXFMT0c1NnUyOVpCUWxDWjY2ZFRWTDZMeUUzM0hvalVxcnk0b01SUWlTVy1RYTVUak5LQU9JZTFMd2N1cThTaDZ0RVdNM0syUmRxTGQ3RUxPUjlPazRQai1qWEZ1bkV6VkN0MkpMNXVDSnlGdzA1VGduX1RpT05fbndHM1RKRlc3aEZsaW1PVnBOa1JHV0tTcndLVlJLMkNFUUpaODE5eTVSUDNza0RPVw?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 22.0,
+            "fact_check": null
+          }
+        ]
+      },
+      {
+        "title": "Fact checks",
+        "stories": []
+      }
+    ]
+  },
+  "world": {
+    "top": [
+      {
+        "title": "Israel inks $5B missile deal with Germany in one of its biggest export agreements",
+        "outlet": "Al-Monitor",
+        "label": "Reported",
+        "reported_by": [
+          "Al-Monitor"
+        ],
+        "published": "2026-12-17T20:49+05:30",
+        "url": "https://www.al-monitor.com/originals/2026/12/israel-inks-5b-missile-deal-germany-one-its-biggest-export-agreements",
+        "snippet": "Berlin has increasingly turned to Israel for missile defense, drones and battlefield systems as it looks to bolster its military capabilities.",
+        "india_angle": false,
+        "score": 42.9,
+        "fact_check": null
+      },
+      {
+        "title": "Ukrainian strike disrupts Russian defense order for 250 Iskander missiles, all Yars missiles, General Staff says",
+        "outlet": "Kyiv Independent",
+        "label": "Reported",
+        "reported_by": [
+          "Kyiv Independent"
+        ],
+        "published": "2026-12-17T23:51+05:30",
+        "url": "https://kyivindependent.com/ukrainian-strike-disrupts-russian-defense-order-for-250-iskander-missiles-all-yars-missiles-general-staff-says/",
+        "snippet": "The strike is part of Ukraine's broader effort to disrupt Russia's ability to launch ballistic missile attacks amid shortages of U.S.-made Patriot interceptors.",
+        "india_angle": false,
+        "score": 42.0,
+        "fact_check": null
+      },
+      {
+        "title": "Nepal Army demands investigation into attack on soldiers in Syria",
+        "outlet": "The Economic Times",
+        "label": "Reported",
+        "reported_by": [
+          "The Economic Times"
+        ],
+        "published": "2026-12-17T18:28+05:30",
+        "url": "https://economictimes.indiatimes.com/news/defence/nepal-army-demands-investigation-into-attack-on-soldiers-in-syria/articleshow/136822554.cms",
+        "snippet": "Nepal's Army sought an investigation after four soldiers were killed by Israeli shelling in Syria. An artillery shell struck a United Nations post in the Syrian buffer zone…",
+        "india_angle": false,
+        "score": 40.8,
+        "fact_check": null
+      },
+      {
+        "title": "EU Foreign Policy Chief Kallas calls for deeper EU-India defence ties to counter 'coercive' power politics",
+        "outlet": "The Economic Times",
+        "label": "Reported",
+        "reported_by": [
+          "The Economic Times"
+        ],
+        "published": "2026-12-17T14:10+05:30",
+        "url": "https://economictimes.indiatimes.com/news/defence/eu-foreign-policy-chief-kallas-calls-for-deeper-eu-india-defence-ties-to-counter-coercive-power-politics/articleshow/136814799.cms",
+        "snippet": "EU foreign policy chief Kaja Kallas has said India and Europe face interconnected security challenges, particularly due to China's growing military and economic influence in the…",
+        "india_angle": true,
+        "score": 37.0,
+        "fact_check": null
+      },
+      {
+        "title": "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm",
+        "outlet": "Reuters",
+        "label": "Reported",
+        "reported_by": [
+          "Reuters"
+        ],
+        "published": "2026-12-17T22:55+05:30",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbGE5aVp0RGdLZXpOTmdXSE1yWTlzVnFYY3RLOVZkUWVxSU81T1NWWE4xZjQzdEUxVTRWUkRLMk9XUjlRSlpYWEg1ZkpsRktVQVBLMGY1Tk5jZUN1Z0h2cUd6cDNZdlQ2cEtMd1U2T2FrWGVNWmNMZ05MdExCVHFvMTdPSHBQMGt4MVE4Wmg5dzVzc3l4Z3FEc1BxOER5a3JHWHFZWHpWSlc0TXBPTHFQMnFaQ3ZqRVZueVNnRnpxVVJnTHh5aVE?oc=5",
+        "snippet": "",
+        "india_angle": false,
+        "score": 36.4,
+        "fact_check": null
+      }
+    ],
+    "sections": [
+      {
+        "title": "Indo-Pacific",
+        "stories": [
+          {
+            "title": "India seeks an Indo-Pacific where all countries make their own choices, protect their interests & pursue development in peace: Raksha Mantri at 1st ASEAN-India Defence Think Tank Forum",
+            "outlet": "PIB",
+            "label": "Official",
+            "reported_by": [
+              "PIB"
+            ],
+            "published": "2026-12-17T22:05+05:30",
+            "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxPRUNpNUlublhoNTNONW1Qa1NjY2hlNUtwV09oTGlsSFk1TlRQNDBZU0puX09QSHBQVGJEM05nVEdQODFvR0tZRjFuT2Rmd2JmcDA4OGU3SkJCLVA1NGtITHRxd080YXd3eGVhMTgtZkY0ZnBFZjJGclNYc3lXMzhTM2xnRWJCbUczQ2pVVS1yYWRmQmNwMjFzVXJNLWVHN3kzX2YwZW5vaURnZkQ4NzFwTmRtWHNDZXp6OFFaajRVNFc4dGlSbGxMZlloRGtGb2tIa2VudzdydEl5ckNtQzhESEZqNndHTmlWU0lBc0RZajJMUE52VmNzUlNmdXB6eWNRTUR5NTBfYnVMck9mV1dyWV8ySTNwbk5KRlBNNENZM2pXTHE1NzFPSFI5Nkk4UVBSQVpIR2RxSlRnUUVzOGlrcDFDNjlMdnp2c2VZQkkzWm95djZKNHhscGJTOXhUWF96V01mS3RjOFFCVDFaTUozdnJDWjVCYkc2UEJQWQ?oc=5",
+            "snippet": "",
+            "india_angle": true,
+            "score": 36.4,
+            "fact_check": null
+          },
+          {
+            "title": "Modi's Double Strike: How India Turns The Tables On China & Bangladesh In The $375bn Garment War",
+            "outlet": "The Times of India",
+            "label": "Reported",
+            "reported_by": [
+              "The Times of India"
+            ],
+            "published": "2026-12-17T17:01+05:30",
+            "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQVlJxb1VsQnBBUm44cENkMEI3WlJHOTBuMkdaM2lNTGRNNWZBRGo0WFo4ZjFCT29oVjJ3Z1VCMUtvQlJDeV9famtmVjNZV3VnR0tkRmhDU1U2TTl4cWdBT2s1VUF2RFc1bmt0NEVaaEZBTG5BLU11Ukt5c2hJOEswMDZiWWFha3d6RG9PbWREVFlEZGd6UUdLQ1BIeDNiZ0o2dVhlcUk2SU12ejNHRW5DdHVtQnNOaUc4THJvc1o5Y0dOc2JqM2hRS21zQ1NnbFhQbTNXTnotMTR1WFp0NWUtbGpWYV9ESkxsTC1uMFdCOFVOcVE4X3psa0F1Qy11Z9IBgwJBVV95cUxORkp5a2Y5Si11Z0JUb0h1M3A3WjEyQ2JmVEEzb0JMMDhqOEIyOVhvN2lrWFZPemJZNVJHZV9tUmtRQzVFMzZaUzZaYV9BZkc2aDNialREUThCMGpSWmFyTnRweWthMEE1dUMyZ0FCRlpOc09kSGc3M1FNYjhNRFNPZ3MxMXBvZEJHQkZZX201M1RWd1lsNXZTc3VmS0xjeWdURzZmQVpsRGtJMUVrZDgyTmtoa09RZHc0LVhrY1ROa3NnbXdJTXBjLTR0a2p0YTNHUEloYVdzTWZiWEl6eHBrc3NDN0tESE5uODZ5RTRnVUhPUUp0aHo2TFhQZjlRcGZtX2g4?oc=5",
+            "snippet": "",
+            "india_angle": true,
+            "score": 33.9,
+            "fact_check": null
+          },
+          {
+            "title": "Deeply worrisome: India condemns attack on Chinese bulk carrier in Gulf of Aden; two Indians feared missing",
+            "outlet": "The Tribune",
+            "label": "Reported",
+            "reported_by": [
+              "The Tribune",
+              "The Indian Express"
+            ],
+            "published": "2026-12-17T15:02+05:30",
+            "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNmk5UW9TUWN5Nkg3Y1ZNcU53MC1HbXc0RnNoVXUyWFMwbGxxcjJjWkgzRzdIbXFOYTlYU3VlSFNHSDFDd09CRG5IdnRNX1Bnd3VkWUYzSXN2eFVScUdrUVp2NlMzNjhhODY4ZW1NU3RzVDBZWHhrOU9ZS2psUmdxQmNfOU00ekxOcFNXZHRtcVprdmZpMlRWUGZPT0RUOFEzUm5PZnZBdEttRU5SaE4yTmplcnkxQ0JQWU9hS3R4ZVNSaFgtb1ZzSVc1ekh1WjFlOGduYXVLZXFZa0Vscm1v0gHjAUFVX3lxTFBNcEZESEV2XzlzS1RZaWUtTUtkT1ZBdWRobGtfRTF4WW5Udkl1RmFXUEpzdGJyV2NMbE95RGZmTEVBRzU0bmlZUXpSdS1UZFU1YmJubVBEOE1SZ0c3T1JqR09PX0hsdXUyRGpjTExFbUREeEJhbWJUVXNRcVRTdXcyRHladDZzbWtCQTBsOWJxTXJicmhsWmhNVmh4OFlUQ3VhdVRmYXQyZDY1WTY2UUk4MzhVRzJJN0JBcGpqRG9lcmw2VHFPdkNnaG9JYzVZbXhseUtXLVRaMDRVdDBlVF9RZWlr?oc=5",
+            "snippet": "",
+            "india_angle": true,
+            "score": 26.9,
+            "fact_check": null
+          },
+          {
+            "title": "Supply chain diversification & greater regional cooperation are key to stronger maritime inter-dependence amid strained security environment: Raksha Mantri at Indo-Pacific Regional Dialogue 2026",
+            "outlet": "PIB",
+            "label": "Official",
+            "reported_by": [
+              "PIB"
+            ],
+            "published": "2026-12-17T17:54+05:30",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1mc0k0U3lGby16eUlYdS0xaWs3b29vZXdsdzF3clVoUVdQVVg3ZnRXUUFQNU5TM2MxVG1lZ0dpTmJkYlNvbE5pMlFpU3NERkxDcnc3M20wVVJHM3pxVzhVcTFuNF9VSXJyd2lEN2xWTXBsMmRxWHlWVG5tVURWdw?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 26.0,
+            "fact_check": null
+          }
+        ]
+      },
+      {
+        "title": "Russia–Ukraine & Europe",
+        "stories": [
+          {
+            "title": "Eight killed, dozens wounded in Russian strikes on Ukraine's Zaporizhzhia, Kharkiv",
+            "outlet": "Reuters",
+            "label": "Reported",
+            "reported_by": [
+              "Reuters"
+            ],
+            "published": "2026-12-17T20:14+05:30",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV2xiNGpCVzFYZmZ4X1ZQZ012cjZpeXoxbVJqTWdPRHVTMlVaY0lkaG9tWGdQNXR2NUtfTzJXRmpoTTVoMEZNVTFaLXFZaDhNNS1yVVZjV044M2pUVUdOYkh4LW5aN1hXQWNlZmFKVGlIbDdpSE5kME54MEdpT3RtYlhqc1VpYzFVOUN0aWpzUkVxQjNJMGstZzFvcE9YRFVUUnVITjU5V09qZG1nOGFvNlZwQQ?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 36.4,
+            "fact_check": null
+          },
+          {
+            "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+            "outlet": "BBC",
+            "label": "Reported",
+            "reported_by": [
+              "BBC"
+            ],
+            "published": "2026-12-17T20:25+05:30",
+            "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+            "snippet": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+            "india_angle": false,
+            "score": 36.0,
+            "fact_check": null
+          },
+          {
+            "title": "Putin outlines plans to modernize Russia’s military and vows to meet war goals in Ukraine",
+            "outlet": "AP",
+            "label": "Reported",
+            "reported_by": [
+              "AP"
+            ],
+            "published": "2026-12-17T23:29+05:30",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQVF4Rm9oenFRTHptVTZGTDdpMnJTak1McDVKTUd0R2VLU093WFJnNndFYnNtRXUzNmVlVGFUWlA1bkJCTVBfMVJvX0R4cDgxR3k4TEk5OGdaRmh1WE83ZGE4SDhseU1ibFBaOUt0aWlmWmU5VDEzTkc2dGg0b00yVEllQ1VHVGxtbC1HYkpBWkJxV3JaWVItbjI5Y0RLSS0xdU04?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 31.2,
+            "fact_check": null
+          },
+          {
+            "title": "'Russia wants to keep the war going' — Peace talks should not be put off until April, Zelensky says",
+            "outlet": "Kyiv Independent",
+            "label": "Reported",
+            "reported_by": [
+              "Kyiv Independent"
+            ],
+            "published": "2026-12-18T02:59+05:30",
+            "url": "https://kyivindependent.com/russia-wants-to-keep-the-war-going-peace-talks-should-not-be-put-off-until-april-zelensky-says/",
+            "snippet": "\"Russia is not ready for genuine de-escalation or a lasting ceasefire, which means it is not ready for serious, sustained negotiations before spring,\" President Volodymyr Zelensky…",
+            "india_angle": false,
+            "score": 29.0,
+            "fact_check": null
+          }
+        ]
+      },
+      {
+        "title": "Middle East",
+        "stories": [
+          {
+            "title": "Saudi economy reckons with impact of war as Houthis attack landmark towers",
+            "outlet": "Reuters",
+            "label": "Reported",
+            "reported_by": [
+              "Reuters"
+            ],
+            "published": "2026-12-17T20:26+05:30",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYkpCbUJIUWYzaXJ0UGg3SzdfRG1uTWxXbFZEZjFMaGxLeW8zZUpZSl95VHpmMV9PbzdmNFpvSUlaOHlVS3RfTXktQURzMVVnQmw5R0xqTzZfM2N3dmp0b1ZlNTk0ZVQzYk9qejZodDM2dE10dWxHLTA2bHFKVjBkRmtsbUNOUFI5MWRzT3UtX1M3QnB5dkE5MDRZX1RTaHgwUGZLXzFCT2NQYWx0akVySjJWOGpfQUhWTWtDZlN1bw?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 33.8,
+            "fact_check": null
+          },
+          {
+            "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+            "outlet": "Al Jazeera",
+            "label": "Confirmed",
+            "reported_by": [
+              "Al Jazeera",
+              "Reuters",
+              "Al-Monitor"
+            ],
+            "published": "2026-12-18T02:09+05:30",
+            "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
+            "snippet": "UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria.",
+            "india_angle": false,
+            "score": 31.9,
+            "fact_check": null
+          },
+          {
+            "title": "Israel’s Elbit, Germany’s Diehl to set up missile shop as part of $5 billion deal",
+            "outlet": "Breaking Defense",
+            "label": "Reported",
+            "reported_by": [
+              "Breaking Defense"
+            ],
+            "published": "2026-12-17T22:00+05:30",
+            "url": "https://breakingdefense.com/2026/12/israels-elbit-germanys-diehl-to-set-up-missile-shop-as-part-of-5-billion-deal/",
+            "snippet": "The arrangement amounts to “one of the largest defense export deals in Israel’s history,” the Israeli Defense Ministry said.",
+            "india_angle": false,
+            "score": 31.9,
+            "fact_check": null
+          },
+          {
+            "title": "Iran rules out US talks for now, while IRGC claim four tankers hit mines in Hormuz",
+            "outlet": "The Economic Times",
+            "label": "Claim",
+            "reported_by": [
+              "The Economic Times"
+            ],
+            "published": "2026-12-18T07:09+05:30",
+            "url": "https://economictimes.indiatimes.com/news/defence/iran-rules-out-us-talks-for-now-while-guards-claim-four-tankers-hit-mines-in-hormuz/articleshow/136837048.cms",
+            "snippet": "Iran's Foreign Minister Abbas Araqchi said Tehran and Washington had exchanged messages but were not negotiating formally. He blamed confusion in the White House and sanctions…",
+            "india_angle": false,
+            "score": 28.8,
+            "fact_check": null
+          }
+        ]
+      },
+      {
+        "title": "US & great powers",
+        "stories": [
+          {
+            "title": "Cuba strengthens defences as US military pressure mounts",
+            "outlet": "Al Jazeera",
+            "label": "Reported",
+            "reported_by": [
+              "Al Jazeera",
+              "Reuters"
+            ],
+            "published": "2026-12-18T09:16+05:30",
+            "url": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss",
+            "snippet": "Havana says it has updated plans for possible air strikes as Cuban lawmakers warn against US military intervention.",
+            "india_angle": false,
+            "score": 28.6,
+            "fact_check": null
+          },
+          {
+            "title": "Hegseth announces expansion of Drone Dominance program to 8 categories",
+            "outlet": "Defense News",
+            "label": "Reported",
+            "reported_by": [
+              "Defense News"
+            ],
+            "published": "2026-12-17T21:30+05:30",
+            "url": "https://www.defensenews.com/video/2026/12/17/hegseth-announces-expansion-of-drone-dominance-program-to-8-categories/",
+            "snippet": "Defense Secretary Pete Hegseth announced that the Pentagon’s Drone Dominance program will expand beyond small attack drones to eight categories he dubbed the “Elite 8,” and…",
+            "india_angle": false,
+            "score": 24.2,
+            "fact_check": null
+          },
+          {
+            "title": "Senator says Army chief’s nomination held due to lack of confidence in Hegseth",
+            "outlet": "Defense News",
+            "label": "Reported",
+            "reported_by": [
+              "Defense News"
+            ],
+            "published": "2026-12-18T02:15+05:30",
+            "url": "https://www.defensenews.com/video/2026/12/17/senator-says-army-chiefs-nomination-held-due-to-lack-of-confidence-in-hegseth/",
+            "snippet": "Sen. Thom Tillis, R-N.C., said the rejected nomination of Gen. Christopher LaNeve for Army chief of staff amounts to a \"vote of no confidence\" in Defense Secretary Pete Hegseth.",
+            "india_angle": false,
+            "score": 20.9,
+            "fact_check": null
+          },
+          {
+            "title": "US State Department takes some systems offline following 'potential security incident,' internal memo shows",
+            "outlet": "Reuters",
+            "label": "Reported",
+            "reported_by": [
+              "Reuters"
+            ],
+            "published": "2026-12-18T03:10+05:30",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORDhEVHlrbTVUOTdDOFlIQkJzOUViNXJiNXMtWURNTi1tbmZWR1dWVktMb1ItbGRlUzdod1lHSWlOY1NZNWdCSzFPUWJraTdzRjZmTGxpSlhCZ09aYXVEWFFudGRNd0lpTzY0MWNaNjRkaDZONUtVUEN1UDdPTHVBMngwRWpGZWtJbzdGcUFBQXJTM2NadnI3dWhpczBwTTUwZW5ScGJneHZPZ1NVYnQzN1o5N2FOVGtJZjBNdA?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 20.8,
+            "fact_check": null
+          }
+        ]
+      },
+      {
+        "title": "Rest of world",
+        "stories": [
+          {
+            "title": "Daily_Brief: #Sudanese army repels drone attack it says originated in #Ethiopia, targeting #Gedaref military, civilian sites",
+            "outlet": "Addis Standard",
+            "label": "Unverified",
+            "reported_by": [
+              "Addis Standard"
+            ],
+            "published": "2026-12-17T17:44+05:30",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9MbFFNMFBUdFdJMmlBMWFnSV92Skt6SjNwZzBsU1VSbEExZkJfejBrMnBoczV4ZXA0UWtVT096YTBMLS00blVYVVBxdDZaSFd4N1E?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 19.2,
+            "fact_check": null
+          },
+          {
+            "title": "To fight Ebola, pressure Rwanda, Uganda to end Congo war, Nobel laureate Mukwege says",
+            "outlet": "Reuters",
+            "label": "Reported",
+            "reported_by": [
+              "Reuters"
+            ],
+            "published": "2026-12-17T17:30+05:30",
+            "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMTI5YW5rS01rRWI0X044ZUowd29kZEVjakx5bURQV282c05ZbWFlWDFPZUpidXdycURVUmJoYlAzMlNKb0tUeTRsZHdCRHlBRDBuN1JZdVVOYnNfZjRTcGhIR3FSQm00VERMOHA2cm1Zb3NnNmhmVHB4S05Wck9GMkptMk96SUUzWjRtZm5yUmZBRW13TkMxUVlELVg5c2gtRTY1REpvbmR2cFYyTjFwU3BuSU5pZjlXZWhjT1h5dnB6X2c2alFUUGwwcGJsZHYzbjhlcXZwbzRoTU5ZWE82Z1dB?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 18.2,
+            "fact_check": null
+          }
+        ]
+      }
+    ]
+  },
+  "quiet": [],
+  "feeds": {
+    "PIB": "2026-12-18T07:20+05:30",
+    "The Hindu": "2026-12-18T11:08+05:30",
+    "The Indian Express": "2026-12-18T10:19+05:30",
+    "The Economic Times": "2026-12-18T09:56+05:30",
+    "ThePrint": "2026-12-17T09:12+05:30",
+    "The Tribune": "2026-12-18T10:32+05:30",
+    "Bharat Shakti": "2026-12-17T21:18+05:30",
+    "StratNews Global": "2026-12-18T08:06+05:30",
+    "Defence Capital": "2026-12-17T22:56+05:30",
+    "MP-IDSA": "2026-12-18T10:29+05:30",
+    "ORF": "2026-12-17T19:48+05:30",
+    "Dawn": "2026-12-18T10:08+05:30",
+    "Google News: China and LAC": "2026-12-18T10:52+05:30",
+    "Google News: Pakistan and LoC": "2026-12-18T10:35+05:30",
+    "Google News: Navy and IOR": "2026-12-18T11:00+05:30",
+    "Google News: Procurement and DRDO": "2026-12-18T09:27+05:30",
+    "Google News: Internal security": "2026-12-18T10:28+05:30",
+    "Reuters": "2026-12-18T10:13+05:30",
+    "AP": "2026-12-18T09:10+05:30",
+    "BBC": "2026-12-18T08:08+05:30",
+    "Al Jazeera": "2026-12-18T11:07+05:30",
+    "France 24": "2026-12-18T09:46+05:30",
+    "The Diplomat": "2026-12-18T00:05+05:30",
+    "Defense News": "2026-12-18T04:19+05:30",
+    "Breaking Defense": "2026-12-18T02:04+05:30",
+    "The War Zone": "2026-12-18T06:36+05:30",
+    "USNI News": "2026-12-18T03:43+05:30",
+    "Naval News": "2026-12-17T22:15+05:30",
+    "Janes": "2026-12-18T06:08+05:30",
+    "Institute for the Study of War": "2026-12-18T09:00+05:30",
+    "Kyiv Independent": "2026-12-18T07:31+05:30",
+    "Al-Monitor": "2026-12-18T06:16+05:30",
+    "Yonhap": "2026-12-18T11:07+05:30",
+    "Lowy Institute": "2026-12-18T07:30+05:30",
+    "Google News: Africa and Latin America": "2026-12-18T09:21+05:30",
+    "BOOM": "2026-12-17T12:28+05:30",
+    "Alt News": "2026-12-17T18:18+05:30",
+    "Factly": "2026-12-18T07:00+05:30",
+    "PIB Fact Check": "2026-12-17T18:15+05:30",
+    "AFP Fact Check": "2026-12-18T07:51+05:30",
+    "Reuters Fact Check": "2026-12-17T19:23+05:30"
+  }
+}
