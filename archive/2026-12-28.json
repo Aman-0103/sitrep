@@ -1,0 +1,592 @@
+{
+  "name": "Sitrep",
+  "date": "2026-12-28",
+  "generated": "2026-12-28T12:37:53+05:30",
+  "india": {
+    "top": [
+      {
+        "title": "Three terrorists killed as TTP factions clash in Bannu",
+        "outlet": "Dawn",
+        "label": "Reported",
+        "reported_by": [
+          "Dawn"
+        ],
+        "published": "2026-12-28T05:13+05:30",
+        "url": "https://www.dawn.com/news/2054219/three-terrorists-killed-as-ttp-factions-clash-in-bannu",
+        "snippet": "BANNU: Three terrorists were killed, and one was injured during an armed clash between two factions of the banned Tehreek-i-Taliban Pakistan (TTP) in the Zarwam area of the Wazir…",
+        "india_angle": false,
+        "score": 28.0,
+        "fact_check": null
+      },
+      {
+        "title": "Want peace in my country and nothing else: Bangladeshi truck driver amid Hasina return reports; BSF tightens border security",
+        "outlet": "The Tribune",
+        "label": "Reported",
+        "reported_by": [
+          "The Tribune"
+        ],
+        "published": "2026-12-27T13:47+05:30",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQTmQ4dWZmQ0NTVzBUb2VLQWkyQkVpbWQ4cEIwazdjdUtxRHFnUlF0RjZ6ZlRCYW5VTGNqd3R4MzZWMlpObjJlbXRXVzB6RXpzSENDcW9FSUFEYkc3Rk8yazlwQU9sQXhQNWhVbzNDOWtqMjhZaXhHM1BJU2dPdklJQy1VckFsd3NVUEtKMEtsNXhua0RoMmNaMElkZFhOUElmOGFEV1dDcGNCLXNMUkQzaEV5Ump2OU95bkNtRTJlQ2dKT1BpN1hSVHRwTjJVRkJRREtTM1M3cTVibUcxTzlSdFhRVUFqOXZLNGUtR2g1bEdMWEJ5Z1HSAfoBQVVfeXFMTkdiM0FrMUhvLXc5RUVzQ3dlTVc5Q2ZValBKMkZWM09xcEVrV3lUejQ5eE1LMkt0eUR4SXE0ajY4QjVMOE5wNzNzSXFwYlo3VkJGRTF6Z0ZZRXJkazc1Si0zLXJtVTFJVzBpRWpWdElycHM0NHRBZEl4b1FJbWZLdjVILUdGM01GWjNlajNlNUd0Vkc5MG8tODIyMGM2aDhQMWZVZEVSMER4ZnBUU0JBWkJSUG03QjRDM2tKUFl0SnNValUxZFpTc2dUSkJLbFo3LWNicjE4eFNobllURTlnRDlfSFo2YWtNMDBQZDByTzFqRW52UGNVMU1DQQ?oc=5",
+        "snippet": "",
+        "india_angle": false,
+        "score": 26.4,
+        "fact_check": null
+      },
+      {
+        "title": "Combating Punjab’s Narco-terrorism Needs Integrated Security, Rehab",
+        "outlet": "Deccan Chronicle",
+        "label": "Reported",
+        "reported_by": [
+          "Deccan Chronicle"
+        ],
+        "published": "2026-12-27T23:33+05:30",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNd2xxeHV5SFBtTFRSRFpKc2EyX2s1anJrb1h1Zk91aTFSSEZwRzdmNlRqM3NXeDVvdGdDaDhwQVNpSDFOTDcySkxWdTRPZGdJY1Bpa2U0WkdIbHVvZmFUaVJ6ZF92X0FPbHlTUnJJb3VUcTYyN3o2R1l4N3pGazlXODRxSm9qVzBWZFF5VklMXzNSRjcwbHl4d2lhQkhXbVFINmJHeWtMYnZLSWlxeFFzSUQzSWhpNGNybWlnQjBPbTByUdIBxwFBVV95cUxOMFhNVnJhaHdzbW1BRlJuQ0cxblYzc3RoZ29KclUzSDhjWHBOUWRHRTY5YXVScjhfb2s1S2xFalZxazd6TXVfVVFjS0VTaDRDQ0lnV3dnUE84aHg3SWRFUzhtU3Bqa0VsWkU5ZW11dXhIODRjR0ktR1dnNzBYSXo1X3p6eTFiRGZQelFIckZud3BaVGJqdHA4a3BDVkRnVi04cUtrbnFjVlYyWDIxMnZUeF9BS25lS0ZJTWpnaldxcHgwdjk0Z2Vv?oc=5",
+        "snippet": "",
+        "india_angle": false,
+        "score": 24.0,
+        "fact_check": null
+      },
+      {
+        "title": "Sheikh Hasina return: Will provide security up to border, says Bengal CM; her supporters wait at Petrapole",
+        "outlet": "The Indian Express",
+        "label": "Reported",
+        "reported_by": [
+          "The Indian Express"
+        ],
+        "published": "2026-12-28T05:30+05:30",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQTNjT1JOTWY3djNBVVdqRjBKRXNvck9YeFBNZm13aFBBNUtIaDJLMWhPSzdnUDBobjA0VHd2VzRYbDdBd1lRWGFtX1hZUDBsLURWTV9DaDY5RW9vS3cyZ1JFanRRNjBVbFdqbG01QW1jR3hRbFp3bnBKaXpZTGQ5ekd0M3ozTVNuZDlMNTkzZjNTSnNUNG5hdk9aZ0pLTnI1VjRMSVE2NWY3ZlItbU1fWVI1cnlsWGpvTDhyVmkyUjlFQUM2WHdNR0N1d9IB0gFBVV95cUxPbW80OHF4QWVWZkxtZExwaHJ5MUNwWWdOdFZ3S3NkZWlpZmYyVXdpQTFxQWVVbTM2ejJIckpDOWxPZG9HT0hKcm5aS2U5Z3pmdmRDd2V5V0xOOEhvUDdHSmJOb2ZGZlBqVThoejZYbTBEVnB4aTJEMEFHa3lPMkhjZFBST005SlRWclNpOHdiV2lRMGhBelZNWDZfWmZpdTFVQnNGdGF3YzZkSkt1SjBNWWIwNllFSzR0bDUyQWZyWE5sQlNvcDZXeTBLMjZXRnJsdGc?oc=5",
+        "snippet": "",
+        "india_angle": false,
+        "score": 23.4,
+        "fact_check": null
+      },
+      {
+        "title": "Border villages deserted after 1962 war are coming alive again: PM Modi",
+        "outlet": "The Indian Express",
+        "label": "Reported",
+        "reported_by": [
+          "The Indian Express"
+        ],
+        "published": "2026-12-27T14:38+05:30",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNX0RNUDRFeU00ZVdmMWNCN2lNaE03QW5KbXgzVm03Z1hKaVNCNWQ4YmFTUVdfMGNrQUU3cUNDcXUxWlc5MzBkdXZwSUlwZXR5QmVXaDlQOUV5cGloMjZyMG1IOWZUUENidlRlcC1ORm92SzVhUVNZay1zSkdmbFF6bVdMMEh3dC1SaHo0azBqSmpXZWdoQmVsOVRDdW13akdzZHZmMlJGT1ZYbURYajJvY0tZcm9BMTN2N3lFQjk3MkJRTUtNSXfSAcwBQVVfeXFMUHItSHRrRTc2Y0xNTDhRM3RGMWd3T3FZanpSMkR1LVNXUHlpMUJPR2VVbUc0RGR1Y3VsT2ZmUGVtZ1YxZ0I5T2VLbDJ4Z0NnbGZlMFpjd3Y2cWRBbjdsNEE4aEZWRDM5WW11cjRhRnc0Mk1KQnB3MV9vUVF2d2VqS1E2cXUwVVFOWWxJbC1Sc1ZoaEJzWDlHTWNxcGE3WS1paTJMd3kwWS1EdEJDV0loLWNnRnJwVHhZWVRfY25NNGpINy04cXpnMlFXT01C?oc=5",
+        "snippet": "",
+        "india_angle": false,
+        "score": 23.4,
+        "fact_check": null
+      }
+    ],
+    "sections": [
+      {
+        "title": "China & LAC",
+        "stories": []
+      },
+      {
+        "title": "Pakistan & LoC",
+        "stories": [
+          {
+            "title": "Pakistan farmers threaten nationwide protests, hunger strikes over government inaction",
+            "outlet": "The Tribune",
+            "label": "Reported",
+            "reported_by": [
+              "The Tribune"
+            ],
+            "published": "2026-12-27T15:07+05:30",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTGs2bXUxTnRGOHgwWWVObjVWaFpjR2N0bTRHTXIzMEc1ZFlzOVR0MVdTUGQtUlpObTBmU0c3MzN5c3BBb2JBYkdnaEo4VzEzNXRZZHhRRmppNThuNjFlRVBibkx2aWpaUkc4MGFoN2VNMG9BSFBMVlJTU1F3NDdBS2tLcGI0MVFCdjVuM2tXUThNQ29WS3NRc3RWUDJZOWl5OU90ZDRfbkFZZEhxUXEyX0hHNUNUSzVmRHoxTlZZLXhwdzNB0gHIAUFVX3lxTE0xUTBjYV9HNkt6VmxpSWI5UTZNVmtYNHJKcGZhdVR2V3VpN2JwbkVDTDRPRkx2SG5xd0xnWUR5YXBWb2R6aVlDVk1XT0RUTDJxaXpvWmkyTjc3UEJiM2drd2hqUHZVMFhhRlZzdkZsWHpONkFqck5mNWpiS213ck5DNEJoYWpubmtuMmdLSVo4Wno0U3RiZDh6bkVsdkloWTZJRVJZWUxnanJmSU9qeGQ1TldjeThrejFtQUhWTUl3YWhFMVlnZml2?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 21.6,
+            "fact_check": null
+          },
+          {
+            "title": "“Pakistan’s military controls media” says exiled Pakistani journalist Taha Siddiqui amid Al Jazeera ban in Pakistan",
+            "outlet": "The Tribune",
+            "label": "Reported",
+            "reported_by": [
+              "The Tribune"
+            ],
+            "published": "2026-12-27T14:07+05:30",
+            "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQd1lXZ2dDNXdwQ1JOT0pvNkJ5a0JUR3VqTzlIQWFMYTBVNXZ3eW5VcXFFMHRwa3dCZHpyNFFydzlKQ2RNckx1SjU3TlNFT1g5TER4eUF4eVlMdkIxUzVNaXZIUEJOVnRlUG1RQ2ZIdFA0c2NlMUtfRDdtc25aRUVEMTR2UjRkUGJvSHpIcllVLW5kUXJtOE54ZGRyTXZkaVpIX2RGbUVQSVBBVVRaaFdUU2lhOVgyd1VuY2ptaFRQQ1FIWWpOZUdjVEhtckZZM1RFWllFUWJZdFBpX1E1c2g3RUVrdnI1VzdF0gHsAUFVX3lxTE0zemxHMjdoazdMOVJoSWFCcGl2NHVKTWlCQ1Jldnk2RVR4Z2ZxUC1PSnFRbUktMDQ1MVY3WDFOS0pxVWpOUWxndEVMU01HaXl5MDllSlNTZEd4WXhmQmE0NGhqV0cwNXpWcl9OQ0dKOWlFdEZMTmFzQnhGdUg5NkNMdnd0NDJfQTZ6NWZETnFZbEFUdTduWnhZS2ExUFJud0NYNDFQWk5scmgzcjBjbFpNakxHTlFNUjhWOVRMT3UwZW9nVF9GcG9HT0FyYlZPaGtOcVJoeVZRVERNalE0akRTU2d4azJpXzhndTQw?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 21.6,
+            "fact_check": null
+          },
+          {
+            "title": "Kabul hasn’t pulled out of Pakistan peace talks, says Muttaqi",
+            "outlet": "Dawn",
+            "label": "Reported",
+            "reported_by": [
+              "Dawn"
+            ],
+            "published": "2026-12-28T08:06+05:30",
+            "url": "https://www.dawn.com/news/2054299/kabul-hasnt-pulled-out-of-pakistan-peace-talks-says-muttaqi",
+            "snippet": "KARACHI: Afghanistan has not withdrawn from negotiations to end hostilities with Pakistan, but Islamabad’s demands are unacceptable and unimplementable, Taliban Foreign Minister…",
+            "india_angle": false,
+            "score": 18.0,
+            "fact_check": null
+          }
+        ]
+      },
+      {
+        "title": "Navy & IOR",
+        "stories": [
+          {
+            "title": "Indian Navy’s Eastern Fleet concludes successful Thailand visit, strengthens maritime ties",
+            "outlet": "DD News",
+            "label": "Reported",
+            "reported_by": [
+              "DD News"
+            ],
+            "published": "2026-12-28T08:36+05:30",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNzI4OHZoY0g3TTlIRnBuOElxbTJvQ2M2NDFLVEJVNGpkamlEVTZOOHNsWDB6UWpyWHZZYnA1bWJ0LWlmRm42cHFXNExnX3dlSW00Ymh3YmxlRFNkOHZLaUNfa0tfcE1HMzVKb0YyOUtfTFJRdGJKRjBHSkI4YXJyM0dwZ0ZudzVhQllCWWt1WFBwdDltN3JfQ0NGODZpRTdkTVM3TUxwb3hDNE1GUUZub0NLUV8?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 22.0,
+            "fact_check": null
+          },
+          {
+            "title": "Indian Navy’s First Training Squadron Arrives in Maldives to Strengthen Maritime Cooperation",
+            "outlet": "DD News",
+            "label": "Reported",
+            "reported_by": [
+              "DD News"
+            ],
+            "published": "2026-12-28T08:36+05:30",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT2w4cVpLcDVRcFZWdTUzbEZkLWlqQ2gyWnNMdlJiVkhwSV9hSmp0OG9obDZoOVpackltakFfSTA2VVRaWl9SR2FIMW5BNWlhMGJLdl9kYk1vZUZsdGxsYnNJSy05TW5COEdzcmtpbGFUQjZ5WDBGTHBaTC00T3o5MHV0cDZrNGdNZ3g2MlFDMXE5MEZOclpsSXRyS2hlV29pNkRxenA3S09zdHVJOUJScWxsWEo0d2F0?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 22.0,
+            "fact_check": null
+          },
+          {
+            "title": "Gsl Hands Over Second Pollution Control Vessel (pcv) – Samudra Prachet (yard 1268) to Indian Coast Guard",
+            "outlet": "PIB",
+            "label": "Official",
+            "reported_by": [
+              "PIB"
+            ],
+            "published": "2026-12-27T15:19+05:30",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Xd0JUT2xfc2VsZXl1bzZmODVQWE15Y0N6ZXN5Zi1XcGsya0lGa3A1Tkw5TVR3Wjlha1R5UjZOMWV0VDllM0psTVhEaXlzR3NpNWNXUHBpQmNCT2FZUzZiZEhvcWFnalVDTVl1ODk2SlV4cFNQWVREUC02YTY?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 18.2,
+            "fact_check": null
+          }
+        ]
+      },
+      {
+        "title": "Procurement & DRDO",
+        "stories": [
+          {
+            "title": "From Tejas Setback To Pilotless Fighter: DRDO's Dry Kaveri Engine Eyes A New Role In IAF",
+            "outlet": "The Times of India",
+            "label": "Reported",
+            "reported_by": [
+              "The Times of India"
+            ],
+            "published": "2026-12-27T22:16+05:30",
+            "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPZTFCOW9lN1RKT1hrQ1dnTnBJMGhPdXV4cUdkNmxPN1hIem1GZVVELVE3dTVmcUYzTFhwN3VPajVaaXZfcmt5aHlaWElKVGQ1VWdjOWRFenFjT2hWMXJCYTRhUUxiWklIa2ZYcURGbEZDUDhJQ19JcDNld1BfRU5xVnNndXpoQnpYbWJEWllvR3Y3S0pSZUJZclQ4by1mU3FnZzd0UE01ZlpzeGRoZUNELVhpLVFFM1RyNTJwcVJJQlg3V3gtRnlaVzNzNkhfdUNIZ05uZnNCZHpZMkdHZHkzb1hhaFAybE4wUjdWWXlXOTIyTDVxekUw0gH8AUFVX3lxTFBrUlN1OUkxTkNOcmVmc2pvaU9xZklBRnJhVGd0YWkxdkZzN0ZESGI5ZmEzYjBka2ZpU281M3h1NXpybXQ2YTZTelNINmtsWU9OVUYyN2dIOEdGbjZvWjJKV2JaV1VQeDlLcGF6WTRLU0hWbks2bW5HSXBaMmtSLXp5eXBPSEJHTUZkbV9hWlpUZzdsckFIak94VlA3akNBYlhTaEpqTl9EbWJCOWlSRHZXU0o1YnFhckkyM0JESlhtcFdBTUs1QlFONGdIb1RpNUZyMHFaSmthYzVPUnJNNW8zSUVUdVcyU1pQa1ZIdlFPeG1JZndFVzBiUV9meg?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 22.0,
+            "fact_check": null
+          }
+        ]
+      },
+      {
+        "title": "Intelligence & internal security",
+        "stories": [
+          {
+            "title": "ISI rebuilding Bangladesh terror corridor, Hasina's return could be the trigger: Indian intel sources",
+            "outlet": "Moneycontrol.com",
+            "label": "Unverified",
+            "reported_by": [
+              "Moneycontrol.com",
+              "Swarajya"
+            ],
+            "published": "2026-12-27T22:17+05:30",
+            "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPX1VTRV9kSkF4dG83N09PcmttdjN3cU9OUjFiUVdxdEV1ZVFBM0F6Y0FLQzVqeFdjdFAwcEdOY0ZuWVdqS0lBODByVGtnNGc1cGJpLUgyN3otRFdpMXpZWFlfLW55VmprcENOMFY5N2lIQm9hb1JKY3doVDd5cUp6NG1DVlZfQ0NfNlc1ejZlVTlzV2tPZFotaklmdDBxZ1JLSTNKNTRROS1Md1lNaTdrVW1LWG1Ld09rQ05zMWxkX0I2VlAzaWdZOE9TVldXQlROcERJWkNmS0lpVldkRkNSeXZfTXlYdnhW0gHuAUFVX3lxTE9rQ0JqMzlNOEk4UFd5WWhQb0dEMl9Ua3NaTmU5S0dUeGdJTmpsdUlhbER0RXplV2h6UmlkX0lJdWNyRnNWT296Yl9qTWw3QU9ETXpZZzJ0SDJVSHNORFB1WVZhZGs3U1dZSUlwR19IUExSQ25EWlp2bFBoMlYtNTV4dUx6bVduRHA4OU5PSVhlUEs4RTVPemJCSXEzR0d4OFpSdDFyVWJZbEdxMkhhLUxhczlKN0haSGx6SF9GcEFERXp3RzVBejhzc3FiamtfVFVWV0RzVzBrVXpvZ2hMZ2xBbVcwYTRWTUNyX255cEE?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 18.0,
+            "fact_check": null
+          }
+        ]
+      },
+      {
+        "title": "Fact checks",
+        "stories": []
+      }
+    ]
+  },
+  "world": {
+    "top": [
+      {
+        "title": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
+        "outlet": "France 24",
+        "label": "Reported",
+        "reported_by": [
+          "France 24",
+          "AP"
+        ],
+        "published": "2026-12-28T02:41+05:30",
+        "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
+        "snippet": "Russian attacks across Ukraine killed at least 12 people, officials said Sunday, while neighbouring Moldova and Poland reported drones crashing on their territory. Both Moscow and…",
+        "india_angle": false,
+        "score": 50.6,
+        "fact_check": null
+      },
+      {
+        "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+        "outlet": "Al Jazeera",
+        "label": "Reported",
+        "reported_by": [
+          "Al Jazeera"
+        ],
+        "published": "2026-12-28T02:07+05:30",
+        "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+        "snippet": "Fighting has continued to intensify in the besieged city, as officials call for stricter protection.",
+        "india_angle": false,
+        "score": 41.8,
+        "fact_check": null
+      },
+      {
+        "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+        "outlet": "BBC",
+        "label": "Confirmed",
+        "reported_by": [
+          "BBC",
+          "Reuters",
+          "Kyiv Independent"
+        ],
+        "published": "2026-12-28T04:35+05:30",
+        "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+        "snippet": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+        "india_angle": false,
+        "score": 39.6,
+        "fact_check": null
+      },
+      {
+        "title": "Suspected Russian drone crashes, explodes in Moldova near border with Ukraine amid overnight attack",
+        "outlet": "Kyiv Independent",
+        "label": "Reported",
+        "reported_by": [
+          "Kyiv Independent"
+        ],
+        "published": "2026-12-27T18:22+05:30",
+        "url": "https://kyivindependent.com/suspected-russian-drone-crashes-explodes-in-moldova-near-border-with-ukraine-amid-overnight-attack/",
+        "snippet": "Moldova's Defense Ministry reported three violations of the country's airspace overnight and on the morning of Dec. 27.",
+        "india_angle": false,
+        "score": 39.0,
+        "fact_check": null
+      },
+      {
+        "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
+        "outlet": "Al-Monitor",
+        "label": "Reported",
+        "reported_by": [
+          "Al-Monitor"
+        ],
+        "published": "2026-12-27T18:16+05:30",
+        "url": "https://www.al-monitor.com/originals/2026/12/iraq-appoints-new-military-commanders-amid-rising-tensions-iran-backed-militia",
+        "snippet": "Dec 27 (Reuters) - Iraq appointed new commanders to its navy and air defence forces on Sunday, the state news agency reported, amid escalating tensions between Prime Minister Ali…",
+        "india_angle": false,
+        "score": 35.2,
+        "fact_check": null
+      }
+    ],
+    "sections": [
+      {
+        "title": "Indo-Pacific",
+        "stories": [
+          {
+            "title": "All eyes on India-Bangladesh border as Sheikh Hasina plans to return home today",
+            "outlet": "The Indian Express",
+            "label": "Confirmed",
+            "reported_by": [
+              "The Indian Express",
+              "Reuters",
+              "The Hindu",
+              "The Tribune",
+              "France 24",
+              "India Today"
+            ],
+            "published": "2026-12-28T05:20+05:30",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS0E2ajhyWU9EWGFYRHd5UVpzeTk3OW95TzBDOUhJRHZHdVhQTFZYM3FRR2VUZk9XZDlyZDZhSjFaMFhDSUxLTHdNY3daMk9qTk1VdU8ta20zQlVlbEtCS093UzI2dEw0T2ZrVEZ5QzJTUkViY0syN0VXMjl6dVhZRkE4MURiRHgwN0J6R0Y1YVE5NkFSS2psUWdMZ1l2Tm9CcmU0eVV1Znc0cm9yVmUzUWdZWkxRLWcwTXh2MdIBwwFBVV95cUxPaWo2YllVVUIyZDZwamFiMjQ0R05waUFBRU5SaW1kWXBEOF9BSG9tS25RR0NJMlE1NUpGcnJ0T3E2WjR1eXk2LVBqX1BRN0JyME5qcVN3cmc3RG4za0pocXhhNndQMW1yWlRaNGhRRWszT0F2bmJGREdFc1hXeFR2V2RyX2I5WUFmQi1xQmFGV2wtNHNOYWVmNWwyQ0swLW9vc0ZxZ0wyNkRjNFpWSWtqd1IwbnFvRHVvd0JhbS1HWm5rLWM?oc=5",
+            "snippet": "",
+            "india_angle": true,
+            "score": 29.1,
+            "fact_check": null
+          },
+          {
+            "title": "India's West Bengal promises security for Sheikh Hasina, Bangladesh vows to arrest her",
+            "outlet": "Reuters",
+            "label": "Reported",
+            "reported_by": [
+              "Reuters"
+            ],
+            "published": "2026-12-28T02:58+05:30",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNXBOU2Q1NnZGZHJXTlVJMWxVMnF0YWlvaDU5VFhLaWI5elhlN0ZlYm51TUVlcjFLMkxiR0F4ZGZvNXgydmdYY1ZIRnRvbnpxMXdaUkZBa2xYWXUtVWZ4WUFtdDJfT0NTeTROVVo0NE1CbXAyQmIwRW1ZQ1c0X3U4YS15MzZoall5OVo4cjVzRWdIRUxpN2d5WVhkYWRybS1EaGMzSlFYN3gwWEpjR2FqSTdwU05Zd3IxQlIwR0l4djZ2dGFT?oc=5",
+            "snippet": "",
+            "india_angle": true,
+            "score": 29.1,
+            "fact_check": null
+          },
+          {
+            "title": "World War 3, China attack on Taiwan: Trump's warning over US chip curbs bill",
+            "outlet": "India Today",
+            "label": "Reported",
+            "reported_by": [
+              "India Today"
+            ],
+            "published": "2026-12-28T08:30+05:30",
+            "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNb1VhTDFVWVdicE1FV0phbi1LUFhJaTdRWWdSZFZUbGlBUExmSnRDMWVYWDdwNU5ocko4MUo0QmFsNGZNc2pRYmxIcEYySjlUdk5zMHhGM2NhRENHb3gyR1Bfdm1peUhJTHlNN3RiQWNmRDRZYWYxaURRU2gzd3FwekxBZWJIYzJpaEJOeXlQaEFXT1lhLXY0TjYyZE5jc1RwYUJBelBpRFFOVHZSUWpHemZtcTRZQzEwU0lGZDM3YVlmdDM4T0RoUUMzbGsxTGJFMjZ0U0JYazB4WVVkSDBsYlJWSE1md0JvMkxZTzdkUWNZZ2dBWjFwUHJacVo1UEZaM01ldENoVjN3b1BlajdKekRPSGdnX2poWEVkN09maV96Q1NiR0Y2QTFR0gGvAkFVX3lxTE1XLV9CQzAyRms3alJMTk9mYXV0V1QyT294YUFFMUJLb2F1cGdMSGVUeWhfek95Q1dBSWxGUTdZek5rZVFPRXhpbTNJaXEtQU14anRFZUdWX0c1eXEtQ2I3cWpId09qOUxFR2xBb1Z0UUNMM2ZodF9ZUi1BZ1FSbFlETmcxcHAwYkFvclFwQmpROHQxTDN2U3YtVDJXVGhfSVhuTjU1d0VqNlY1VEhaR3EtdFRGeFZkOTVCNEtRZ2RkbUhqYTd0bS1kckh3My1vZ0FFMmp3enBqbjExVTdHTk05T3pLVTNpamdRNDVWWGFpMHRRZEFlVUp2UkdNQ3ZuaVRDNVRYSUNHQlZueno3T2FvTFpLSzRIdnJwaDRqQS1OUU9xSEk0RF9pR3pnYTBucw?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 28.6,
+            "fact_check": null
+          },
+          {
+            "title": "Security stepped up at Padma, Jamuna bridges; Bangladesh Army winter reconnaissance underway: ISPR",
+            "outlet": "The Tribune",
+            "label": "Reported",
+            "reported_by": [
+              "The Tribune"
+            ],
+            "published": "2026-12-27T22:02+05:30",
+            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOXIyNVl6S1NxZjJnaXpCeXJWWlRhQzQ3WmhkNk5nZnZLWkRhbnRFSWplR01EVlNTVFg4RmRrTGwwaXUxWU5uX3pRQTU5SUNRaGNBaVlyOE5faUdsNUdTdFBxbjZ2a01Wa3Z0NTRiWUkxdEs1NlRYSVI3RmM0QlZLMW9BS2JCNzFzckc1Sl9GQ1lpeEdkZEptU2lRT3JvY3pvVHZGa2t6dXZMek5VVFNlWG1BZmtjY2I5Y3VDaDNZSl9uenh5Sm5FbVJxUGZ3NDBEb2fSAdYBQVVfeXFMT215RTZXNkxzTjFQYmZDamF3NC04aldYTFVKeWRFVWFZRU53SVpXeU1zdkhDLV9zWTlJekZLUXItYUR6dGtDVUpLWDBLMFpFdzA4ZDY0M2Y3eFpSUl9nQ04wZGxPcVpTMWduUTRyZFBLOG5LLXRlTXBQOVNXTFZackE1Y2p3Z25jMjFHbWljYW9jNk1XWXk1S1Fkc2dMelJibENVXzVsNFMwcU5Tc2NzMWU0YXBtcDR3b09DOEdTSk12dlJhbUlwaGxkYU9qQkFGSkNqMzdpUQ?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 26.4,
+            "fact_check": null
+          }
+        ]
+      },
+      {
+        "title": "Russia–Ukraine & Europe",
+        "stories": [
+          {
+            "title": "Russian drone strikes on Ukraine kill one in Kyiv and six elsewhere",
+            "outlet": "Reuters",
+            "label": "Reported",
+            "reported_by": [
+              "Reuters"
+            ],
+            "published": "2026-12-28T07:50+05:30",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQkJibGZyX0RCeWpXVHpmM2RhRmgzdnFTM0x1YmdrZWtFWGQ0aUhrM2xNbGdTNkNqZms0TkRqd18wdlVRaldwYlpMRDVReHVxQ05rb2lXaUEtTl9QdVU2RHhSRjFoY1JjZElFRFVLb3hqdWNrMXZXdmRWSlU1ZG4xbXpWWE5XREpGb3RGT1NpY0Vlb285M3RtUEVBMWNBR3FfQTZ2cW9PbEx3VzRBWVZrYTkxdlFtWEk0?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 33.8,
+            "fact_check": null
+          },
+          {
+            "title": "Russian daytime drone strikes on Kyiv kill 1, injure 8, including child, as city braces for mass attack",
+            "outlet": "Kyiv Independent",
+            "label": "Reported",
+            "reported_by": [
+              "Kyiv Independent"
+            ],
+            "published": "2026-12-27T23:21+05:30",
+            "url": "https://kyivindependent.com/russian-daytime-drone-strikes-on-kyiv-kill-1-injure-4-including-child-as-city-braces-for-mass-attack/",
+            "snippet": "A 13-year-old is among the injured victims, Kyiv Mayor Vitali Klitschko reported. Russian drones targeted multiple residential buildings in the city, while authorities warn that…",
+            "india_angle": false,
+            "score": 32.0,
+            "fact_check": null
+          },
+          {
+            "title": "Russia attacks Volyn Oblast in western Ukraine, killing 1, injuring 1",
+            "outlet": "Kyiv Independent",
+            "label": "Reported",
+            "reported_by": [
+              "Kyiv Independent"
+            ],
+            "published": "2026-12-28T01:38+05:30",
+            "url": "https://kyivindependent.com/russia-attacks-volyn-oblast-in-western-ukraine-killing-1-injuring-1/",
+            "snippet": "The city of Kovel in northwestern Ukraine lies roughly 65 kilometers (40 miles) from the Polish border, far from the front lines of Russia's full-scale invasion.",
+            "india_angle": false,
+            "score": 29.0,
+            "fact_check": null
+          },
+          {
+            "title": "Russian drones attack Kyiv, setting fires during waves of air raid alerts",
+            "outlet": "Kyiv Independent",
+            "label": "Reported",
+            "reported_by": [
+              "Kyiv Independent"
+            ],
+            "published": "2026-12-28T11:36+05:30",
+            "url": "https://kyivindependent.com/russian-drones-attack-kyiv-setting-fires-during-waves-of-air-raid-alerts/",
+            "snippet": "Russian drones targeted Kyiv overnight on Dec. 28, setting fires across the city in an attack that set off multiple air raid alerts through the night.",
+            "india_angle": false,
+            "score": 26.0,
+            "fact_check": null
+          }
+        ]
+      },
+      {
+        "title": "Middle East",
+        "stories": [
+          {
+            "title": "Israel military denies strikes that caused large fire near Beirut",
+            "outlet": "Reuters",
+            "label": "Reported",
+            "reported_by": [
+              "Reuters"
+            ],
+            "published": "2026-12-28T11:06+05:30",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZDVBU2FmeGFhTzlGUjBhMmxkU0lzM1JZZ2d1YlNrRkJ2cEdmM0V3dE9oTnBpTmdJUnNueUZzYk9tam1XUTlMd2tsSlJfNDdsd2U3WTFhdGVzOEJ1WmpUdzYyU0FhQldnTWlxYUxuVlFYMGZPOUJEWC1BampQNVVGT3gwVVpyQURFWkI4Q2JzNWh5b1lIQ1VTakM0R2R2NkFBRVMyVmIzd1lhcDBBYzBtWVpZd1dVMUp2UHBpbVV2MjdjVFdjbzA5Sg?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 33.8,
+            "fact_check": null
+          },
+          {
+            "title": "Iran prioritises military spending as war squeezes finances",
+            "outlet": "Reuters",
+            "label": "Reported",
+            "reported_by": [
+              "Reuters"
+            ],
+            "published": "2026-12-27T17:20+05:30",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTkxWY0NoRERBWTNEMUtzVVRWZjZJTXVQMUJaZDdyR1psYWZLdGJobUV4T1o0NURUelk1Q3Q0dkYwTFo3SXZYMWU4UFV3NDE5SXptLVRrWFA2TkNWZHBXZnhyT2FIZVh3QXR1Rk1hWUtnU29DTFlKNjM4Vml4SUVGcVRIUGp5cGpBV3dydGdvWlpSdW9NM0pXUjdxWXZ1cGZjRHhtdTZRV19CQUtZWGQ4?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 33.8,
+            "fact_check": null
+          },
+          {
+            "title": "Israeli forces kill four in Gaza including girl: Civil defence",
+            "outlet": "The Economic Times",
+            "label": "Reported",
+            "reported_by": [
+              "The Economic Times"
+            ],
+            "published": "2026-12-27T23:09+05:30",
+            "url": "https://economictimes.indiatimes.com/news/defence/israeli-forces-kill-four-in-gaza-including-girl-civil-defence/articleshow/137088509.cms",
+            "snippet": "Four Palestinians, including an 11-year-old girl, were reported killed by Israeli fire and strikes in Gaza on Sunday. Civil defence officials cited gunfire near Deir al-Balah and…",
+            "india_angle": false,
+            "score": 32.4,
+            "fact_check": null
+          },
+          {
+            "title": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks",
+            "outlet": "Reuters",
+            "label": "Reported",
+            "reported_by": [
+              "Reuters"
+            ],
+            "published": "2026-12-28T11:02+05:30",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 31.2,
+            "fact_check": null
+          }
+        ]
+      },
+      {
+        "title": "US & great powers",
+        "stories": []
+      },
+      {
+        "title": "Rest of world",
+        "stories": [
+          {
+            "title": "Sudan declares Ethiopia 'aggressor state' over cross-border attacks, thousands flee",
+            "outlet": "India Today",
+            "label": "Reported",
+            "reported_by": [
+              "India Today",
+              "Al Jazeera",
+              "South China Morning Post",
+              "Türkiye Today",
+              "Arab News",
+              "DNE Africa",
+              "Egypt Today",
+              "Ahram Online",
+              "Free Malaysia Today",
+              "GhanaWeb"
+            ],
+            "published": "2026-12-28T07:59+05:30",
+            "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOTDBicWxIekl0ZnFMb2pVZUpZUndSa05aMmJpX2RBVGxnckFKY19xNVd0NnhtNUxQUGtKemE1ekJiRHNvWEthRzkxT0cyam9uaHo3MGxjbXBQYWRXR3loT2tST3E2QkxVS0hvTzBlVkV0NWFENHdJankxMm9BeTBVTTJlYjlGMzhocVpjQXZXXzJGS0dBVXRlbmdTdWxlVElfRWtZQjI5c20tOEhPODRCTUEyOGhSM1FRRjJVRDFTaktERU0zTGRIX3BPbHdCTVoybjJTRGNPX2JiMndDUXdWRGV3YXYtVklpRUYtY0NXWE1UemFBbWppZNIB-AFBVV95cUxOTDBicWxIekl0ZnFMb2pVZUpZUndSa05aMmJpX2RBVGxnckFKY19xNVd0NnhtNUxQUGtKemE1ekJiRHNvWEthRzkxT0cyam9uaHo3MGxjbXBQYWRXR3loT2tST3E2QkxVS0hvTzBlVkV0NWFENHdJankxMm9BeTBVTTJlYjlGMzhocVpjQXZXXzJGS0dBVXRlbmdTdWxlVElfRWtZQjI5c20tOEhPODRCTUEyOGhSM1FRRjJVRDFTaktERU0zTGRIX3BPbHdCTVoybjJTRGNPX2JiMndDUXdWRGV3YXYtVklpRUYtY0NXWE1UemFBbWppZA?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 22.0,
+            "fact_check": null
+          },
+          {
+            "title": "Sudan says it recalled ambassador in Ethiopia's Addis Ababa after border conflict",
+            "outlet": "Reuters",
+            "label": "Reported",
+            "reported_by": [
+              "Reuters"
+            ],
+            "published": "2026-12-28T01:21+05:30",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWTg1Yy1QRENOYTBPYzduMEJ1YWZ1S2NSbEV2bFBvX0RLbkxMeWwxT1RSTm1vODg1cF9mNUNfQmNnVGNNOHNMZkVaV0hSNWI3Z01PRFZMTm9QaUFYTUdGbmxvZnJBbFVuajBCY3RXdzdla01yOERaWnFudEI5dTFvNWsxZ1REejZvenp6UzhnVV9vdndQdXdWenZKTUxRTDZxaVBmZ1hleXZfSWluaWM5NURhYmNCU0RxN0N0WWgwNm03TzFw?oc=5",
+            "snippet": "",
+            "india_angle": false,
+            "score": 18.2,
+            "fact_check": null
+          }
+        ]
+      }
+    ]
+  },
+  "quiet": [
+    {
+      "name": "MP-IDSA",
+      "days": 3
+    },
+    {
+      "name": "Breaking Defense",
+      "days": 3
+    },
+    {
+      "name": "Lowy Institute",
+      "days": 10
+    }
+  ],
+  "feeds": {
+    "PIB": "2026-12-28T10:32+05:30",
+    "The Hindu": "2026-12-28T12:31+05:30",
+    "The Indian Express": "2026-12-28T12:33+05:30",
+    "The Economic Times": "2026-12-27T23:09+05:30",
+    "ThePrint": "2026-12-26T09:29+05:30",
+    "The Tribune": "2026-12-28T12:13+05:30",
+    "Bharat Shakti": "2026-12-25T17:16+05:30",
+    "StratNews Global": "2026-12-28T12:04+05:30",
+    "Defence Capital": "2026-12-25T19:04+05:30",
+    "MP-IDSA": "2026-12-25T12:23+05:30",
+    "ORF": "2026-12-28T11:59+05:30",
+    "Dawn": "2026-12-28T10:50+05:30",
+    "Google News: China and LAC": "2026-12-28T11:48+05:30",
+    "Google News: Pakistan and LoC": "2026-12-28T12:09+05:30",
+    "Google News: Navy and IOR": "2026-12-28T08:36+05:30",
+    "Google News: Procurement and DRDO": "2026-12-28T12:24+05:30",
+    "Google News: Internal security": "2026-12-28T12:26+05:30",
+    "Reuters": "2026-12-28T12:15+05:30",
+    "AP": "2026-12-28T12:11+05:30",
+    "BBC": "2026-12-28T12:37+05:30",
+    "Al Jazeera": "2026-12-28T12:01+05:30",
+    "France 24": "2026-12-28T11:56+05:30",
+    "The Diplomat": "2026-12-27T20:56+05:30",
+    "Defense News": "2026-12-27T00:28+05:30",
+    "Breaking Defense": "2026-12-25T01:30+05:30",
+    "The War Zone": "2026-12-26T01:49+05:30",
+    "USNI News": "2026-12-25T20:24+05:30",
+    "Naval News": "2026-12-27T14:59+05:30",
+    "Janes": "2026-12-28T07:55+05:30",
+    "Institute for the Study of War": "2026-12-28T06:53+05:30",
+    "Kyiv Independent": "2026-12-28T11:36+05:30",
+    "Al-Monitor": "2026-12-28T09:00+05:30",
+    "Yonhap": "2026-12-28T12:29+05:30",
+    "Lowy Institute": "2026-12-18T07:30+05:30",
+    "Google News: Africa and Latin America": "2026-12-28T12:04+05:30",
+    "BOOM": "2026-12-27T08:18+05:30",
+    "Alt News": "2026-12-25T03:57+05:30",
+    "Factly": "2026-12-28T07:00+05:30",
+    "PIB Fact Check": "2026-12-28T12:15+05:30",
+    "AFP Fact Check": "2026-12-28T10:51+05:30",
+    "Reuters Fact Check": "2026-12-25T00:36+05:30"
+  }
+}
